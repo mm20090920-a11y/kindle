@@ -1,6 +1,6 @@
 {
- "date": "2026-12-03",
- "updatedAt": "2026-12-03 15:05",
+ "date": "2026-12-04",
+ "updatedAt": "2026-12-04 01:06",
  "stocks": [
   {
    "name": "上证指数",
@@ -132,136 +132,220 @@
    "pct": "-0.56%",
    "up": false,
    "trend": [
-    22692.47,
-    22665.65,
-    22612.43,
-    22548.17,
-    22583.33,
-    22494.81,
-    22507.81,
-    22512.73,
-    22537.26,
-    22501.85,
-    22504.07,
-    22472.9,
-    22451.81,
-    22448.6,
-    22454.97,
-    22455.71,
-    22434.07,
-    22436.68,
-    22453.22,
-    22468.71,
-    22500.86,
-    22530.62,
-    22540.55,
-    22575.02,
-    22558.81,
-    22557.55,
-    22537.36,
-    22514.36,
-    22523.57,
-    22523.88,
-    22511.38,
-    22508.9
+    22536.62
    ]
   }
  ],
  "gold": {
   "name": "黄金·伦敦金",
-  "value": "3764.45",
+  "value": "3749.34",
   "unit": "美元/盎司",
-  "change": "+103.87",
-  "pct": "+2.84%",
+  "change": "+16.07",
+  "pct": "+0.43%",
   "up": true
  },
- "forex": [],
+ "forex": [
+  {
+   "name": "美元",
+   "value": "6.673"
+  },
+  {
+   "name": "欧元",
+   "value": "7.217"
+  },
+  {
+   "name": "港币",
+   "value": "0.852"
+  },
+  {
+   "name": "100日元",
+   "value": "4.151"
+  }
+ ],
  "btc": {
-  "usd": "52,589",
-  "cny": "350,256",
-  "pct": "-11.55%",
+  "usd": "52,972",
+  "cny": "352,812",
+  "pct": "-10.66%",
   "up": false,
   "trend": [
-   59454.82,
-   59496.73,
-   59570.35,
-   59409.68,
-   59450.11,
-   59365.95,
-   59712.9,
-   59690.86,
-   59458.66,
-   59182.8,
-   59264.81,
-   58963.92,
-   59023.93,
-   59150.64,
-   59325.97,
-   59396.76,
-   59246.24,
-   59334.67,
-   58995.1,
-   58359.64,
-   56840.79,
-   56902.08,
-   56286.49,
-   56293.79,
-   55758.52,
-   53770.71,
-   53095.21,
-   53037.73,
-   52424.1,
-   51069.92,
-   51855.65,
-   52988.24
+   59205.19,
+   59512.44,
+   59262.95,
+   59337.95,
+   59273.01,
+   58704.59,
+   57571.0,
+   57146.89,
+   56558.63,
+   56083.1,
+   55948.62,
+   55298.87,
+   53795.01,
+   52889.77,
+   52687.93,
+   52072.2,
+   51811.04,
+   52633.91,
+   53568.46,
+   53568.56,
+   54606.72,
+   54191.92,
+   53241.37,
+   51879.13,
+   51835.87,
+   51423.3,
+   52165.72,
+   54222.33,
+   53539.88,
+   53570.71,
+   52859.49,
+   52938.11
   ]
  },
- "weibo": [],
- "zhihu": [],
+ "weibo": [
+  {
+   "title": "王楚钦倒地爆冲名场面",
+   "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%80%92%E5%9C%B0%E7%88%86%E5%86%B2%E5%90%8D%E5%9C%BA%E9%9D%A2"
+  },
+  {
+   "title": "红楼梦的小戏骨们就这样暴力长开",
+   "link": "https://s.weibo.com/weibo?q=%E7%BA%A2%E6%A5%BC%E6%A2%A6%E7%9A%84%E5%B0%8F%E6%88%8F%E9%AA%A8%E4%BB%AC%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80"
+  },
+  {
+   "title": "2026网络执法成效主题宣传",
+   "link": "https://s.weibo.com/weibo?q=2026%E7%BD%91%E7%BB%9C%E6%89%A7%E6%B3%95%E6%88%90%E6%95%88%E4%B8%BB%E9%A2%98%E5%AE%A3%E4%BC%A0"
+  },
+  {
+   "title": "睡前9分钟修复皮质醇快速入睡",
+   "link": "https://s.weibo.com/weibo?q=%E7%9D%A1%E5%89%8D9%E5%88%86%E9%92%9F%E4%BF%AE%E5%A4%8D%E7%9A%AE%E8%B4%A8%E9%86%87%E5%BF%AB%E9%80%9F%E5%85%A5%E7%9D%A1"
+  },
+  {
+   "title": "长期熬夜易致皮质醇异常升高",
+   "link": "https://s.weibo.com/weibo?q=%E9%95%BF%E6%9C%9F%E7%86%AC%E5%A4%9C%E6%98%93%E8%87%B4%E7%9A%AE%E8%B4%A8%E9%86%87%E5%BC%82%E5%B8%B8%E5%8D%87%E9%AB%98"
+  },
+  {
+   "title": "七成小林制药受害者肾功能难恢复",
+   "link": "https://s.weibo.com/weibo?q=%E4%B8%83%E6%88%90%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E5%8F%97%E5%AE%B3%E8%80%85%E8%82%BE%E5%8A%9F%E8%83%BD%E9%9A%BE%E6%81%A2%E5%A4%8D"
+  },
+  {
+   "title": "全球女运动员收入榜公布",
+   "link": "https://s.weibo.com/weibo?q=%E5%85%A8%E7%90%83%E5%A5%B3%E8%BF%90%E5%8A%A8%E5%91%98%E6%94%B6%E5%85%A5%E6%A6%9C%E5%85%AC%E5%B8%83"
+  },
+  {
+   "title": "比特币跳水全网爆仓",
+   "link": "https://s.weibo.com/weibo?q=%E6%AF%94%E7%89%B9%E5%B8%81%E8%B7%B3%E6%B0%B4%E5%85%A8%E7%BD%91%E7%88%86%E4%BB%93"
+  },
+  {
+   "title": "Viper EDG",
+   "link": "https://s.weibo.com/weibo?q=Viper%20EDG"
+  },
+  {
+   "title": "没想到是我们冤枉了许飞",
+   "link": "https://s.weibo.com/weibo?q=%E6%B2%A1%E6%83%B3%E5%88%B0%E6%98%AF%E6%88%91%E4%BB%AC%E5%86%A4%E6%9E%89%E4%BA%86%E8%AE%B8%E9%A3%9E"
+  },
+  {
+   "title": "范丞丞英语水平",
+   "link": "https://s.weibo.com/weibo?q=%E8%8C%83%E4%B8%9E%E4%B8%9E%E8%8B%B1%E8%AF%AD%E6%B0%B4%E5%B9%B3"
+  },
+  {
+   "title": "那威去世",
+   "link": "https://s.weibo.com/weibo?q=%E9%82%A3%E5%A8%81%E5%8E%BB%E4%B8%96"
+  }
+ ],
+ "zhihu": [
+  {
+   "title": "如何看待美国众议院下周预计将就永久禁止中国汽车进入美国进行投票？这对中国汽车行业会有什么影响？",
+   "link": "https://www.zhihu.com/question/2111844258558890741"
+  },
+  {
+   "title": "长期早睡是一种怎样的体验？",
+   "link": "https://www.zhihu.com/question/32260203"
+  },
+  {
+   "title": "这两年电池厂商都疯狂卷磷酸铁锂电池，为什么没有人去卷三元锂呢？",
+   "link": "https://www.zhihu.com/question/1956391838735926558"
+  },
+  {
+   "title": "如何评价综艺《后会友期》第八期？",
+   "link": "https://www.zhihu.com/question/2111785958995670386"
+  },
+  {
+   "title": "DeepSeek 单款模型周调用量达 100 万亿 Token 刷新纪录，这反映了什么？",
+   "link": "https://www.zhihu.com/question/2111456186310595419"
+  },
+  {
+   "title": "早教账号让婴儿在零下 5 度雪天做冷空气浴，视频中新生儿衣着单薄，嘴唇冻得发紫，婴儿真能扛住这样冻吗？",
+   "link": "https://www.zhihu.com/question/2111523632942007889"
+  },
+  {
+   "title": "演员叶璇称影视行业缺高学历创作者，「没有学数学怎么写《流浪地球》」，有道理吗？这行需要怎样的创作者？",
+   "link": "https://www.zhihu.com/question/2108926191084233430"
+  },
+  {
+   "title": "《知识分子》曝一博士生以审稿人身份向作者索款 2000 元，同行评议为何变成生意？如何看待这件事情？",
+   "link": "https://www.zhihu.com/question/2111800876994262024"
+  },
+  {
+   "title": "如何评价库洛科技登记《游戏主线剧情流程循火之旅》这一著作权信息？",
+   "link": "https://www.zhihu.com/question/2111755898226058190"
+  },
+  {
+   "title": "为什么老外的house是独栋，中国的别墅也建成小区的形式?",
+   "link": "https://www.zhihu.com/question/1040826990"
+  },
+  {
+   "title": "「AI 股神」167 页内部信称除 A 社之外皆为输家，这一说法有哪些依据和争议？",
+   "link": "https://www.zhihu.com/question/2110483685103383328"
+  },
+  {
+   "title": "怎么看待媒体曝沙特一海军营地发生意外事故，包括海军总司令在内的多名叙利亚高级军官身亡？",
+   "link": "https://www.zhihu.com/question/2111932896898455440"
+  }
+ ],
  "baidu": [
   {
    "title": "总书记多次引用这句诗",
    "link": "https://m.baidu.com/s?word=%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%A4%9A%E6%AC%A1%E5%BC%95%E7%94%A8%E8%BF%99%E5%8F%A5%E8%AF%97&sa=fyb_news"
   },
   {
-   "title": "“五险一金”升级为“六险一金”",
-   "link": "https://m.baidu.com/s?word=%E2%80%9C%E4%BA%94%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D%E5%8D%87%E7%BA%A7%E4%B8%BA%E2%80%9C%E5%85%AD%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D&sa=fyb_news"
+   "title": "金正恩结束访华 挥手作别笑容满面",
+   "link": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E7%BB%93%E6%9D%9F%E8%AE%BF%E5%8D%8E+%E6%8C%A5%E6%89%8B%E4%BD%9C%E5%88%AB%E7%AC%91%E5%AE%B9%E6%BB%A1%E9%9D%A2&sa=fyb_news"
   },
   {
-   "title": "英达确认那威因心血管疾病去世",
-   "link": "https://m.baidu.com/s?word=%E8%8B%B1%E8%BE%BE%E7%A1%AE%E8%AE%A4%E9%82%A3%E5%A8%81%E5%9B%A0%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E7%97%85%E5%8E%BB%E4%B8%96&sa=fyb_news"
+   "title": "硬气！DeepSeek联手华为",
+   "link": "https://m.baidu.com/s?word=%E7%A1%AC%E6%B0%94%EF%BC%81DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA&sa=fyb_news"
   },
   {
    "title": "“中餐”申遗成功 都经历了什么",
    "link": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F+%E9%83%BD%E7%BB%8F%E5%8E%86%E4%BA%86%E4%BB%80%E4%B9%88&sa=fyb_news"
   },
   {
-   "title": "全球最轻大口径机枪亮相中国航展",
-   "link": "https://m.baidu.com/s?word=%E5%85%A8%E7%90%83%E6%9C%80%E8%BD%BB%E5%A4%A7%E5%8F%A3%E5%BE%84%E6%9C%BA%E6%9E%AA%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_news"
+   "title": "国际油价显著下跌",
+   "link": "https://m.baidu.com/s?word=%E5%9B%BD%E9%99%85%E6%B2%B9%E4%BB%B7%E6%98%BE%E8%91%97%E4%B8%8B%E8%B7%8C&sa=fyb_news"
   },
   {
-   "title": "奈雪的茶创始人夫妇已申报缴纳个税",
-   "link": "https://m.baidu.com/s?word=%E5%A5%88%E9%9B%AA%E7%9A%84%E8%8C%B6%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A4%AB%E5%A6%87%E5%B7%B2%E7%94%B3%E6%8A%A5%E7%BC%B4%E7%BA%B3%E4%B8%AA%E7%A8%8E&sa=fyb_news"
+   "title": "张恒：羁押1023天最煎熬的是担心家人",
+   "link": "https://m.baidu.com/s?word=%E5%BC%A0%E6%81%92%EF%BC%9A%E7%BE%81%E6%8A%BC1023%E5%A4%A9%E6%9C%80%E7%85%8E%E7%86%AC%E7%9A%84%E6%98%AF%E6%8B%85%E5%BF%83%E5%AE%B6%E4%BA%BA&sa=fyb_news"
   },
   {
-   "title": "“最美大众”正式停产",
-   "link": "https://m.baidu.com/s?word=%E2%80%9C%E6%9C%80%E7%BE%8E%E5%A4%A7%E4%BC%97%E2%80%9D%E6%AD%A3%E5%BC%8F%E5%81%9C%E4%BA%A7&sa=fyb_news"
+   "title": "男子吐槽翻盖垃圾桶设计反人类",
+   "link": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E5%90%90%E6%A7%BD%E7%BF%BB%E7%9B%96%E5%9E%83%E5%9C%BE%E6%A1%B6%E8%AE%BE%E8%AE%A1%E5%8F%8D%E4%BA%BA%E7%B1%BB&sa=fyb_news"
   },
   {
-   "title": "李一桐塑料袋飞天舞惊艳全场",
-   "link": "https://m.baidu.com/s?word=%E6%9D%8E%E4%B8%80%E6%A1%90%E5%A1%91%E6%96%99%E8%A2%8B%E9%A3%9E%E5%A4%A9%E8%88%9E%E6%83%8A%E8%89%B3%E5%85%A8%E5%9C%BA&sa=fyb_news"
+   "title": "沈晓明被查 曾强调严查衙内腐败",
+   "link": "https://m.baidu.com/s?word=%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5+%E6%9B%BE%E5%BC%BA%E8%B0%83%E4%B8%A5%E6%9F%A5%E8%A1%99%E5%86%85%E8%85%90%E8%B4%A5&sa=fyb_news"
   },
   {
-   "title": "张展硕破世界纪录夺冠",
-   "link": "https://m.baidu.com/s?word=%E5%BC%A0%E5%B1%95%E7%A1%95%E7%A0%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95%E5%A4%BA%E5%86%A0&sa=fyb_news"
+   "title": "《红楼梦》小戏骨们集体“暴力长开”",
+   "link": "https://m.baidu.com/s?word=%E3%80%8A%E7%BA%A2%E6%A5%BC%E6%A2%A6%E3%80%8B%E5%B0%8F%E6%88%8F%E9%AA%A8%E4%BB%AC%E9%9B%86%E4%BD%93%E2%80%9C%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80%E2%80%9D&sa=fyb_news"
   },
   {
-   "title": "那威一个月前还请学生吃饭",
-   "link": "https://m.baidu.com/s?word=%E9%82%A3%E5%A8%81%E4%B8%80%E4%B8%AA%E6%9C%88%E5%89%8D%E8%BF%98%E8%AF%B7%E5%AD%A6%E7%94%9F%E5%90%83%E9%A5%AD&sa=fyb_news"
+   "title": "全球年度女运动员收入排行 谷爱凌第4",
+   "link": "https://m.baidu.com/s?word=%E5%85%A8%E7%90%83%E5%B9%B4%E5%BA%A6%E5%A5%B3%E8%BF%90%E5%8A%A8%E5%91%98%E6%94%B6%E5%85%A5%E6%8E%92%E8%A1%8C+%E8%B0%B7%E7%88%B1%E5%87%8C%E7%AC%AC4&sa=fyb_news"
   },
   {
-   "title": "吴孟达遗作《骗我一辈子》定档跨年",
-   "link": "https://m.baidu.com/s?word=%E5%90%B4%E5%AD%9F%E8%BE%BE%E9%81%97%E4%BD%9C%E3%80%8A%E9%AA%97%E6%88%91%E4%B8%80%E8%BE%88%E5%AD%90%E3%80%8B%E5%AE%9A%E6%A1%A3%E8%B7%A8%E5%B9%B4&sa=fyb_news"
+   "title": "上手12.7毫米大口径狙击步枪",
+   "link": "https://m.baidu.com/s?word=%E4%B8%8A%E6%89%8B12.7%E6%AF%AB%E7%B1%B3%E5%A4%A7%E5%8F%A3%E5%BE%84%E7%8B%99%E5%87%BB%E6%AD%A5%E6%9E%AA&sa=fyb_news"
   },
   {
    "title": "河南一地猪瘟致大量生猪死亡？不实",
@@ -272,12 +356,12 @@
    "link": "https://m.baidu.com/s?word=%E8%91%97%E5%90%8D%E4%B8%BB%E6%8C%81%E4%BA%BA%E9%82%A3%E5%A8%81%E5%8E%BB%E4%B8%96+%E5%B9%B4%E4%BB%8558%E5%B2%81&sa=fyb_news"
   },
   {
-   "title": "存款150万买车该不该一步到位",
-   "link": "https://m.baidu.com/s?word=%E5%AD%98%E6%AC%BE150%E4%B8%87%E4%B9%B0%E8%BD%A6%E8%AF%A5%E4%B8%8D%E8%AF%A5%E4%B8%80%E6%AD%A5%E5%88%B0%E4%BD%8D&sa=fyb_news"
+   "title": "中国籍女留学生陈尸意大利海边",
+   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E7%B1%8D%E5%A5%B3%E7%95%99%E5%AD%A6%E7%94%9F%E9%99%88%E5%B0%B8%E6%84%8F%E5%A4%A7%E5%88%A9%E6%B5%B7%E8%BE%B9&sa=fyb_news"
   },
   {
-   "title": "加密货币全网爆仓",
-   "link": "https://m.baidu.com/s?word=%E5%8A%A0%E5%AF%86%E8%B4%A7%E5%B8%81%E5%85%A8%E7%BD%91%E7%88%86%E4%BB%93&sa=fyb_news"
+   "title": "重磅官宣！航展最新飞行表演时刻表",
+   "link": "https://m.baidu.com/s?word=%E9%87%8D%E7%A3%85%E5%AE%98%E5%AE%A3%EF%BC%81%E8%88%AA%E5%B1%95%E6%9C%80%E6%96%B0%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94%E6%97%B6%E5%88%BB%E8%A1%A8&sa=fyb_news"
   }
  ],
  "ai": [
