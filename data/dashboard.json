@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "updatedAt": "2026-12-04 20:55",
+ "date": "2026-12-05",
+ "updatedAt": "2026-12-05 07:49",
  "stocks": [
   {
    "name": "上证指数",
@@ -169,115 +169,181 @@
  ],
  "gold": {
   "name": "黄金·伦敦金",
-  "value": "3784.83",
+  "value": "3794.92",
   "unit": "美元/盎司",
-  "change": "+51.56",
-  "pct": "+1.38%",
+  "change": "+61.65",
+  "pct": "+1.65%",
   "up": true
  },
- "forex": [],
+ "forex": [
+  {
+   "name": "美元",
+   "value": "6.681"
+  },
+  {
+   "name": "欧元",
+   "value": "7.224"
+  },
+  {
+   "name": "港币",
+   "value": "0.853"
+  },
+  {
+   "name": "100日元",
+   "value": "4.153"
+  }
+ ],
  "btc": {
-  "usd": "48,259",
-  "cny": "321,793",
-  "pct": "-7.93%",
+  "usd": "44,824",
+  "cny": "298,891",
+  "pct": "-12.02%",
   "up": false,
   "trend": [
-   52509.03,
-   53771.1,
-   54205.71,
-   53512.69,
-   52885.58,
-   53071.24,
-   53017.34,
-   52299.24,
-   51952.77,
-   52393.1,
-   52025.18,
-   51398.95,
-   51471.88,
-   52462.18,
-   51321.92,
-   50512.42,
-   51114.8,
-   50765.39,
-   51605.76,
-   51205.99,
-   51064.24,
-   52355.92,
-   52201.25,
-   51911.22,
-   51469.48,
-   51107.99,
-   51019.88,
-   50687.05,
-   50140.37,
-   49600.77,
-   49410.91,
-   48398.44
+   50863.64,
+   51342.53,
+   50900.82,
+   50550.1,
+   51358.14,
+   51017.64,
+   51531.63,
+   51795.73,
+   52265.94,
+   51734.74,
+   51178.62,
+   51114.07,
+   50728.84,
+   50509.06,
+   49571.26,
+   49215.97,
+   48815.85,
+   48425.53,
+   48511.97,
+   48387.61,
+   45734.28,
+   45065.83,
+   45250.09,
+   43895.35,
+   43790.84,
+   43884.23,
+   44072.83,
+   44209.55,
+   44333.35,
+   44894.4,
+   44666.15,
+   44855.69
   ]
  },
- "weibo": [],
+ "weibo": [
+  {
+   "title": "尖叫之夜红毯",
+   "link": "https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E7%BA%A2%E6%AF%AF"
+  },
+  {
+   "title": "天霸",
+   "link": "https://s.weibo.com/weibo?q=%E5%A4%A9%E9%9C%B8"
+  },
+  {
+   "title": "中国经济新动能加速汇聚",
+   "link": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%8A%A8%E8%83%BD%E5%8A%A0%E9%80%9F%E6%B1%87%E8%81%9A"
+  },
+  {
+   "title": "对沈海高速隧道起火事故挂牌督办",
+   "link": "https://s.weibo.com/weibo?q=%E5%AF%B9%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E4%BA%8B%E6%95%85%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E"
+  },
+  {
+   "title": "王楚然说和白敬亭撑一把伞淋了一路",
+   "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E8%AF%B4%E5%92%8C%E7%99%BD%E6%95%AC%E4%BA%AD%E6%92%91%E4%B8%80%E6%8A%8A%E4%BC%9E%E6%B7%8B%E4%BA%86%E4%B8%80%E8%B7%AF"
+  },
+  {
+   "title": "沈海高速起火货车上主要为编织袋",
+   "link": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%B5%B7%E7%81%AB%E8%B4%A7%E8%BD%A6%E4%B8%8A%E4%B8%BB%E8%A6%81%E4%B8%BA%E7%BC%96%E7%BB%87%E8%A2%8B"
+  },
+  {
+   "title": "比尔盖茨炮轰马斯克",
+   "link": "https://s.weibo.com/weibo?q=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%82%AE%E8%BD%B0%E9%A9%AC%E6%96%AF%E5%85%8B"
+  },
+  {
+   "title": "12岁少年踩断华人厨师气管",
+   "link": "https://s.weibo.com/weibo?q=12%E5%B2%81%E5%B0%91%E5%B9%B4%E8%B8%A9%E6%96%AD%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%B0%94%E7%AE%A1"
+  },
+  {
+   "title": "第一次看到抑郁症发病全过程",
+   "link": "https://s.weibo.com/weibo?q=%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%9C%8B%E5%88%B0%E6%8A%91%E9%83%81%E7%97%87%E5%8F%91%E7%97%85%E5%85%A8%E8%BF%87%E7%A8%8B"
+  },
+  {
+   "title": "沈海高速被困者多为大巴车上人员",
+   "link": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%A2%AB%E5%9B%B0%E8%80%85%E5%A4%9A%E4%B8%BA%E5%A4%A7%E5%B7%B4%E8%BD%A6%E4%B8%8A%E4%BA%BA%E5%91%98"
+  },
+  {
+   "title": "老一辈吃尽时代红利的松弛感",
+   "link": "https://s.weibo.com/weibo?q=%E8%80%81%E4%B8%80%E8%BE%88%E5%90%83%E5%B0%BD%E6%97%B6%E4%BB%A3%E7%BA%A2%E5%88%A9%E7%9A%84%E6%9D%BE%E5%BC%9B%E6%84%9F"
+  },
+  {
+   "title": "尖叫之夜杨紫C位",
+   "link": "https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E6%9D%A8%E7%B4%ABC%E4%BD%8D"
+  }
+ ],
  "zhihu": [],
  "baidu": [
   {
-   "title": "山不再高 路不再长",
-   "link": "https://m.baidu.com/s?word=%E5%B1%B1%E4%B8%8D%E5%86%8D%E9%AB%98+%E8%B7%AF%E4%B8%8D%E5%86%8D%E9%95%BF&sa=fyb_news"
+   "title": "“人民的苹果”映照为民初心",
+   "link": "https://m.baidu.com/s?word=%E2%80%9C%E4%BA%BA%E6%B0%91%E7%9A%84%E8%8B%B9%E6%9E%9C%E2%80%9D%E6%98%A0%E7%85%A7%E4%B8%BA%E6%B0%91%E5%88%9D%E5%BF%83&sa=fyb_news"
   },
   {
-   "title": "中小学幼儿园全面设置公安机关护学岗",
-   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%A8%E9%9D%A2%E8%AE%BE%E7%BD%AE%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E6%8A%A4%E5%AD%A6%E5%B2%97&sa=fyb_news"
+   "title": "国务院安委会对福建隧道火灾挂牌督办",
+   "link": "https://m.baidu.com/s?word=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E5%AF%B9%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E&sa=fyb_news"
   },
   {
-   "title": "蔡天凤丈夫和继父听到裁决失声痛哭",
-   "link": "https://m.baidu.com/s?word=%E8%94%A1%E5%A4%A9%E5%87%A4%E4%B8%88%E5%A4%AB%E5%92%8C%E7%BB%A7%E7%88%B6%E5%90%AC%E5%88%B0%E8%A3%81%E5%86%B3%E5%A4%B1%E5%A3%B0%E7%97%9B%E5%93%AD&sa=fyb_news"
+   "title": "腾讯向员工致歉",
+   "link": "https://m.baidu.com/s?word=%E8%85%BE%E8%AE%AF%E5%90%91%E5%91%98%E5%B7%A5%E8%87%B4%E6%AD%89&sa=fyb_news"
   },
   {
-   "title": "从“世界工厂”到“方案提供者”",
-   "link": "https://m.baidu.com/s?word=%E4%BB%8E%E2%80%9C%E4%B8%96%E7%95%8C%E5%B7%A5%E5%8E%82%E2%80%9D%E5%88%B0%E2%80%9C%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E8%80%85%E2%80%9D&sa=fyb_news"
+   "title": "老产业闯出“新赛道”",
+   "link": "https://m.baidu.com/s?word=%E8%80%81%E4%BA%A7%E4%B8%9A%E9%97%AF%E5%87%BA%E2%80%9C%E6%96%B0%E8%B5%9B%E9%81%93%E2%80%9D&sa=fyb_news"
   },
   {
-   "title": "老外吃中餐吃成了“老内”",
-   "link": "https://m.baidu.com/s?word=%E8%80%81%E5%A4%96%E5%90%83%E4%B8%AD%E9%A4%90%E5%90%83%E6%88%90%E4%BA%86%E2%80%9C%E8%80%81%E5%86%85%E2%80%9D&sa=fyb_news"
+   "title": "陈淑桦退圈28年首露面",
+   "link": "https://m.baidu.com/s?word=%E9%99%88%E6%B7%91%E6%A1%A6%E9%80%80%E5%9C%8828%E5%B9%B4%E9%A6%96%E9%9C%B2%E9%9D%A2&sa=fyb_news"
   },
   {
-   "title": "明星火锅店贤合庄成失信被执行人",
-   "link": "https://m.baidu.com/s?word=%E6%98%8E%E6%98%9F%E7%81%AB%E9%94%85%E5%BA%97%E8%B4%A4%E5%90%88%E5%BA%84%E6%88%90%E5%A4%B1%E4%BF%A1%E8%A2%AB%E6%89%A7%E8%A1%8C%E4%BA%BA&sa=fyb_news"
+   "title": "曾经的“4S店之王”庞大重整烂尾",
+   "link": "https://m.baidu.com/s?word=%E6%9B%BE%E7%BB%8F%E7%9A%84%E2%80%9C4S%E5%BA%97%E4%B9%8B%E7%8E%8B%E2%80%9D%E5%BA%9E%E5%A4%A7%E9%87%8D%E6%95%B4%E7%83%82%E5%B0%BE&sa=fyb_news"
   },
   {
-   "title": "双枪机器人出枪",
-   "link": "https://m.baidu.com/s?word=%E5%8F%8C%E6%9E%AA%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E6%9E%AA&sa=fyb_news"
+   "title": "女孩恋爱三年分手被“仅退款”",
+   "link": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%A9%E6%81%8B%E7%88%B1%E4%B8%89%E5%B9%B4%E5%88%86%E6%89%8B%E8%A2%AB%E2%80%9C%E4%BB%85%E9%80%80%E6%AC%BE%E2%80%9D&sa=fyb_news"
   },
   {
-   "title": "未来10年 孩子要往这些方向培养",
-   "link": "https://m.baidu.com/s?word=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB&sa=fyb_news"
+   "title": "“南天门计划”金乌战机模型亮相",
+   "link": "https://m.baidu.com/s?word=%E2%80%9C%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E2%80%9D%E9%87%91%E4%B9%8C%E6%88%98%E6%9C%BA%E6%A8%A1%E5%9E%8B%E4%BA%AE%E7%9B%B8&sa=fyb_news"
   },
   {
-   "title": "一到睡前就忍不住想吃东西怎么办",
-   "link": "https://m.baidu.com/s?word=%E4%B8%80%E5%88%B0%E7%9D%A1%E5%89%8D%E5%B0%B1%E5%BF%8D%E4%B8%8D%E4%BD%8F%E6%83%B3%E5%90%83%E4%B8%9C%E8%A5%BF%E6%80%8E%E4%B9%88%E5%8A%9E&sa=fyb_news"
+   "title": "多名中国公民在马拉维被捕",
+   "link": "https://m.baidu.com/s?word=%E5%A4%9A%E5%90%8D%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E5%9C%A8%E9%A9%AC%E6%8B%89%E7%BB%B4%E8%A2%AB%E6%8D%95&sa=fyb_news"
   },
   {
-   "title": "当年的“非主流”都长成了“好汉”",
-   "link": "https://m.baidu.com/s?word=%E5%BD%93%E5%B9%B4%E7%9A%84%E2%80%9C%E9%9D%9E%E4%B8%BB%E6%B5%81%E2%80%9D%E9%83%BD%E9%95%BF%E6%88%90%E4%BA%86%E2%80%9C%E5%A5%BD%E6%B1%89%E2%80%9D&sa=fyb_news"
+   "title": "首次！斯诺克英锦赛3名中国球员进4强",
+   "link": "https://m.baidu.com/s?word=%E9%A6%96%E6%AC%A1%EF%BC%81%E6%96%AF%E8%AF%BA%E5%85%8B%E8%8B%B1%E9%94%A6%E8%B5%9B3%E5%90%8D%E4%B8%AD%E5%9B%BD%E7%90%83%E5%91%98%E8%BF%9B4%E5%BC%BA&sa=fyb_news"
   },
   {
-   "title": "《没那么简单》版税16年前就入账6060万",
-   "link": "https://m.baidu.com/s?word=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87&sa=fyb_news"
+   "title": "河南一裁缝店火了 修衣服也要排队",
+   "link": "https://m.baidu.com/s?word=%E6%B2%B3%E5%8D%97%E4%B8%80%E8%A3%81%E7%BC%9D%E5%BA%97%E7%81%AB%E4%BA%86+%E4%BF%AE%E8%A1%A3%E6%9C%8D%E4%B9%9F%E8%A6%81%E6%8E%92%E9%98%9F&sa=fyb_news"
   },
   {
-   "title": "金融监管部门要求提前退保系谣言",
-   "link": "https://m.baidu.com/s?word=%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E8%A6%81%E6%B1%82%E6%8F%90%E5%89%8D%E9%80%80%E4%BF%9D%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news"
+   "title": "日常接触购物小票会致癌？谣言",
+   "link": "https://m.baidu.com/s?word=%E6%97%A5%E5%B8%B8%E6%8E%A5%E8%A7%A6%E8%B4%AD%E7%89%A9%E5%B0%8F%E7%A5%A8%E4%BC%9A%E8%87%B4%E7%99%8C%EF%BC%9F%E8%B0%A3%E8%A8%80&sa=fyb_news"
   },
   {
-   "title": "中国游客接连失联 泰警方发保护措施",
-   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E6%B8%B8%E5%AE%A2%E6%8E%A5%E8%BF%9E%E5%A4%B1%E8%81%94+%E6%B3%B0%E8%AD%A6%E6%96%B9%E5%8F%91%E4%BF%9D%E6%8A%A4%E6%8E%AA%E6%96%BD&sa=fyb_news"
+   "title": "沈海高速大量车辆滞留隧道内",
+   "link": "https://m.baidu.com/s?word=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E5%A4%A7%E9%87%8F%E8%BD%A6%E8%BE%86%E6%BB%9E%E7%95%99%E9%9A%A7%E9%81%93%E5%86%85&sa=fyb_news"
   },
   {
-   "title": "金锣火腿肠被指发霉 监管部门介入",
-   "link": "https://m.baidu.com/s?word=%E9%87%91%E9%94%A3%E7%81%AB%E8%85%BF%E8%82%A0%E8%A2%AB%E6%8C%87%E5%8F%91%E9%9C%89+%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E4%BB%8B%E5%85%A5&sa=fyb_news"
+   "title": "刘冲就《VOGUE》编辑挂人事件道歉",
+   "link": "https://m.baidu.com/s?word=%E5%88%98%E5%86%B2%E5%B0%B1%E3%80%8AVOGUE%E3%80%8B%E7%BC%96%E8%BE%91%E6%8C%82%E4%BA%BA%E4%BA%8B%E4%BB%B6%E9%81%93%E6%AD%89&sa=fyb_news"
   },
   {
-   "title": "老虎趴在栅栏前集体“吃瓜”",
-   "link": "https://m.baidu.com/s?word=%E8%80%81%E8%99%8E%E8%B6%B4%E5%9C%A8%E6%A0%85%E6%A0%8F%E5%89%8D%E9%9B%86%E4%BD%93%E2%80%9C%E5%90%83%E7%93%9C%E2%80%9D&sa=fyb_news"
+   "title": "又一批沉睡17年的比特币地址被激活",
+   "link": "https://m.baidu.com/s?word=%E5%8F%88%E4%B8%80%E6%89%B9%E6%B2%89%E7%9D%A117%E5%B9%B4%E7%9A%84%E6%AF%94%E7%89%B9%E5%B8%81%E5%9C%B0%E5%9D%80%E8%A2%AB%E6%BF%80%E6%B4%BB&sa=fyb_news"
   }
  ],
  "ai": [
