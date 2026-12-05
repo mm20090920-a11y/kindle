@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "updatedAt": "2026-12-05 17:16",
+ "updatedAt": "2026-12-05 20:35",
  "stocks": [
   {
    "name": "上证指数",
@@ -177,43 +177,43 @@
  },
  "forex": [],
  "btc": {
-  "usd": "43,095",
-  "cny": "287,362",
-  "pct": "-14.72%",
+  "usd": "43,142",
+  "cny": "287,677",
+  "pct": "-10.66%",
   "up": false,
   "trend": [
-   50610.09,
-   49615.97,
-   49659.07,
-   49357.47,
-   48244.43,
-   48546.74,
-   48013.56,
-   48130.0,
-   44574.33,
-   45195.97,
-   44761.39,
-   44069.51,
-   44482.55,
-   44153.89,
-   44228.37,
-   44659.07,
-   44808.27,
-   44438.52,
-   44816.26,
-   45119.93,
-   44960.53,
-   45048.8,
-   44480.76,
-   42672.31,
-   43885.29,
-   43109.67,
-   41713.66,
-   41566.61,
-   43445.56,
-   42697.06,
-   42411.31,
-   42333.31
+   48530.3,
+   48217.25,
+   48429.16,
+   45798.89,
+   45894.11,
+   45259.97,
+   44488.8,
+   43411.32,
+   43690.94,
+   44286.86,
+   44598.33,
+   44407.39,
+   44893.38,
+   44928.6,
+   44828.23,
+   44727.87,
+   45146.64,
+   44477.36,
+   44749.73,
+   43578.2,
+   43961.57,
+   42411.35,
+   41195.32,
+   42103.19,
+   42934.16,
+   42771.98,
+   42139.17,
+   42892.2,
+   44378.19,
+   43992.94,
+   43339.33,
+   42925.3
   ]
  },
  "weibo": [],
@@ -244,40 +244,40 @@
    "link": "https://m.baidu.com/s?word=%E7%94%B0%E6%9B%A6%E8%96%87%E8%8E%B7%E5%B0%96%E5%8F%AB%E5%A5%B3%E6%BC%94%E5%91%98%E5%A5%96&sa=fyb_news"
   },
   {
-   "title": "父母给精神发育迟滞女儿留千万遗产",
-   "link": "https://m.baidu.com/s?word=%E7%88%B6%E6%AF%8D%E7%BB%99%E7%B2%BE%E7%A5%9E%E5%8F%91%E8%82%B2%E8%BF%9F%E6%BB%9E%E5%A5%B3%E5%84%BF%E7%95%99%E5%8D%83%E4%B8%87%E9%81%97%E4%BA%A7&sa=fyb_news"
+   "title": "遭围殴身亡华人厨师每天工作超11小时",
+   "link": "https://m.baidu.com/s?word=%E9%81%AD%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%AF%8F%E5%A4%A9%E5%B7%A5%E4%BD%9C%E8%B6%8511%E5%B0%8F%E6%97%B6&sa=fyb_news"
   },
   {
    "title": "陆毅女儿出道首秀",
    "link": "https://m.baidu.com/s?word=%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E5%87%BA%E9%81%93%E9%A6%96%E7%A7%80&sa=fyb_news"
   },
   {
-   "title": "遭围殴身亡华人厨师每天工作超11小时",
-   "link": "https://m.baidu.com/s?word=%E9%81%AD%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%AF%8F%E5%A4%A9%E5%B7%A5%E4%BD%9C%E8%B6%8511%E5%B0%8F%E6%97%B6&sa=fyb_news"
+   "title": "马斯克回应“冯骥之问”",
+   "link": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%9B%9E%E5%BA%94%E2%80%9C%E5%86%AF%E9%AA%A5%E4%B9%8B%E9%97%AE%E2%80%9D&sa=fyb_news"
   },
   {
    "title": "国务院安委会对福建隧道火灾挂牌督办",
    "link": "https://m.baidu.com/s?word=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E5%AF%B9%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E&sa=fyb_news"
   },
   {
-   "title": "小区禁止外卖上楼 机器人送1次0.99元",
-   "link": "https://m.baidu.com/s?word=%E5%B0%8F%E5%8C%BA%E7%A6%81%E6%AD%A2%E5%A4%96%E5%8D%96%E4%B8%8A%E6%A5%BC+%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%811%E6%AC%A10.99%E5%85%83&sa=fyb_news"
+   "title": "父母给精神发育迟滞女儿留千万遗产",
+   "link": "https://m.baidu.com/s?word=%E7%88%B6%E6%AF%8D%E7%BB%99%E7%B2%BE%E7%A5%9E%E5%8F%91%E8%82%B2%E8%BF%9F%E6%BB%9E%E5%A5%B3%E5%84%BF%E7%95%99%E5%8D%83%E4%B8%87%E9%81%97%E4%BA%A7&sa=fyb_news"
   },
   {
    "title": "两人街头摆拍“殴打老人”被行拘",
    "link": "https://m.baidu.com/s?word=%E4%B8%A4%E4%BA%BA%E8%A1%97%E5%A4%B4%E6%91%86%E6%8B%8D%E2%80%9C%E6%AE%B4%E6%89%93%E8%80%81%E4%BA%BA%E2%80%9D%E8%A2%AB%E8%A1%8C%E6%8B%98&sa=fyb_news"
   },
   {
-   "title": "火焰笼罩全身 消防员死战不退救11人",
-   "link": "https://m.baidu.com/s?word=%E7%81%AB%E7%84%B0%E7%AC%BC%E7%BD%A9%E5%85%A8%E8%BA%AB+%E6%B6%88%E9%98%B2%E5%91%98%E6%AD%BB%E6%88%98%E4%B8%8D%E9%80%80%E6%95%9111%E4%BA%BA&sa=fyb_news"
+   "title": "狂揽近800万元？赵露思卖耳机大赚",
+   "link": "https://m.baidu.com/s?word=%E7%8B%82%E6%8F%BD%E8%BF%91800%E4%B8%87%E5%85%83%EF%BC%9F%E8%B5%B5%E9%9C%B2%E6%80%9D%E5%8D%96%E8%80%B3%E6%9C%BA%E5%A4%A7%E8%B5%9A&sa=fyb_news"
   },
   {
    "title": "爱奇艺年度剧王《逐玉》",
    "link": "https://m.baidu.com/s?word=%E7%88%B1%E5%A5%87%E8%89%BA%E5%B9%B4%E5%BA%A6%E5%89%A7%E7%8E%8B%E3%80%8A%E9%80%90%E7%8E%89%E3%80%8B&sa=fyb_news"
   },
   {
-   "title": "领导叫我拍竖屏但是太难了",
-   "link": "https://m.baidu.com/s?word=%E9%A2%86%E5%AF%BC%E5%8F%AB%E6%88%91%E6%8B%8D%E7%AB%96%E5%B1%8F%E4%BD%86%E6%98%AF%E5%A4%AA%E9%9A%BE%E4%BA%86&sa=fyb_news"
+   "title": "丽江罗马斗兽场被拆：与当地风貌不符",
+   "link": "https://m.baidu.com/s?word=%E4%B8%BD%E6%B1%9F%E7%BD%97%E9%A9%AC%E6%96%97%E5%85%BD%E5%9C%BA%E8%A2%AB%E6%8B%86%EF%BC%9A%E4%B8%8E%E5%BD%93%E5%9C%B0%E9%A3%8E%E8%B2%8C%E4%B8%8D%E7%AC%A6&sa=fyb_news"
   }
  ],
  "ai": [
