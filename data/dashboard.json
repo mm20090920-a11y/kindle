@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updatedAt": "2026-12-07 15:28",
+ "updatedAt": "2026-12-07 21:57",
  "stocks": [
   {
    "name": "上证指数",
@@ -169,51 +169,51 @@
  ],
  "gold": {
   "name": "黄金·伦敦金",
-  "value": "3772.06",
+  "value": "3780.50",
   "unit": "美元/盎司",
-  "change": "-22.86",
-  "pct": "-0.60%",
+  "change": "-14.42",
+  "pct": "-0.38%",
   "up": false
  },
  "forex": [],
  "btc": {
-  "usd": "47,119",
-  "cny": "314,183",
-  "pct": "+1.22%",
+  "usd": "47,770",
+  "cny": "318,483",
+  "pct": "+2.73%",
   "up": true,
   "trend": [
-   46718.63,
-   46690.69,
-   46671.32,
-   46434.46,
-   45980.81,
-   46065.57,
-   46641.53,
-   46778.52,
-   46604.96,
-   46389.57,
-   45781.43,
-   46320.37,
-   46436.12,
-   46096.97,
-   46577.26,
-   46964.81,
-   46840.43,
-   47128.18,
-   47494.23,
-   47568.24,
-   48119.08,
-   48075.66,
-   47865.23,
-   48402.54,
-   48381.36,
-   47963.25,
-   47584.29,
-   47793.38,
-   47149.6,
-   46515.32,
-   46596.42,
-   46605.09
+   46496.95,
+   45876.78,
+   46391.48,
+   46550.65,
+   46153.76,
+   46151.5,
+   46974.98,
+   46968.15,
+   47166.22,
+   47345.27,
+   47731.78,
+   48137.21,
+   48088.57,
+   47793.12,
+   48278.47,
+   48653.16,
+   48092.39,
+   47591.87,
+   47690.23,
+   47358.3,
+   46807.48,
+   46693.91,
+   46412.96,
+   47215.56,
+   47607.27,
+   47479.05,
+   47224.08,
+   47744.04,
+   47491.32,
+   47733.89,
+   47640.56,
+   47543.43
   ]
  },
  "weibo": [],
@@ -236,48 +236,48 @@
    "link": "https://m.baidu.com/s?word=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news"
   },
   {
-   "title": "外卖进村 乡镇有了外卖骑手",
-   "link": "https://m.baidu.com/s?word=%E5%A4%96%E5%8D%96%E8%BF%9B%E6%9D%91+%E4%B9%A1%E9%95%87%E6%9C%89%E4%BA%86%E5%A4%96%E5%8D%96%E9%AA%91%E6%89%8B&sa=fyb_news"
+   "title": "又一亚裔乘客纽约地铁遇袭 民众奔逃",
+   "link": "https://m.baidu.com/s?word=%E5%8F%88%E4%B8%80%E4%BA%9A%E8%A3%94%E4%B9%98%E5%AE%A2%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E9%81%87%E8%A2%AD+%E6%B0%91%E4%BC%97%E5%A5%94%E9%80%83&sa=fyb_news"
   },
   {
-   "title": "许昕秀乒乓绝技 甲亢哥一脸震惊",
-   "link": "https://m.baidu.com/s?word=%E8%AE%B8%E6%98%95%E7%A7%80%E4%B9%92%E4%B9%93%E7%BB%9D%E6%8A%80+%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%80%E8%84%B8%E9%9C%87%E6%83%8A&sa=fyb_news"
+   "title": "波兰总理抵达北京 随行人员大包小包",
+   "link": "https://m.baidu.com/s?word=%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC+%E9%9A%8F%E8%A1%8C%E4%BA%BA%E5%91%98%E5%A4%A7%E5%8C%85%E5%B0%8F%E5%8C%85&sa=fyb_news"
   },
   {
    "title": "航展现场惊现“齐天大圣”",
    "link": "https://m.baidu.com/s?word=%E8%88%AA%E5%B1%95%E7%8E%B0%E5%9C%BA%E6%83%8A%E7%8E%B0%E2%80%9C%E9%BD%90%E5%A4%A9%E5%A4%A7%E5%9C%A3%E2%80%9D&sa=fyb_news"
   },
   {
-   "title": "纽约地铁又一起命案",
-   "link": "https://m.baidu.com/s?word=%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E5%8F%88%E4%B8%80%E8%B5%B7%E5%91%BD%E6%A1%88&sa=fyb_news"
+   "title": "谭乔自曝辞职时存款不到10万元",
+   "link": "https://m.baidu.com/s?word=%E8%B0%AD%E4%B9%94%E8%87%AA%E6%9B%9D%E8%BE%9E%E8%81%8C%E6%97%B6%E5%AD%98%E6%AC%BE%E4%B8%8D%E5%88%B010%E4%B8%87%E5%85%83&sa=fyb_news"
   },
   {
    "title": "贾玲短视频账号停更10个月",
    "link": "https://m.baidu.com/s?word=%E8%B4%BE%E7%8E%B2%E7%9F%AD%E8%A7%86%E9%A2%91%E8%B4%A6%E5%8F%B7%E5%81%9C%E6%9B%B410%E4%B8%AA%E6%9C%88&sa=fyb_news"
   },
   {
-   "title": "19岁女生杭州跑半马确诊热射病",
-   "link": "https://m.baidu.com/s?word=19%E5%B2%81%E5%A5%B3%E7%94%9F%E6%9D%AD%E5%B7%9E%E8%B7%91%E5%8D%8A%E9%A9%AC%E7%A1%AE%E8%AF%8A%E7%83%AD%E5%B0%84%E7%97%85&sa=fyb_news"
+   "title": "巴特尔任自然资源部党组书记",
+   "link": "https://m.baidu.com/s?word=%E5%B7%B4%E7%89%B9%E5%B0%94%E4%BB%BB%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8%E5%85%9A%E7%BB%84%E4%B9%A6%E8%AE%B0&sa=fyb_news"
   },
   {
-   "title": "谭乔自曝辞职时存款不到10万元",
-   "link": "https://m.baidu.com/s?word=%E8%B0%AD%E4%B9%94%E8%87%AA%E6%9B%9D%E8%BE%9E%E8%81%8C%E6%97%B6%E5%AD%98%E6%AC%BE%E4%B8%8D%E5%88%B010%E4%B8%87%E5%85%83&sa=fyb_news"
+   "title": "下完大雪找不到自己的车了",
+   "link": "https://m.baidu.com/s?word=%E4%B8%8B%E5%AE%8C%E5%A4%A7%E9%9B%AA%E6%89%BE%E4%B8%8D%E5%88%B0%E8%87%AA%E5%B7%B1%E7%9A%84%E8%BD%A6%E4%BA%86&sa=fyb_news"
   },
   {
    "title": "国家数据集团发布严正声明",
    "link": "https://m.baidu.com/s?word=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E9%9B%86%E5%9B%A2%E5%8F%91%E5%B8%83%E4%B8%A5%E6%AD%A3%E5%A3%B0%E6%98%8E&sa=fyb_news"
   },
   {
-   "title": "解放军挎包挂“一定要解放台湾”徽章",
-   "link": "https://m.baidu.com/s?word=%E8%A7%A3%E6%94%BE%E5%86%9B%E6%8C%8E%E5%8C%85%E6%8C%82%E2%80%9C%E4%B8%80%E5%AE%9A%E8%A6%81%E8%A7%A3%E6%94%BE%E5%8F%B0%E6%B9%BE%E2%80%9D%E5%BE%BD%E7%AB%A0&sa=fyb_news"
+   "title": "微信11月更新10大功能",
+   "link": "https://m.baidu.com/s?word=%E5%BE%AE%E4%BF%A111%E6%9C%88%E6%9B%B4%E6%96%B010%E5%A4%A7%E5%8A%9F%E8%83%BD&sa=fyb_news"
   },
   {
-   "title": "俞敏洪发文谈疝气手术感悟",
-   "link": "https://m.baidu.com/s?word=%E4%BF%9E%E6%95%8F%E6%B4%AA%E5%8F%91%E6%96%87%E8%B0%88%E7%96%9D%E6%B0%94%E6%89%8B%E6%9C%AF%E6%84%9F%E6%82%9F&sa=fyb_news"
+   "title": "外卖进村 乡镇有了外卖骑手",
+   "link": "https://m.baidu.com/s?word=%E5%A4%96%E5%8D%96%E8%BF%9B%E6%9D%91+%E4%B9%A1%E9%95%87%E6%9C%89%E4%BA%86%E5%A4%96%E5%8D%96%E9%AA%91%E6%89%8B&sa=fyb_news"
   },
   {
-   "title": "美股纳指低开1.4% 特斯拉跌超11%",
-   "link": "https://m.baidu.com/s?word=%E7%BE%8E%E8%82%A1%E7%BA%B3%E6%8C%87%E4%BD%8E%E5%BC%801.4%25+%E7%89%B9%E6%96%AF%E6%8B%89%E8%B7%8C%E8%B6%8511%25&sa=fyb_news"
+   "title": "纽约地铁又一起命案",
+   "link": "https://m.baidu.com/s?word=%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E5%8F%88%E4%B8%80%E8%B5%B7%E5%91%BD%E6%A1%88&sa=fyb_news"
   }
  ],
  "ai": [
