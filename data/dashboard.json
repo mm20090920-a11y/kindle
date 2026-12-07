@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updatedAt": "2026-12-07 08:16",
+ "updatedAt": "2026-12-07 15:28",
  "stocks": [
   {
    "name": "上证指数",
@@ -127,9 +127,9 @@
   },
   {
    "name": "恒生指数",
-   "value": "22348.61",
-   "change": "+76.09",
-   "pct": "+0.34%",
+   "value": "22351.86",
+   "change": "+79.34",
+   "pct": "+0.36%",
    "up": true,
    "trend": [
     22337.25,
@@ -169,181 +169,115 @@
  ],
  "gold": {
   "name": "黄金·伦敦金",
-  "value": "3789.85",
+  "value": "3772.06",
   "unit": "美元/盎司",
-  "change": "-5.07",
-  "pct": "-0.13%",
+  "change": "-22.86",
+  "pct": "-0.60%",
   "up": false
  },
- "forex": [
-  {
-   "name": "美元",
-   "value": "6.674"
-  },
-  {
-   "name": "欧元",
-   "value": "7.219"
-  },
-  {
-   "name": "港币",
-   "value": "0.852"
-  },
-  {
-   "name": "100日元",
-   "value": "4.152"
-  }
- ],
+ "forex": [],
  "btc": {
-  "usd": "48,120",
-  "cny": "320,819",
-  "pct": "+9.54%",
+  "usd": "47,119",
+  "cny": "314,183",
+  "pct": "+1.22%",
   "up": true,
   "trend": [
-   43841.31,
-   43709.13,
-   44341.17,
-   44811.37,
-   45100.78,
-   44911.66,
-   46814.08,
-   46585.46,
-   45942.93,
-   45809.27,
-   46549.32,
-   46862.79,
-   46651.73,
-   46559.42,
-   46042.6,
-   46073.73,
-   46581.7,
-   46597.06,
-   46568.72,
-   45869.16,
-   46247.05,
-   46426.3,
-   46455.33,
-   46202.3,
-   46994.89,
-   47250.54,
-   47087.83,
-   47396.41,
-   47793.6,
-   47922.05,
-   48285.96,
-   48104.69
+   46718.63,
+   46690.69,
+   46671.32,
+   46434.46,
+   45980.81,
+   46065.57,
+   46641.53,
+   46778.52,
+   46604.96,
+   46389.57,
+   45781.43,
+   46320.37,
+   46436.12,
+   46096.97,
+   46577.26,
+   46964.81,
+   46840.43,
+   47128.18,
+   47494.23,
+   47568.24,
+   48119.08,
+   48075.66,
+   47865.23,
+   48402.54,
+   48381.36,
+   47963.25,
+   47584.29,
+   47793.38,
+   47149.6,
+   46515.32,
+   46596.42,
+   46605.09
   ]
  },
  "weibo": [],
- "zhihu": [
-  {
-   "title": "华人厨师在纽约地铁遇袭身亡后，特朗普喊话称可帮助纽约摆脱犯罪，释放了什么信号？这是在避重就轻吗？",
-   "link": "https://www.zhihu.com/question/2113205883715055769"
-  },
-  {
-   "title": "3 元苹果裹糖衣卖 20 元成网红爆款，这类网红甜品为何多是一阵风？",
-   "link": "https://www.zhihu.com/question/2111614666438881617"
-  },
-  {
-   "title": "量子纠缠现象太神奇了，两个粒子能瞬间相互影响，哪怕离得超级远，这背后的原理是什么呢？",
-   "link": "https://www.zhihu.com/question/1896276750821995104"
-  },
-  {
-   "title": "为什么家财万贯的奇异博士，只是因为遭遇了一场小车祸导致手骨折了，就彻底返贫了呢？",
-   "link": "https://www.zhihu.com/question/1986437554686431337"
-  },
-  {
-   "title": "姚安娜有什么品牌号召力，为什么那么多企业找她代言？",
-   "link": "https://www.zhihu.com/question/2109702846753121517"
-  },
-  {
-   "title": "内塔尼亚胡将下台，对手已成功组阁，意味着什么？以色列政局将发生哪些变化？",
-   "link": "https://www.zhihu.com/question/2113185922208626009"
-  },
-  {
-   "title": "iPhone18 全球首发 9G 内存，苹果推出 9G 这种特殊内存规格有哪些考量？",
-   "link": "https://www.zhihu.com/question/2111015419473565381"
-  },
-  {
-   "title": "顺丰回应子公司被暂停军采资格，已成立专项工作组，如实配合核查，此事对顺丰影响有多大？",
-   "link": "https://www.zhihu.com/question/2112167218247229740"
-  },
-  {
-   "title": "杨鸣称中国篮球逐渐足球化失去造血能力，换什么教练都意义不大，该观点是否点中男篮现存核心问题？",
-   "link": "https://www.zhihu.com/question/2113080754032924320"
-  },
-  {
-   "title": "一个跟你关系不好的同事对你说「你是垃圾袋吗？这么能装」，该怎么回怼她？",
-   "link": "https://www.zhihu.com/question/9777050257"
-  },
-  {
-   "title": "工行 2025 年总资产达 53.48 万亿，成全球首家突破 50 万亿的银行，怎样解读这一业绩？",
-   "link": "https://www.zhihu.com/question/2021335803838685253"
-  },
-  {
-   "title": "美股「通宵交易」倒计时，超四分之三的美国买方交易员反对，亚洲资金成争夺焦点，对全球资产定价有何影响？",
-   "link": "https://www.zhihu.com/question/2112662080553862325"
-  }
- ],
+ "zhihu": [],
  "baidu": [
   {
-   "title": "为人民抒怀 为时代放歌",
-   "link": "https://m.baidu.com/s?word=%E4%B8%BA%E4%BA%BA%E6%B0%91%E6%8A%92%E6%80%80+%E4%B8%BA%E6%97%B6%E4%BB%A3%E6%94%BE%E6%AD%8C&sa=fyb_news"
+   "title": "习近平主持党外人士座谈会",
+   "link": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E6%8C%81%E5%85%9A%E5%A4%96%E4%BA%BA%E5%A3%AB%E5%BA%A7%E8%B0%88%E4%BC%9A&sa=fyb_news"
   },
   {
-   "title": "梁杰财在纽约遇袭身亡 外交部回应",
-   "link": "https://m.baidu.com/s?word=%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%9C%A8%E7%BA%BD%E7%BA%A6%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1+%E5%A4%96%E4%BA%A4%E9%83%A8%E5%9B%9E%E5%BA%94&sa=fyb_news"
+   "title": "中央定调2027年经济 释放重要信号",
+   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E+%E9%87%8A%E6%94%BE%E9%87%8D%E8%A6%81%E4%BF%A1%E5%8F%B7&sa=fyb_news"
   },
   {
-   "title": "中方回应中国男子在日推人坠轨致死",
-   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B8%AD%E5%9B%BD%E7%94%B7%E5%AD%90%E5%9C%A8%E6%97%A5%E6%8E%A8%E4%BA%BA%E5%9D%A0%E8%BD%A8%E8%87%B4%E6%AD%BB&sa=fyb_news"
+   "title": "俄中将盯中国武器40分钟",
+   "link": "https://m.baidu.com/s?word=%E4%BF%84%E4%B8%AD%E5%B0%86%E7%9B%AF%E4%B8%AD%E5%9B%BD%E6%AD%A6%E5%99%A840%E5%88%86%E9%92%9F&sa=fyb_news"
   },
   {
-   "title": "开局之年新兴赛道活力涌现",
-   "link": "https://m.baidu.com/s?word=%E5%BC%80%E5%B1%80%E4%B9%8B%E5%B9%B4%E6%96%B0%E5%85%B4%E8%B5%9B%E9%81%93%E6%B4%BB%E5%8A%9B%E6%B6%8C%E7%8E%B0&sa=fyb_news"
+   "title": "多地迎“雪假” 学生怎么过",
+   "link": "https://m.baidu.com/s?word=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news"
   },
   {
-   "title": "华人厨师遇害案12岁嫌疑人否认指控",
-   "link": "https://m.baidu.com/s?word=%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%87%E5%AE%B3%E6%A1%8812%E5%B2%81%E5%AB%8C%E7%96%91%E4%BA%BA%E5%90%A6%E8%AE%A4%E6%8C%87%E6%8E%A7&sa=fyb_news"
+   "title": "外卖进村 乡镇有了外卖骑手",
+   "link": "https://m.baidu.com/s?word=%E5%A4%96%E5%8D%96%E8%BF%9B%E6%9D%91+%E4%B9%A1%E9%95%87%E6%9C%89%E4%BA%86%E5%A4%96%E5%8D%96%E9%AA%91%E6%89%8B&sa=fyb_news"
   },
   {
-   "title": "歼-20A战机 眨眼没",
-   "link": "https://m.baidu.com/s?word=%E6%AD%BC-20A%E6%88%98%E6%9C%BA+%E7%9C%A8%E7%9C%BC%E6%B2%A1&sa=fyb_news"
+   "title": "许昕秀乒乓绝技 甲亢哥一脸震惊",
+   "link": "https://m.baidu.com/s?word=%E8%AE%B8%E6%98%95%E7%A7%80%E4%B9%92%E4%B9%93%E7%BB%9D%E6%8A%80+%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%80%E8%84%B8%E9%9C%87%E6%83%8A&sa=fyb_news"
   },
   {
-   "title": "官方证实：梁杰财是中国公民",
-   "link": "https://m.baidu.com/s?word=%E5%AE%98%E6%96%B9%E8%AF%81%E5%AE%9E%EF%BC%9A%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91&sa=fyb_news"
+   "title": "航展现场惊现“齐天大圣”",
+   "link": "https://m.baidu.com/s?word=%E8%88%AA%E5%B1%95%E7%8E%B0%E5%9C%BA%E6%83%8A%E7%8E%B0%E2%80%9C%E9%BD%90%E5%A4%A9%E5%A4%A7%E5%9C%A3%E2%80%9D&sa=fyb_news"
   },
   {
-   "title": "沙特球员一脚踢飞老鼠染红",
-   "link": "https://m.baidu.com/s?word=%E6%B2%99%E7%89%B9%E7%90%83%E5%91%98%E4%B8%80%E8%84%9A%E8%B8%A2%E9%A3%9E%E8%80%81%E9%BC%A0%E6%9F%93%E7%BA%A2&sa=fyb_news"
+   "title": "纽约地铁又一起命案",
+   "link": "https://m.baidu.com/s?word=%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E5%8F%88%E4%B8%80%E8%B5%B7%E5%91%BD%E6%A1%88&sa=fyb_news"
   },
   {
-   "title": "南天门计划亮相 外国军人不停拍拍拍",
-   "link": "https://m.baidu.com/s?word=%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E4%BA%AE%E7%9B%B8+%E5%A4%96%E5%9B%BD%E5%86%9B%E4%BA%BA%E4%B8%8D%E5%81%9C%E6%8B%8D%E6%8B%8D%E6%8B%8D&sa=fyb_news"
+   "title": "贾玲短视频账号停更10个月",
+   "link": "https://m.baidu.com/s?word=%E8%B4%BE%E7%8E%B2%E7%9F%AD%E8%A7%86%E9%A2%91%E8%B4%A6%E5%8F%B7%E5%81%9C%E6%9B%B410%E4%B8%AA%E6%9C%88&sa=fyb_news"
   },
   {
-   "title": "教育部：中小学幼儿园100%设置护学岗",
-   "link": "https://m.baidu.com/s?word=%E6%95%99%E8%82%B2%E9%83%A8%EF%BC%9A%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD100%25%E8%AE%BE%E7%BD%AE%E6%8A%A4%E5%AD%A6%E5%B2%97&sa=fyb_news"
+   "title": "19岁女生杭州跑半马确诊热射病",
+   "link": "https://m.baidu.com/s?word=19%E5%B2%81%E5%A5%B3%E7%94%9F%E6%9D%AD%E5%B7%9E%E8%B7%91%E5%8D%8A%E9%A9%AC%E7%A1%AE%E8%AF%8A%E7%83%AD%E5%B0%84%E7%97%85&sa=fyb_news"
   },
   {
-   "title": "107个快递薅光老人养老钱",
-   "link": "https://m.baidu.com/s?word=107%E4%B8%AA%E5%BF%AB%E9%80%92%E8%96%85%E5%85%89%E8%80%81%E4%BA%BA%E5%85%BB%E8%80%81%E9%92%B1&sa=fyb_news"
+   "title": "谭乔自曝辞职时存款不到10万元",
+   "link": "https://m.baidu.com/s?word=%E8%B0%AD%E4%B9%94%E8%87%AA%E6%9B%9D%E8%BE%9E%E8%81%8C%E6%97%B6%E5%AD%98%E6%AC%BE%E4%B8%8D%E5%88%B010%E4%B8%87%E5%85%83&sa=fyb_news"
   },
   {
-   "title": "“签到赚钱”？警惕养老类App诈骗",
-   "link": "https://m.baidu.com/s?word=%E2%80%9C%E7%AD%BE%E5%88%B0%E8%B5%9A%E9%92%B1%E2%80%9D%EF%BC%9F%E8%AD%A6%E6%83%95%E5%85%BB%E8%80%81%E7%B1%BBApp%E8%AF%88%E9%AA%97&sa=fyb_news"
+   "title": "国家数据集团发布严正声明",
+   "link": "https://m.baidu.com/s?word=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E9%9B%86%E5%9B%A2%E5%8F%91%E5%B8%83%E4%B8%A5%E6%AD%A3%E5%A3%B0%E6%98%8E&sa=fyb_news"
   },
   {
-   "title": "特朗普批准为梁杰财家属发放签证",
-   "link": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%B9%E5%87%86%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%AE%B6%E5%B1%9E%E5%8F%91%E6%94%BE%E7%AD%BE%E8%AF%81&sa=fyb_news"
+   "title": "解放军挎包挂“一定要解放台湾”徽章",
+   "link": "https://m.baidu.com/s?word=%E8%A7%A3%E6%94%BE%E5%86%9B%E6%8C%8E%E5%8C%85%E6%8C%82%E2%80%9C%E4%B8%80%E5%AE%9A%E8%A6%81%E8%A7%A3%E6%94%BE%E5%8F%B0%E6%B9%BE%E2%80%9D%E5%BE%BD%E7%AB%A0&sa=fyb_news"
   },
   {
-   "title": "甲亢哥再次开启中国行 全中文表白",
-   "link": "https://m.baidu.com/s?word=%E7%94%B2%E4%BA%A2%E5%93%A5%E5%86%8D%E6%AC%A1%E5%BC%80%E5%90%AF%E4%B8%AD%E5%9B%BD%E8%A1%8C+%E5%85%A8%E4%B8%AD%E6%96%87%E8%A1%A8%E7%99%BD&sa=fyb_news"
+   "title": "俞敏洪发文谈疝气手术感悟",
+   "link": "https://m.baidu.com/s?word=%E4%BF%9E%E6%95%8F%E6%B4%AA%E5%8F%91%E6%96%87%E8%B0%88%E7%96%9D%E6%B0%94%E6%89%8B%E6%9C%AF%E6%84%9F%E6%82%9F&sa=fyb_news"
   },
   {
-   "title": "A股收评：创业板指跌2.25%",
-   "link": "https://m.baidu.com/s?word=A%E8%82%A1%E6%94%B6%E8%AF%84%EF%BC%9A%E5%88%9B%E4%B8%9A%E6%9D%BF%E6%8C%87%E8%B7%8C2.25%25&sa=fyb_news"
+   "title": "美股纳指低开1.4% 特斯拉跌超11%",
+   "link": "https://m.baidu.com/s?word=%E7%BE%8E%E8%82%A1%E7%BA%B3%E6%8C%87%E4%BD%8E%E5%BC%801.4%25+%E7%89%B9%E6%96%AF%E6%8B%89%E8%B7%8C%E8%B6%8511%25&sa=fyb_news"
   }
  ],
  "ai": [
