@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updatedAt": "2026-12-12 01:35",
+ "updatedAt": "2026-12-12 05:54",
  "stocks": [
   {
    "name": "上证指数",
@@ -178,172 +178,184 @@
  "forex": [
   {
    "name": "美元",
-   "value": "6.692"
+   "value": "6.692",
+   "change": "+0.0000",
+   "pct": "+0.00%",
+   "up": true
   },
   {
    "name": "欧元",
-   "value": "7.219"
+   "value": "7.219",
+   "change": "-0.0001",
+   "pct": "-0.00%",
+   "up": false
   },
   {
    "name": "港币",
-   "value": "0.855"
+   "value": "0.855",
+   "change": "-0.0005",
+   "pct": "-0.05%",
+   "up": false
   },
   {
    "name": "100日元",
-   "value": "4.146"
+   "value": "4.146",
+   "change": "+0.0000",
+   "pct": "+0.00%",
+   "up": true
   }
  ],
  "btc": {
-  "usd": "47,522",
-  "cny": "317,392",
-  "pct": "+0.75%",
+  "usd": "47,517",
+  "cny": "317,353",
+  "pct": "+1.81%",
   "up": true,
   "trend": [
-   47192.82,
-   47099.97,
-   46464.48,
-   46569.4,
-   46927.03,
-   46714.07,
-   46560.21,
-   46880.01,
-   46654.67,
-   46283.53,
-   46427.11,
-   46713.43,
-   46742.41,
-   47040.67,
-   46825.14,
-   46694.0,
-   46652.81,
-   46618.4,
-   45812.22,
-   46444.58,
-   46667.37,
-   46776.37,
-   46935.3,
-   46786.79,
-   46649.4,
-   46462.27,
-   46550.51,
-   46729.26,
-   46730.36,
-   46879.8,
-   46985.34,
-   47180.67
+   46651.12,
+   46782.43,
+   46851.51,
+   46381.06,
+   46524.71,
+   46566.24,
+   46804.32,
+   46806.91,
+   46835.56,
+   46792.14,
+   46747.35,
+   46374.24,
+   45805.51,
+   46351.62,
+   46832.49,
+   46931.93,
+   47005.59,
+   46757.54,
+   46655.73,
+   46585.75,
+   46550.44,
+   46657.17,
+   46681.24,
+   46784.27,
+   46970.87,
+   47197.18,
+   47453.51,
+   47486.56,
+   47359.96,
+   47461.32,
+   47455.1,
+   47636.73
   ]
  },
  "weibo": [
   {
-   "title": "网友喊话茶百道下架苹果糖",
-   "link": "https://s.weibo.com/weibo?q=%E7%BD%91%E5%8F%8B%E5%96%8A%E8%AF%9D%E8%8C%B6%E7%99%BE%E9%81%93%E4%B8%8B%E6%9E%B6%E8%8B%B9%E6%9E%9C%E7%B3%96"
+   "title": "四级翻译",
+   "link": "https://s.weibo.com/weibo?q=%E5%9B%9B%E7%BA%A7%E7%BF%BB%E8%AF%91"
   },
   {
-   "title": "波司登多平台已搜不到谷爱凌相关",
-   "link": "https://s.weibo.com/weibo?q=%E6%B3%A2%E5%8F%B8%E7%99%BB%E5%A4%9A%E5%B9%B3%E5%8F%B0%E5%B7%B2%E6%90%9C%E4%B8%8D%E5%88%B0%E8%B0%B7%E7%88%B1%E5%87%8C%E7%9B%B8%E5%85%B3"
+   "title": "四级 催婚",
+   "link": "https://s.weibo.com/weibo?q=%E5%9B%9B%E7%BA%A7%20%E5%82%AC%E5%A9%9A"
   },
   {
-   "title": "2026何以中国理想都城",
-   "link": "https://s.weibo.com/weibo?q=2026%E4%BD%95%E4%BB%A5%E4%B8%AD%E5%9B%BD%E7%90%86%E6%83%B3%E9%83%BD%E5%9F%8E"
+   "title": "青知讲说人",
+   "link": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%9F%A5%E8%AE%B2%E8%AF%B4%E4%BA%BA"
   },
   {
-   "title": "闪婚后丈夫发现妻子患精神分裂症",
-   "link": "https://s.weibo.com/weibo?q=%E9%97%AA%E5%A9%9A%E5%90%8E%E4%B8%88%E5%A4%AB%E5%8F%91%E7%8E%B0%E5%A6%BB%E5%AD%90%E6%82%A3%E7%B2%BE%E7%A5%9E%E5%88%86%E8%A3%82%E7%97%87"
+   "title": "近十年真爆剧仅15部",
+   "link": "https://s.weibo.com/weibo?q=%E8%BF%91%E5%8D%81%E5%B9%B4%E7%9C%9F%E7%88%86%E5%89%A7%E4%BB%8515%E9%83%A8"
   },
   {
-   "title": "六级",
-   "link": "https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7"
+   "title": "六级预测",
+   "link": "https://s.weibo.com/weibo?q=%E5%85%AD%E7%BA%A7%E9%A2%84%E6%B5%8B"
   },
   {
-   "title": "很少发烧的人是免疫力好还是差",
-   "link": "https://s.weibo.com/weibo?q=%E5%BE%88%E5%B0%91%E5%8F%91%E7%83%A7%E7%9A%84%E4%BA%BA%E6%98%AF%E5%85%8D%E7%96%AB%E5%8A%9B%E5%A5%BD%E8%BF%98%E6%98%AF%E5%B7%AE"
+   "title": "四级答案",
+   "link": "https://s.weibo.com/weibo?q=%E5%9B%9B%E7%BA%A7%E7%AD%94%E6%A1%88"
   },
   {
-   "title": "怼子回应和谷江山结婚",
-   "link": "https://s.weibo.com/weibo?q=%E6%80%BC%E5%AD%90%E5%9B%9E%E5%BA%94%E5%92%8C%E8%B0%B7%E6%B1%9F%E5%B1%B1%E7%BB%93%E5%A9%9A"
+   "title": "现发4预告删掉金晨王楚然打招呼镜头",
+   "link": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%8F%914%E9%A2%84%E5%91%8A%E5%88%A0%E6%8E%89%E9%87%91%E6%99%A8%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%89%93%E6%8B%9B%E5%91%BC%E9%95%9C%E5%A4%B4"
   },
   {
-   "title": "陕西一职校女生遭多人扇耳光踢打",
-   "link": "https://s.weibo.com/weibo?q=%E9%99%95%E8%A5%BF%E4%B8%80%E8%81%8C%E6%A0%A1%E5%A5%B3%E7%94%9F%E9%81%AD%E5%A4%9A%E4%BA%BA%E6%89%87%E8%80%B3%E5%85%89%E8%B8%A2%E6%89%93"
+   "title": "胡锡进谈波司登被曝下架谷爱凌物料",
+   "link": "https://s.weibo.com/weibo?q=%E8%83%A1%E9%94%A1%E8%BF%9B%E8%B0%88%E6%B3%A2%E5%8F%B8%E7%99%BB%E8%A2%AB%E6%9B%9D%E4%B8%8B%E6%9E%B6%E8%B0%B7%E7%88%B1%E5%87%8C%E7%89%A9%E6%96%99"
   },
   {
-   "title": "网友总结近十年真爆剧",
-   "link": "https://s.weibo.com/weibo?q=%E7%BD%91%E5%8F%8B%E6%80%BB%E7%BB%93%E8%BF%91%E5%8D%81%E5%B9%B4%E7%9C%9F%E7%88%86%E5%89%A7"
+   "title": "师生互扇事件舆论为何一边倒",
+   "link": "https://s.weibo.com/weibo?q=%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E4%BA%8B%E4%BB%B6%E8%88%86%E8%AE%BA%E4%B8%BA%E4%BD%95%E4%B8%80%E8%BE%B9%E5%80%92"
   },
   {
-   "title": "喜人奇妙夜3反馈",
-   "link": "https://s.weibo.com/weibo?q=%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C3%E5%8F%8D%E9%A6%88"
+   "title": "胡先煦质问网友",
+   "link": "https://s.weibo.com/weibo?q=%E8%83%A1%E5%85%88%E7%85%A6%E8%B4%A8%E9%97%AE%E7%BD%91%E5%8F%8B"
   },
   {
-   "title": "闲鱼拼多多月入六万",
-   "link": "https://s.weibo.com/weibo?q=%E9%97%B2%E9%B1%BC%E6%8B%BC%E5%A4%9A%E5%A4%9A%E6%9C%88%E5%85%A5%E5%85%AD%E4%B8%87"
+   "title": "孟子义回应身体状况",
+   "link": "https://s.weibo.com/weibo?q=%E5%AD%9F%E5%AD%90%E4%B9%89%E5%9B%9E%E5%BA%94%E8%BA%AB%E4%BD%93%E7%8A%B6%E5%86%B5"
   },
   {
-   "title": "梁杰财案13岁嫌疑人首次发声",
-   "link": "https://s.weibo.com/weibo?q=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8813%E5%B2%81%E5%AB%8C%E7%96%91%E4%BA%BA%E9%A6%96%E6%AC%A1%E5%8F%91%E5%A3%B0"
+   "title": "张萌吃鱼生感染肝吸虫",
+   "link": "https://s.weibo.com/weibo?q=%E5%BC%A0%E8%90%8C%E5%90%83%E9%B1%BC%E7%94%9F%E6%84%9F%E6%9F%93%E8%82%9D%E5%90%B8%E8%99%AB"
   }
  ],
  "zhihu": [],
  "baidu": [
   {
-   "title": "习近平主席为全球经济治理把脉开方",
-   "link": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E4%B8%BA%E5%85%A8%E7%90%83%E7%BB%8F%E6%B5%8E%E6%B2%BB%E7%90%86%E6%8A%8A%E8%84%89%E5%BC%80%E6%96%B9&sa=fyb_news"
+   "title": "看中国经济如何扎实向前",
+   "link": "https://m.baidu.com/s?word=%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%A6%82%E4%BD%95%E6%89%8E%E5%AE%9E%E5%90%91%E5%89%8D&sa=fyb_news"
   },
   {
-   "title": "机票预订量暴涨超500%！价格低至1折",
-   "link": "https://m.baidu.com/s?word=%E6%9C%BA%E7%A5%A8%E9%A2%84%E8%AE%A2%E9%87%8F%E6%9A%B4%E6%B6%A8%E8%B6%85500%25%EF%BC%81%E4%BB%B7%E6%A0%BC%E4%BD%8E%E8%87%B31%E6%8A%98&sa=fyb_news"
+   "title": "辅助生殖进医保 一年多生30万个娃",
+   "link": "https://m.baidu.com/s?word=%E8%BE%85%E5%8A%A9%E7%94%9F%E6%AE%96%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E4%B8%80%E5%B9%B4%E5%A4%9A%E7%94%9F30%E4%B8%87%E4%B8%AA%E5%A8%83&sa=fyb_news"
   },
   {
-   "title": "马来西亚总理拒绝配合美国卡中国脖子",
-   "link": "https://m.baidu.com/s?word=%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E6%80%BB%E7%90%86%E6%8B%92%E7%BB%9D%E9%85%8D%E5%90%88%E7%BE%8E%E5%9B%BD%E5%8D%A1%E4%B8%AD%E5%9B%BD%E8%84%96%E5%AD%90&sa=fyb_news"
+   "title": "“滴滴代孝”120元/小时 创业者发声",
+   "link": "https://m.baidu.com/s?word=%E2%80%9C%E6%BB%B4%E6%BB%B4%E4%BB%A3%E5%AD%9D%E2%80%9D120%E5%85%83%2F%E5%B0%8F%E6%97%B6+%E5%88%9B%E4%B8%9A%E8%80%85%E5%8F%91%E5%A3%B0&sa=fyb_news"
   },
   {
-   "title": "大国粮仓是如何交出高分答卷的",
-   "link": "https://m.baidu.com/s?word=%E5%A4%A7%E5%9B%BD%E7%B2%AE%E4%BB%93%E6%98%AF%E5%A6%82%E4%BD%95%E4%BA%A4%E5%87%BA%E9%AB%98%E5%88%86%E7%AD%94%E5%8D%B7%E7%9A%84&sa=fyb_news"
+   "title": "中央定调扩大内需和就业优先 怎么干",
+   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E6%89%A9%E5%A4%A7%E5%86%85%E9%9C%80%E5%92%8C%E5%B0%B1%E4%B8%9A%E4%BC%98%E5%85%88+%E6%80%8E%E4%B9%88%E5%B9%B2&sa=fyb_news"
   },
   {
-   "title": "当地回应农村白事办席需提前5天报备",
-   "link": "https://m.baidu.com/s?word=%E5%BD%93%E5%9C%B0%E5%9B%9E%E5%BA%94%E5%86%9C%E6%9D%91%E7%99%BD%E4%BA%8B%E5%8A%9E%E5%B8%AD%E9%9C%80%E6%8F%90%E5%89%8D5%E5%A4%A9%E6%8A%A5%E5%A4%87&sa=fyb_news"
+   "title": "河南强降雪",
+   "link": "https://m.baidu.com/s?word=%E6%B2%B3%E5%8D%97%E5%BC%BA%E9%99%8D%E9%9B%AA&sa=fyb_news"
   },
   {
-   "title": "手机壳中的“爱马仕”单价直冲千元",
-   "link": "https://m.baidu.com/s?word=%E6%89%8B%E6%9C%BA%E5%A3%B3%E4%B8%AD%E7%9A%84%E2%80%9C%E7%88%B1%E9%A9%AC%E4%BB%95%E2%80%9D%E5%8D%95%E4%BB%B7%E7%9B%B4%E5%86%B2%E5%8D%83%E5%85%83&sa=fyb_news"
+   "title": "横店还有戏吗",
+   "link": "https://m.baidu.com/s?word=%E6%A8%AA%E5%BA%97%E8%BF%98%E6%9C%89%E6%88%8F%E5%90%97&sa=fyb_news"
   },
   {
-   "title": "卫健委提醒肝吸虫是一类致癌生物",
-   "link": "https://m.baidu.com/s?word=%E5%8D%AB%E5%81%A5%E5%A7%94%E6%8F%90%E9%86%92%E8%82%9D%E5%90%B8%E8%99%AB%E6%98%AF%E4%B8%80%E7%B1%BB%E8%87%B4%E7%99%8C%E7%94%9F%E7%89%A9&sa=fyb_news"
+   "title": "网友总结近十年真爆剧",
+   "link": "https://m.baidu.com/s?word=%E7%BD%91%E5%8F%8B%E6%80%BB%E7%BB%93%E8%BF%91%E5%8D%81%E5%B9%B4%E7%9C%9F%E7%88%86%E5%89%A7&sa=fyb_news"
   },
   {
-   "title": "建议别把装菜的塑料袋放进冰箱",
-   "link": "https://m.baidu.com/s?word=%E5%BB%BA%E8%AE%AE%E5%88%AB%E6%8A%8A%E8%A3%85%E8%8F%9C%E7%9A%84%E5%A1%91%E6%96%99%E8%A2%8B%E6%94%BE%E8%BF%9B%E5%86%B0%E7%AE%B1&sa=fyb_news"
+   "title": "霍启山娜然今日大婚",
+   "link": "https://m.baidu.com/s?word=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E4%BB%8A%E6%97%A5%E5%A4%A7%E5%A9%9A&sa=fyb_news"
   },
   {
-   "title": "一张等了很久的照片在中国航展拍了",
-   "link": "https://m.baidu.com/s?word=%E4%B8%80%E5%BC%A0%E7%AD%89%E4%BA%86%E5%BE%88%E4%B9%85%E7%9A%84%E7%85%A7%E7%89%87%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E6%8B%8D%E4%BA%86&sa=fyb_news"
+   "title": "朱珠回应“斑秃富太”外貌争议",
+   "link": "https://m.baidu.com/s?word=%E6%9C%B1%E7%8F%A0%E5%9B%9E%E5%BA%94%E2%80%9C%E6%96%91%E7%A7%83%E5%AF%8C%E5%A4%AA%E2%80%9D%E5%A4%96%E8%B2%8C%E4%BA%89%E8%AE%AE&sa=fyb_news"
   },
   {
-   "title": "头发有救了？科学家造出“生发电梳”",
-   "link": "https://m.baidu.com/s?word=%E5%A4%B4%E5%8F%91%E6%9C%89%E6%95%91%E4%BA%86%EF%BC%9F%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%87%BA%E2%80%9C%E7%94%9F%E5%8F%91%E7%94%B5%E6%A2%B3%E2%80%9D&sa=fyb_news"
+   "title": "王楚然领奖霸气走姿火了",
+   "link": "https://m.baidu.com/s?word=%E7%8E%8B%E6%A5%9A%E7%84%B6%E9%A2%86%E5%A5%96%E9%9C%B8%E6%B0%94%E8%B5%B0%E5%A7%BF%E7%81%AB%E4%BA%86&sa=fyb_news"
   },
   {
-   "title": "倪虹洁被自家小猫抓成“刀疤脸”",
-   "link": "https://m.baidu.com/s?word=%E5%80%AA%E8%99%B9%E6%B4%81%E8%A2%AB%E8%87%AA%E5%AE%B6%E5%B0%8F%E7%8C%AB%E6%8A%93%E6%88%90%E2%80%9C%E5%88%80%E7%96%A4%E8%84%B8%E2%80%9D&sa=fyb_news"
+   "title": "航展空军军乐团指挥因表情火出圈",
+   "link": "https://m.baidu.com/s?word=%E8%88%AA%E5%B1%95%E7%A9%BA%E5%86%9B%E5%86%9B%E4%B9%90%E5%9B%A2%E6%8C%87%E6%8C%A5%E5%9B%A0%E8%A1%A8%E6%83%85%E7%81%AB%E5%87%BA%E5%9C%88&sa=fyb_news"
   },
   {
-   "title": "“新疆乌鲁木齐停车费无上限”不实",
-   "link": "https://m.baidu.com/s?word=%E2%80%9C%E6%96%B0%E7%96%86%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%81%9C%E8%BD%A6%E8%B4%B9%E6%97%A0%E4%B8%8A%E9%99%90%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
+   "title": "人血白蛋白能增强免疫力？不实",
+   "link": "https://m.baidu.com/s?word=%E4%BA%BA%E8%A1%80%E7%99%BD%E8%9B%8B%E7%99%BD%E8%83%BD%E5%A2%9E%E5%BC%BA%E5%85%8D%E7%96%AB%E5%8A%9B%EF%BC%9F%E4%B8%8D%E5%AE%9E&sa=fyb_news"
   },
   {
-   "title": "法官夸梁杰财案13岁嫌犯是模范居民",
-   "link": "https://m.baidu.com/s?word=%E6%B3%95%E5%AE%98%E5%A4%B8%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8813%E5%B2%81%E5%AB%8C%E7%8A%AF%E6%98%AF%E6%A8%A1%E8%8C%83%E5%B1%85%E6%B0%91&sa=fyb_news"
+   "title": "朱玲玲106岁婆婆去世",
+   "link": "https://m.baidu.com/s?word=%E6%9C%B1%E7%8E%B2%E7%8E%B2106%E5%B2%81%E5%A9%86%E5%A9%86%E5%8E%BB%E4%B8%96&sa=fyb_news"
   },
   {
-   "title": "不仅有机器狼 还有机器蛛",
-   "link": "https://m.baidu.com/s?word=%E4%B8%8D%E4%BB%85%E6%9C%89%E6%9C%BA%E5%99%A8%E7%8B%BC+%E8%BF%98%E6%9C%89%E6%9C%BA%E5%99%A8%E8%9B%9B&sa=fyb_news"
+   "title": "梁杰财案15岁嫌疑人最重罪名为逃票",
+   "link": "https://m.baidu.com/s?word=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8815%E5%B2%81%E5%AB%8C%E7%96%91%E4%BA%BA%E6%9C%80%E9%87%8D%E7%BD%AA%E5%90%8D%E4%B8%BA%E9%80%83%E7%A5%A8&sa=fyb_news"
   },
   {
-   "title": "梁杰财超1100万美元捐款能否转回国",
-   "link": "https://m.baidu.com/s?word=%E6%A2%81%E6%9D%B0%E8%B4%A2%E8%B6%851100%E4%B8%87%E7%BE%8E%E5%85%83%E6%8D%90%E6%AC%BE%E8%83%BD%E5%90%A6%E8%BD%AC%E5%9B%9E%E5%9B%BD&sa=fyb_news"
+   "title": "100元买2斤废弃鹅毛自制鹅绒服",
+   "link": "https://m.baidu.com/s?word=100%E5%85%83%E4%B9%B02%E6%96%A4%E5%BA%9F%E5%BC%83%E9%B9%85%E6%AF%9B%E8%87%AA%E5%88%B6%E9%B9%85%E7%BB%92%E6%9C%8D&sa=fyb_news"
   }
  ],
  "ai": [
