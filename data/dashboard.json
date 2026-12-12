@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updatedAt": "2026-12-12 14:49",
+ "updatedAt": "2026-12-12 19:42",
  "stocks": [
   {
    "name": "上证指数",
@@ -175,127 +175,49 @@
   "pct": "+1.28%",
   "up": true
  },
- "forex": [
-  {
-   "name": "美元",
-   "value": "6.692",
-   "change": "+0.0000",
-   "pct": "+0.00%",
-   "up": true
-  },
-  {
-   "name": "欧元",
-   "value": "7.219",
-   "change": "-0.0001",
-   "pct": "-0.00%",
-   "up": false
-  },
-  {
-   "name": "港币",
-   "value": "0.855",
-   "change": "-0.0005",
-   "pct": "-0.05%",
-   "up": false
-  },
-  {
-   "name": "100日元",
-   "value": "4.146",
-   "change": "+0.0000",
-   "pct": "+0.00%",
-   "up": true
-  }
- ],
+ "forex": [],
  "btc": {
-  "usd": "48,087",
-  "cny": "321,161",
-  "pct": "+4.85%",
+  "usd": "47,718",
+  "cny": "318,700",
+  "pct": "+2.17%",
   "up": true,
   "trend": [
-   45855.68,
-   46298.82,
-   46711.68,
-   46812.98,
-   46905.21,
-   46782.81,
-   46764.76,
-   46573.48,
-   46551.41,
-   46757.97,
-   46614.06,
-   46752.69,
-   46928.31,
-   47221.43,
-   47221.0,
-   47537.78,
-   47421.29,
-   47428.54,
-   47451.38,
-   47615.99,
-   47495.79,
-   47535.25,
-   47676.35,
-   47455.81,
-   47465.96,
-   47649.53,
-   47659.09,
-   47641.04,
-   47692.79,
-   47670.01,
-   47707.26,
-   47912.91
+   46665.82,
+   46499.44,
+   46733.38,
+   46703.9,
+   46787.71,
+   46872.03,
+   47080.75,
+   47157.41,
+   47387.07,
+   47400.53,
+   47412.17,
+   47437.44,
+   47541.43,
+   47575.08,
+   47472.95,
+   47558.71,
+   47552.85,
+   47487.17,
+   47702.68,
+   47624.15,
+   47619.58,
+   47712.72,
+   47675.26,
+   47745.88,
+   47849.56,
+   48142.41,
+   48101.23,
+   48089.92,
+   48096.16,
+   47862.14,
+   47801.45,
+   47666.52
   ]
  },
  "weibo": [],
- "zhihu": [
-  {
-   "title": "如何看待电影《狂徒末路》伪造公章、违规调用警力，公安部新闻传媒中心严正声明？",
-   "link": "https://www.zhihu.com/question/2115084253331583247"
-  },
-  {
-   "title": "如何看待华为今年营收有望首次突破万亿元，为何这几年华为发展如此迅速?",
-   "link": "https://www.zhihu.com/question/2115033746873247321"
-  },
-  {
-   "title": "塞尔维亚军工厂爆炸致超1000人受伤，武契奇称爆炸事件存疑，给国防工业造成沉重打击，哪些信息值得关注？",
-   "link": "https://www.zhihu.com/question/2115113467040617268"
-  },
-  {
-   "title": "怎么看小米正式推出 MiMiMo，小米首个 Loop 模型架构？",
-   "link": "https://www.zhihu.com/question/2114126540820715229"
-  },
-  {
-   "title": "女子吃「苹果糖」上的装饰，咬不烂发现是塑料，但无任何「不可食用」提示，这样的安全隐患该由消费者买单吗？",
-   "link": "https://www.zhihu.com/question/2114360444794229861"
-  },
-  {
-   "title": "如何看待演员胡军儿子胡皓康选择不进娱乐圈，而是想当战斗机飞行员的梦想？",
-   "link": "https://www.zhihu.com/question/2114728640000832816"
-  },
-  {
-   "title": "其实冷冻也可以杀菌为什么大家都在喝高温杀菌的水，很少有人喝冷冻杀菌的水？",
-   "link": "https://www.zhihu.com/question/2086966898676314879"
-  },
-  {
-   "title": "陕西一职校女生遭多人扇耳光踢打，警方通报 7 人被处以治安拘留，遭遇此类校园霸凌该如何维权？",
-   "link": "https://www.zhihu.com/question/2114996944825275542"
-  },
-  {
-   "title": "国际油价跳水，单日跌超 7%，受哪些因素影响？哪些信息值得关注？",
-   "link": "https://www.zhihu.com/question/2114861969903769230"
-  },
-  {
-   "title": "最近为什么很多博主开始考古《还珠格格》和《情深深雨蒙蒙》了？",
-   "link": "https://www.zhihu.com/question/2113298382139700492"
-  },
-  {
-   "title": "英伟达抹去「黄仁勋回归」以来所有涨幅，是否意味着资本并不看好黄仁勋在英伟达的前景？",
-   "link": "https://www.zhihu.com/question/2115038603470566057"
-  },
-  {
-   "title": "如何看待烟台科技学院“师生互扇巴掌”事件中，外聘女教师被解除劳务合同？教师维持课堂秩序的边界在哪里？",
-   "link": "https://www.zhihu.com/question/2114343212479529223"
-  }
- ],
+ "zhihu": [],
  "baidu": [
   {
    "title": "聚焦发展 “G20时间”的中国声音",
@@ -314,48 +236,48 @@
    "link": "https://m.baidu.com/s?word=%E8%BF%BD%E9%9B%AA%E8%88%AA%E7%BA%BF%E7%81%AB%E4%BA%86&sa=fyb_news"
   },
   {
-   "title": "294万炒股钱 被骗子买成了车厘子",
-   "link": "https://m.baidu.com/s?word=294%E4%B8%87%E7%82%92%E8%82%A1%E9%92%B1+%E8%A2%AB%E9%AA%97%E5%AD%90%E4%B9%B0%E6%88%90%E4%BA%86%E8%BD%A6%E5%8E%98%E5%AD%90&sa=fyb_news"
-  },
-  {
-   "title": "王楚钦与孙颖莎冠军自拍",
-   "link": "https://m.baidu.com/s?word=%E7%8E%8B%E6%A5%9A%E9%92%A6%E4%B8%8E%E5%AD%99%E9%A2%96%E8%8E%8E%E5%86%A0%E5%86%9B%E8%87%AA%E6%8B%8D&sa=fyb_news"
-  },
-  {
    "title": "国补还在 但变了",
    "link": "https://m.baidu.com/s?word=%E5%9B%BD%E8%A1%A5%E8%BF%98%E5%9C%A8+%E4%BD%86%E5%8F%98%E4%BA%86&sa=fyb_news"
-  },
-  {
-   "title": "打虎！卢小青被查",
-   "link": "https://m.baidu.com/s?word=%E6%89%93%E8%99%8E%EF%BC%81%E5%8D%A2%E5%B0%8F%E9%9D%92%E8%A2%AB%E6%9F%A5&sa=fyb_news"
   },
   {
    "title": "00后“最快女教师”：没考虑辞职",
    "link": "https://m.baidu.com/s?word=00%E5%90%8E%E2%80%9C%E6%9C%80%E5%BF%AB%E5%A5%B3%E6%95%99%E5%B8%88%E2%80%9D%EF%BC%9A%E6%B2%A1%E8%80%83%E8%99%91%E8%BE%9E%E8%81%8C&sa=fyb_news"
   },
   {
-   "title": "男子偷帮舍友报四六级 临考才告知",
-   "link": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E5%81%B7%E5%B8%AE%E8%88%8D%E5%8F%8B%E6%8A%A5%E5%9B%9B%E5%85%AD%E7%BA%A7+%E4%B8%B4%E8%80%83%E6%89%8D%E5%91%8A%E7%9F%A5&sa=fyb_news"
+   "title": "小狼舔铁管舌头被冻住",
+   "link": "https://m.baidu.com/s?word=%E5%B0%8F%E7%8B%BC%E8%88%94%E9%93%81%E7%AE%A1%E8%88%8C%E5%A4%B4%E8%A2%AB%E5%86%BB%E4%BD%8F&sa=fyb_news"
   },
   {
-   "title": "驾驶运-20就像操纵“绣花针”",
-   "link": "https://m.baidu.com/s?word=%E9%A9%BE%E9%A9%B6%E8%BF%90-20%E5%B0%B1%E5%83%8F%E6%93%8D%E7%BA%B5%E2%80%9C%E7%BB%A3%E8%8A%B1%E9%92%88%E2%80%9D&sa=fyb_news"
+   "title": "王楚钦与孙颖莎冠军自拍",
+   "link": "https://m.baidu.com/s?word=%E7%8E%8B%E6%A5%9A%E9%92%A6%E4%B8%8E%E5%AD%99%E9%A2%96%E8%8E%8E%E5%86%A0%E5%86%9B%E8%87%AA%E6%8B%8D&sa=fyb_news"
+  },
+  {
+   "title": "塞尔维亚爆炸波及中企 20余人受伤",
+   "link": "https://m.baidu.com/s?word=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%88%86%E7%82%B8%E6%B3%A2%E5%8F%8A%E4%B8%AD%E4%BC%81+20%E4%BD%99%E4%BA%BA%E5%8F%97%E4%BC%A4&sa=fyb_news"
+  },
+  {
+   "title": "风靡全球的千元“丑鞋”遇到麻烦",
+   "link": "https://m.baidu.com/s?word=%E9%A3%8E%E9%9D%A1%E5%85%A8%E7%90%83%E7%9A%84%E5%8D%83%E5%85%83%E2%80%9C%E4%B8%91%E9%9E%8B%E2%80%9D%E9%81%87%E5%88%B0%E9%BA%BB%E7%83%A6&sa=fyb_news"
+  },
+  {
+   "title": "飞行员签完你的签你的",
+   "link": "https://m.baidu.com/s?word=%E9%A3%9E%E8%A1%8C%E5%91%98%E7%AD%BE%E5%AE%8C%E4%BD%A0%E7%9A%84%E7%AD%BE%E4%BD%A0%E7%9A%84&sa=fyb_news"
   },
   {
    "title": "铁路畅行积分不会12月31日统一清零",
    "link": "https://m.baidu.com/s?word=%E9%93%81%E8%B7%AF%E7%95%85%E8%A1%8C%E7%A7%AF%E5%88%86%E4%B8%8D%E4%BC%9A12%E6%9C%8831%E6%97%A5%E7%BB%9F%E4%B8%80%E6%B8%85%E9%9B%B6&sa=fyb_news"
   },
   {
-   "title": "郭晶晶现身霍启山娜然婚礼现场",
-   "link": "https://m.baidu.com/s?word=%E9%83%AD%E6%99%B6%E6%99%B6%E7%8E%B0%E8%BA%AB%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E7%8E%B0%E5%9C%BA&sa=fyb_news"
+   "title": "霍启山娜然婚礼变港姐团建",
+   "link": "https://m.baidu.com/s?word=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E5%8F%98%E6%B8%AF%E5%A7%90%E5%9B%A2%E5%BB%BA&sa=fyb_news"
   },
   {
-   "title": "与学生互扇教师：学生只是一时冲动",
-   "link": "https://m.baidu.com/s?word=%E4%B8%8E%E5%AD%A6%E7%94%9F%E4%BA%92%E6%89%87%E6%95%99%E5%B8%88%EF%BC%9A%E5%AD%A6%E7%94%9F%E5%8F%AA%E6%98%AF%E4%B8%80%E6%97%B6%E5%86%B2%E5%8A%A8&sa=fyb_news"
+   "title": "甲亢哥贵州挑战625米高空蹦极",
+   "link": "https://m.baidu.com/s?word=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%B4%B5%E5%B7%9E%E6%8C%91%E6%88%98625%E7%B1%B3%E9%AB%98%E7%A9%BA%E8%B9%A6%E6%9E%81&sa=fyb_news"
   },
   {
-   "title": "塞尔维亚爆炸逾千人死伤",
-   "link": "https://m.baidu.com/s?word=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%88%86%E7%82%B8%E9%80%BE%E5%8D%83%E4%BA%BA%E6%AD%BB%E4%BC%A4&sa=fyb_news"
+   "title": "15岁少年花上万元压岁钱买日军罪证",
+   "link": "https://m.baidu.com/s?word=15%E5%B2%81%E5%B0%91%E5%B9%B4%E8%8A%B1%E4%B8%8A%E4%B8%87%E5%85%83%E5%8E%8B%E5%B2%81%E9%92%B1%E4%B9%B0%E6%97%A5%E5%86%9B%E7%BD%AA%E8%AF%81&sa=fyb_news"
   }
  ],
  "ai": [
