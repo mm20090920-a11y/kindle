@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updatedAt": "2026-12-13 13:29",
+ "updatedAt": "2026-12-13 19:08",
  "stocks": [
   {
    "name": "上证指数",
@@ -175,187 +175,109 @@
   "pct": "+1.28%",
   "up": true
  },
- "forex": [
-  {
-   "name": "美元",
-   "value": "6.696",
-   "change": "-0.0004",
-   "pct": "-0.01%",
-   "up": false
-  },
-  {
-   "name": "欧元",
-   "value": "7.222",
-   "change": "-0.0004",
-   "pct": "-0.01%",
-   "up": false
-  },
-  {
-   "name": "港币",
-   "value": "0.855",
-   "change": "+0.0001",
-   "pct": "+0.02%",
-   "up": true
-  },
-  {
-   "name": "100日元",
-   "value": "4.149",
-   "change": "-0.0002",
-   "pct": "-0.01%",
-   "up": false
-  }
- ],
+ "forex": [],
  "btc": {
-  "usd": "47,751",
-  "cny": "318,922",
-  "pct": "-0.18%",
-  "up": false,
+  "usd": "47,977",
+  "cny": "320,431",
+  "pct": "+0.59%",
+  "up": true,
   "trend": [
-   47861.92,
-   47990.77,
-   48003.81,
-   48090.3,
-   48197.29,
-   47818.83,
-   47884.4,
-   47698.91,
-   47743.71,
-   47767.82,
-   47802.3,
-   48058.48,
-   48119.24,
-   47488.04,
-   47613.85,
-   47724.26,
-   47804.17,
-   47882.43,
-   47928.7,
-   48021.19,
-   47942.78,
-   48423.8,
-   48424.54,
-   48505.38,
-   48483.13,
-   48544.37,
-   48238.65,
-   48230.7,
-   47801.81,
-   47660.88,
-   47666.67,
-   47732.64
+   47714.8,
+   47770.63,
+   47782.27,
+   47863.83,
+   47992.09,
+   48040.17,
+   47575.07,
+   47723.04,
+   47714.27,
+   47826.93,
+   47885.96,
+   47966.22,
+   47908.14,
+   48049.33,
+   48430.5,
+   48523.71,
+   48409.62,
+   48614.3,
+   48423.49,
+   48248.72,
+   47946.93,
+   47713.94,
+   47659.49,
+   47636.8,
+   47718.51,
+   47886.38,
+   47898.42,
+   47949.33,
+   47788.72,
+   47621.88,
+   47863.46,
+   48045.68
   ]
  },
  "weibo": [],
- "zhihu": [
-  {
-   "title": "民航局公开征求意见，拟禁止在飞机上使用充电宝，如何看待这项调整？安全和出行便利该如何平衡？",
-   "link": "https://www.zhihu.com/question/2114768718823679989"
-  },
-  {
-   "title": "徐直军表示华为终端明后年可能遇到困难，背后的原因是什么？将如何应对？",
-   "link": "https://www.zhihu.com/question/2115366102150681869"
-  },
-  {
-   "title": "比亚迪在德国黑五把部分车型降价近 40%，靠低价能抢下欧洲最大汽车市场吗？",
-   "link": "https://www.zhihu.com/question/2110830220714496491"
-  },
-  {
-   "title": "为什么东北的女性对穿貂儿如此的执着，有个貂儿对东北女人到底意味着什么？",
-   "link": "https://www.zhihu.com/question/22600905"
-  },
-  {
-   "title": "中央定调2027年继续「国补」，专家建议将家政、养老、文旅纳入补贴范围，补贴范围和力度可能有哪些变化？",
-   "link": "https://www.zhihu.com/question/2114450159992160268"
-  },
-  {
-   "title": "南京大屠杀惨案 89 周年，12 月 13 日是国家公祭日，我们该如何铭记这段历史？",
-   "link": "https://www.zhihu.com/question/2115360759978972207"
-  },
-  {
-   "title": "妈妈辅导儿子做作业双双崩溃，陪孩子写作业该如何避免情绪失控？",
-   "link": "https://www.zhihu.com/question/2114007911869556536"
-  },
-  {
-   "title": "为什么品质不错的咖啡店容易撑不下去，靠营销的店却天天排队？",
-   "link": "https://www.zhihu.com/question/2106440494200918339"
-  },
-  {
-   "title": "母猪产后突发胀气，兽医扎针点火针孔喷出火焰，为什么这样处置？有哪些科学依据？",
-   "link": "https://www.zhihu.com/question/2035690099396933126"
-  },
-  {
-   "title": "如何看待自媒体称《流浪地球3》可能由上、下两部改为上、中、下三部上映？是真的吗？",
-   "link": "https://www.zhihu.com/question/2114115688369604054"
-  },
-  {
-   "title": "有什么好吃的美食推荐呢？",
-   "link": "https://www.zhihu.com/question/1906848273068720602"
-  },
-  {
-   "title": "不看BBC也得交钱，不少英国民众取消电视牌照，怒斥BBC是「寄生虫」，能阻止电视牌照费扩大至流媒体吗？",
-   "link": "https://www.zhihu.com/question/2115410830963635435"
-  }
- ],
+ "zhihu": [],
  "baidu": [
   {
    "title": "一起“秒懂”G20 迈阿密峰会谈什么",
    "link": "https://m.baidu.com/s?word=%E4%B8%80%E8%B5%B7%E2%80%9C%E7%A7%92%E6%87%82%E2%80%9DG20+%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%E8%B0%88%E4%BB%80%E4%B9%88&sa=fyb_news"
   },
   {
-   "title": "财政部：将适当提高养老金",
-   "link": "https://m.baidu.com/s?word=%E8%B4%A2%E6%94%BF%E9%83%A8%EF%BC%9A%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news"
+   "title": "习近平抵达美国迈阿密出席G20峰会",
+   "link": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news"
   },
   {
-   "title": "南京大屠杀照片震动欧美",
-   "link": "https://m.baidu.com/s?word=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E7%85%A7%E7%89%87%E9%9C%87%E5%8A%A8%E6%AC%A7%E7%BE%8E&sa=fyb_news"
+   "title": "礼兵分列红毯两侧欢迎习主席",
+   "link": "https://m.baidu.com/s?word=%E7%A4%BC%E5%85%B5%E5%88%86%E5%88%97%E7%BA%A2%E6%AF%AF%E4%B8%A4%E4%BE%A7%E6%AC%A2%E8%BF%8E%E4%B9%A0%E4%B8%BB%E5%B8%AD&sa=fyb_news"
   },
   {
    "title": "从APEC到G20 中国方案汇聚发展合力",
    "link": "https://m.baidu.com/s?word=%E4%BB%8EAPEC%E5%88%B0G20+%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B&sa=fyb_news"
   },
   {
-   "title": "医保不再为价高药多付费",
-   "link": "https://m.baidu.com/s?word=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9&sa=fyb_news"
-  },
-  {
-   "title": "湖北多地紧急通知可临时停课",
-   "link": "https://m.baidu.com/s?word=%E6%B9%96%E5%8C%97%E5%A4%9A%E5%9C%B0%E7%B4%A7%E6%80%A5%E9%80%9A%E7%9F%A5%E5%8F%AF%E4%B8%B4%E6%97%B6%E5%81%9C%E8%AF%BE&sa=fyb_news"
-  },
-  {
    "title": "特朗普：将为G20与会政要举行晚宴",
    "link": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E4%B8%BAG20%E4%B8%8E%E4%BC%9A%E6%94%BF%E8%A6%81%E4%B8%BE%E8%A1%8C%E6%99%9A%E5%AE%B4&sa=fyb_news"
   },
   {
-   "title": "孙颖莎与王艺迪争冠 刘诗雯负责挑边",
-   "link": "https://m.baidu.com/s?word=%E5%AD%99%E9%A2%96%E8%8E%8E%E4%B8%8E%E7%8E%8B%E8%89%BA%E8%BF%AA%E4%BA%89%E5%86%A0+%E5%88%98%E8%AF%97%E9%9B%AF%E8%B4%9F%E8%B4%A3%E6%8C%91%E8%BE%B9&sa=fyb_news"
+   "title": "8省区部分地区有大到暴雪",
+   "link": "https://m.baidu.com/s?word=8%E7%9C%81%E5%8C%BA%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%E6%9C%89%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news"
   },
   {
-   "title": "游客冒雪爬老君山冰美式越喝冰越多",
-   "link": "https://m.baidu.com/s?word=%E6%B8%B8%E5%AE%A2%E5%86%92%E9%9B%AA%E7%88%AC%E8%80%81%E5%90%9B%E5%B1%B1%E5%86%B0%E7%BE%8E%E5%BC%8F%E8%B6%8A%E5%96%9D%E5%86%B0%E8%B6%8A%E5%A4%9A&sa=fyb_news"
+   "title": "医保不再为价高药多付费",
+   "link": "https://m.baidu.com/s?word=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9&sa=fyb_news"
+  },
+  {
+   "title": "孙颖莎4比3王艺迪夺得女单冠军",
+   "link": "https://m.baidu.com/s?word=%E5%AD%99%E9%A2%96%E8%8E%8E4%E6%AF%943%E7%8E%8B%E8%89%BA%E8%BF%AA%E5%A4%BA%E5%BE%97%E5%A5%B3%E5%8D%95%E5%86%A0%E5%86%9B&sa=fyb_news"
+  },
+  {
+   "title": "“我是人民警察 不会害你”",
+   "link": "https://m.baidu.com/s?word=%E2%80%9C%E6%88%91%E6%98%AF%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F+%E4%B8%8D%E4%BC%9A%E5%AE%B3%E4%BD%A0%E2%80%9D&sa=fyb_news"
   },
   {
    "title": "六道白烟寄哀思 战鹰奋飞慰忠魂",
    "link": "https://m.baidu.com/s?word=%E5%85%AD%E9%81%93%E7%99%BD%E7%83%9F%E5%AF%84%E5%93%80%E6%80%9D+%E6%88%98%E9%B9%B0%E5%A5%8B%E9%A3%9E%E6%85%B0%E5%BF%A0%E9%AD%82&sa=fyb_news"
   },
   {
-   "title": "三峡之巅雪后直拍太美了",
-   "link": "https://m.baidu.com/s?word=%E4%B8%89%E5%B3%A1%E4%B9%8B%E5%B7%85%E9%9B%AA%E5%90%8E%E7%9B%B4%E6%8B%8D%E5%A4%AA%E7%BE%8E%E4%BA%86&sa=fyb_news"
+   "title": "60秒看G20峰会举办地迈阿密",
+   "link": "https://m.baidu.com/s?word=60%E7%A7%92%E7%9C%8BG20%E5%B3%B0%E4%BC%9A%E4%B8%BE%E5%8A%9E%E5%9C%B0%E8%BF%88%E9%98%BF%E5%AF%86&sa=fyb_news"
   },
   {
    "title": "光伏板辐射大、快充伤电池？谣言",
    "link": "https://m.baidu.com/s?word=%E5%85%89%E4%BC%8F%E6%9D%BF%E8%BE%90%E5%B0%84%E5%A4%A7%E3%80%81%E5%BF%AB%E5%85%85%E4%BC%A4%E7%94%B5%E6%B1%A0%EF%BC%9F%E8%B0%A3%E8%A8%80&sa=fyb_news"
   },
   {
-   "title": "波司登营销部年终奖要没了",
-   "link": "https://m.baidu.com/s?word=%E6%B3%A2%E5%8F%B8%E7%99%BB%E8%90%A5%E9%94%80%E9%83%A8%E5%B9%B4%E7%BB%88%E5%A5%96%E8%A6%81%E6%B2%A1%E4%BA%86&sa=fyb_news"
+   "title": "用GPT-6.3Astra做文旅宣传片",
+   "link": "https://m.baidu.com/s?word=%E7%94%A8GPT-6.3Astra%E5%81%9A%E6%96%87%E6%97%85%E5%AE%A3%E4%BC%A0%E7%89%87&sa=fyb_news"
   },
   {
-   "title": "泰山崂山风景区发布通知",
-   "link": "https://m.baidu.com/s?word=%E6%B3%B0%E5%B1%B1%E5%B4%82%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA%E5%8F%91%E5%B8%83%E9%80%9A%E7%9F%A5&sa=fyb_news"
+   "title": "最强厄尔尼诺的短期麻烦与不可逆影响",
+   "link": "https://m.baidu.com/s?word=%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E7%9A%84%E7%9F%AD%E6%9C%9F%E9%BA%BB%E7%83%A6%E4%B8%8E%E4%B8%8D%E5%8F%AF%E9%80%86%E5%BD%B1%E5%93%8D&sa=fyb_news"
   },
   {
-   "title": "河南一公司检测报告造假 3人被刑拘",
-   "link": "https://m.baidu.com/s?word=%E6%B2%B3%E5%8D%97%E4%B8%80%E5%85%AC%E5%8F%B8%E6%A3%80%E6%B5%8B%E6%8A%A5%E5%91%8A%E9%80%A0%E5%81%87+3%E4%BA%BA%E8%A2%AB%E5%88%91%E6%8B%98&sa=fyb_news"
+   "title": "“之后开车前不会要先看30秒广告吧”",
+   "link": "https://m.baidu.com/s?word=%E2%80%9C%E4%B9%8B%E5%90%8E%E5%BC%80%E8%BD%A6%E5%89%8D%E4%B8%8D%E4%BC%9A%E8%A6%81%E5%85%88%E7%9C%8B30%E7%A7%92%E5%B9%BF%E5%91%8A%E5%90%A7%E2%80%9D&sa=fyb_news"
   }
  ],
  "ai": [
