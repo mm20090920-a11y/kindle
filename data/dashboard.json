@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updatedAt": "2026-12-13 19:08",
+ "updatedAt": "2026-12-13 23:52",
  "stocks": [
   {
    "name": "上证指数",
@@ -169,51 +169,51 @@
  ],
  "gold": {
   "name": "黄金·伦敦金",
-  "value": "3729.70",
+  "value": "3733.47",
   "unit": "美元/盎司",
-  "change": "+47.00",
-  "pct": "+1.28%",
+  "change": "+3.77",
+  "pct": "+0.10%",
   "up": true
  },
  "forex": [],
  "btc": {
-  "usd": "47,977",
-  "cny": "320,431",
-  "pct": "+0.59%",
+  "usd": "47,605",
+  "cny": "317,940",
+  "pct": "+0.03%",
   "up": true,
   "trend": [
-   47714.8,
-   47770.63,
-   47782.27,
-   47863.83,
-   47992.09,
-   48040.17,
-   47575.07,
-   47723.04,
-   47714.27,
-   47826.93,
-   47885.96,
-   47966.22,
-   47908.14,
-   48049.33,
-   48430.5,
-   48523.71,
-   48409.62,
-   48614.3,
-   48423.49,
-   48248.72,
-   47946.93,
-   47713.94,
-   47659.49,
-   47636.8,
-   47718.51,
-   47886.38,
-   47898.42,
-   47949.33,
-   47788.72,
-   47621.88,
-   47863.46,
-   48045.68
+   47620.39,
+   47741.36,
+   47785.29,
+   47873.4,
+   47912.05,
+   48047.59,
+   47909.35,
+   48402.46,
+   48460.68,
+   48511.21,
+   48474.85,
+   48580.36,
+   48386.57,
+   48232.14,
+   47901.69,
+   47695.92,
+   47680.69,
+   47717.69,
+   47764.38,
+   47889.95,
+   47911.76,
+   47893.77,
+   47745.64,
+   47621.79,
+   47893.1,
+   48041.7,
+   47905.67,
+   47880.22,
+   47964.02,
+   47907.6,
+   47645.21,
+   47860.45
   ]
  },
  "weibo": [],
@@ -228,56 +228,56 @@
    "link": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news"
   },
   {
-   "title": "礼兵分列红毯两侧欢迎习主席",
-   "link": "https://m.baidu.com/s?word=%E7%A4%BC%E5%85%B5%E5%88%86%E5%88%97%E7%BA%A2%E6%AF%AF%E4%B8%A4%E4%BE%A7%E6%AC%A2%E8%BF%8E%E4%B9%A0%E4%B8%BB%E5%B8%AD&sa=fyb_news"
+   "title": "特朗普发文欢迎后补充专机抵达画面",
+   "link": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E6%96%87%E6%AC%A2%E8%BF%8E%E5%90%8E%E8%A1%A5%E5%85%85%E4%B8%93%E6%9C%BA%E6%8A%B5%E8%BE%BE%E7%94%BB%E9%9D%A2&sa=fyb_news"
   },
   {
    "title": "从APEC到G20 中国方案汇聚发展合力",
    "link": "https://m.baidu.com/s?word=%E4%BB%8EAPEC%E5%88%B0G20+%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B&sa=fyb_news"
   },
   {
-   "title": "特朗普：将为G20与会政要举行晚宴",
-   "link": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E4%B8%BAG20%E4%B8%8E%E4%BC%9A%E6%94%BF%E8%A6%81%E4%B8%BE%E8%A1%8C%E6%99%9A%E5%AE%B4&sa=fyb_news"
+   "title": "甘肃会宁5.8级地震",
+   "link": "https://m.baidu.com/s?word=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87&sa=fyb_news"
   },
   {
-   "title": "8省区部分地区有大到暴雪",
-   "link": "https://m.baidu.com/s?word=8%E7%9C%81%E5%8C%BA%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%E6%9C%89%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news"
+   "title": "一首“睡觉诗”登上省级期刊引争议",
+   "link": "https://m.baidu.com/s?word=%E4%B8%80%E9%A6%96%E2%80%9C%E7%9D%A1%E8%A7%89%E8%AF%97%E2%80%9D%E7%99%BB%E4%B8%8A%E7%9C%81%E7%BA%A7%E6%9C%9F%E5%88%8A%E5%BC%95%E4%BA%89%E8%AE%AE&sa=fyb_news"
   },
   {
-   "title": "医保不再为价高药多付费",
-   "link": "https://m.baidu.com/s?word=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9&sa=fyb_news"
+   "title": "央视曝光后苏州连夜核查处置",
+   "link": "https://m.baidu.com/s?word=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E%E8%8B%8F%E5%B7%9E%E8%BF%9E%E5%A4%9C%E6%A0%B8%E6%9F%A5%E5%A4%84%E7%BD%AE&sa=fyb_news"
   },
   {
-   "title": "孙颖莎4比3王艺迪夺得女单冠军",
-   "link": "https://m.baidu.com/s?word=%E5%AD%99%E9%A2%96%E8%8E%8E4%E6%AF%943%E7%8E%8B%E8%89%BA%E8%BF%AA%E5%A4%BA%E5%BE%97%E5%A5%B3%E5%8D%95%E5%86%A0%E5%86%9B&sa=fyb_news"
+   "title": "“之后开车前不会要先看30秒广告吧”",
+   "link": "https://m.baidu.com/s?word=%E2%80%9C%E4%B9%8B%E5%90%8E%E5%BC%80%E8%BD%A6%E5%89%8D%E4%B8%8D%E4%BC%9A%E8%A6%81%E5%85%88%E7%9C%8B30%E7%A7%92%E5%B9%BF%E5%91%8A%E5%90%A7%E2%80%9D&sa=fyb_news"
   },
   {
-   "title": "“我是人民警察 不会害你”",
-   "link": "https://m.baidu.com/s?word=%E2%80%9C%E6%88%91%E6%98%AF%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F+%E4%B8%8D%E4%BC%9A%E5%AE%B3%E4%BD%A0%E2%80%9D&sa=fyb_news"
+   "title": "雨果首夺WTT总决赛冠军",
+   "link": "https://m.baidu.com/s?word=%E9%9B%A8%E6%9E%9C%E9%A6%96%E5%A4%BAWTT%E6%80%BB%E5%86%B3%E8%B5%9B%E5%86%A0%E5%86%9B&sa=fyb_news"
   },
   {
    "title": "六道白烟寄哀思 战鹰奋飞慰忠魂",
    "link": "https://m.baidu.com/s?word=%E5%85%AD%E9%81%93%E7%99%BD%E7%83%9F%E5%AF%84%E5%93%80%E6%80%9D+%E6%88%98%E9%B9%B0%E5%A5%8B%E9%A3%9E%E6%85%B0%E5%BF%A0%E9%AD%82&sa=fyb_news"
   },
   {
-   "title": "60秒看G20峰会举办地迈阿密",
-   "link": "https://m.baidu.com/s?word=60%E7%A7%92%E7%9C%8BG20%E5%B3%B0%E4%BC%9A%E4%B8%BE%E5%8A%9E%E5%9C%B0%E8%BF%88%E9%98%BF%E5%AF%86&sa=fyb_news"
+   "title": "结婚43年男子照顾患病妻子40年",
+   "link": "https://m.baidu.com/s?word=%E7%BB%93%E5%A9%9A43%E5%B9%B4%E7%94%B7%E5%AD%90%E7%85%A7%E9%A1%BE%E6%82%A3%E7%97%85%E5%A6%BB%E5%AD%9040%E5%B9%B4&sa=fyb_news"
   },
   {
    "title": "光伏板辐射大、快充伤电池？谣言",
    "link": "https://m.baidu.com/s?word=%E5%85%89%E4%BC%8F%E6%9D%BF%E8%BE%90%E5%B0%84%E5%A4%A7%E3%80%81%E5%BF%AB%E5%85%85%E4%BC%A4%E7%94%B5%E6%B1%A0%EF%BC%9F%E8%B0%A3%E8%A8%80&sa=fyb_news"
   },
   {
-   "title": "用GPT-6.3Astra做文旅宣传片",
-   "link": "https://m.baidu.com/s?word=%E7%94%A8GPT-6.3Astra%E5%81%9A%E6%96%87%E6%97%85%E5%AE%A3%E4%BC%A0%E7%89%87&sa=fyb_news"
+   "title": "人民日报评师生互扇耳光辞退教师",
+   "link": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E8%80%B3%E5%85%89%E8%BE%9E%E9%80%80%E6%95%99%E5%B8%88&sa=fyb_news"
   },
   {
-   "title": "最强厄尔尼诺的短期麻烦与不可逆影响",
-   "link": "https://m.baidu.com/s?word=%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E7%9A%84%E7%9F%AD%E6%9C%9F%E9%BA%BB%E7%83%A6%E4%B8%8E%E4%B8%8D%E5%8F%AF%E9%80%86%E5%BD%B1%E5%93%8D&sa=fyb_news"
+   "title": "甘肃会宁地震部分农村房屋受损",
+   "link": "https://m.baidu.com/s?word=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E9%83%A8%E5%88%86%E5%86%9C%E6%9D%91%E6%88%BF%E5%B1%8B%E5%8F%97%E6%8D%9F&sa=fyb_news"
   },
   {
-   "title": "“之后开车前不会要先看30秒广告吧”",
-   "link": "https://m.baidu.com/s?word=%E2%80%9C%E4%B9%8B%E5%90%8E%E5%BC%80%E8%BD%A6%E5%89%8D%E4%B8%8D%E4%BC%9A%E8%A6%81%E5%85%88%E7%9C%8B30%E7%A7%92%E5%B9%BF%E5%91%8A%E5%90%A7%E2%80%9D&sa=fyb_news"
+   "title": "日本相机在中国卖不动了",
+   "link": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E7%9B%B8%E6%9C%BA%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%8D%96%E4%B8%8D%E5%8A%A8%E4%BA%86&sa=fyb_news"
   }
  ],
  "ai": [
