@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updatedAt": "2026-12-14 14:10",
+ "updatedAt": "2026-12-14 20:57",
  "stocks": [
   {
    "name": "上证指数",
@@ -169,28 +169,19 @@
  ],
  "gold": {
   "name": "黄金·伦敦金",
-  "value": "3705.22",
+  "value": "3663.30",
   "unit": "美元/盎司",
-  "change": "-24.48",
-  "pct": "-0.66%",
+  "change": "-66.40",
+  "pct": "-1.78%",
   "up": false
  },
  "forex": [],
  "btc": {
-  "usd": "46,902",
-  "cny": "313,637",
-  "pct": "-2.06%",
+  "usd": "46,536",
+  "cny": "311,244",
+  "pct": "-3.00%",
   "up": false,
   "trend": [
-   47886.23,
-   47951.47,
-   47906.14,
-   47726.7,
-   47625.86,
-   47960.28,
-   48061.98,
-   47930.58,
-   47887.07,
    47932.72,
    47903.43,
    47713.51,
@@ -213,7 +204,16 @@
    46856.43,
    46878.03,
    46781.62,
-   46861.67
+   46861.67,
+   46879.69,
+   46637.86,
+   47121.01,
+   47007.57,
+   46671.81,
+   46527.41,
+   46742.38,
+   46694.49,
+   46567.31
   ]
  },
  "weibo": [],
@@ -224,60 +224,60 @@
    "link": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_news"
   },
   {
-   "title": "三方面原因加重甘肃地震人员伤亡",
-   "link": "https://m.baidu.com/s?word=%E4%B8%89%E6%96%B9%E9%9D%A2%E5%8E%9F%E5%9B%A0%E5%8A%A0%E9%87%8D%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E4%BA%BA%E5%91%98%E4%BC%A4%E4%BA%A1&sa=fyb_news"
+   "title": "习近平出席G20峰会并发表重要讲话",
+   "link": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E5%B9%B6%E5%8F%91%E8%A1%A8%E9%87%8D%E8%A6%81%E8%AE%B2%E8%AF%9D&sa=fyb_news"
   },
   {
-   "title": "银行理财大面积回撤",
-   "link": "https://m.baidu.com/s?word=%E9%93%B6%E8%A1%8C%E7%90%86%E8%B4%A2%E5%A4%A7%E9%9D%A2%E7%A7%AF%E5%9B%9E%E6%92%A4&sa=fyb_news"
+   "title": "习近平同二十国集团领导人集体合影",
+   "link": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2%E9%A2%86%E5%AF%BC%E4%BA%BA%E9%9B%86%E4%BD%93%E5%90%88%E5%BD%B1&sa=fyb_news"
   },
   {
    "title": "迈阿密迎来G20峰会时刻",
    "link": "https://m.baidu.com/s?word=%E8%BF%88%E9%98%BF%E5%AF%86%E8%BF%8E%E6%9D%A5G20%E5%B3%B0%E4%BC%9A%E6%97%B6%E5%88%BB&sa=fyb_news"
   },
   {
-   "title": "山姆399元的抗炎三件套火了",
-   "link": "https://m.baidu.com/s?word=%E5%B1%B1%E5%A7%86399%E5%85%83%E7%9A%84%E6%8A%97%E7%82%8E%E4%B8%89%E4%BB%B6%E5%A5%97%E7%81%AB%E4%BA%86&sa=fyb_news"
+   "title": "特朗普系红色领带亮相",
+   "link": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%B3%BB%E7%BA%A2%E8%89%B2%E9%A2%86%E5%B8%A6%E4%BA%AE%E7%9B%B8&sa=fyb_news"
   },
   {
-   "title": "“苹果糖 一步臭棋”",
-   "link": "https://m.baidu.com/s?word=%E2%80%9C%E8%8B%B9%E6%9E%9C%E7%B3%96+%E4%B8%80%E6%AD%A5%E8%87%AD%E6%A3%8B%E2%80%9D&sa=fyb_news"
-  },
-  {
-   "title": "B站忍不了“大肥鱼”了",
-   "link": "https://m.baidu.com/s?word=B%E7%AB%99%E5%BF%8D%E4%B8%8D%E4%BA%86%E2%80%9C%E5%A4%A7%E8%82%A5%E9%B1%BC%E2%80%9D%E4%BA%86&sa=fyb_news"
-  },
-  {
-   "title": "高市早苗转着圈“鞠躬6连”",
-   "link": "https://m.baidu.com/s?word=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%BD%AC%E7%9D%80%E5%9C%88%E2%80%9C%E9%9E%A0%E8%BA%AC6%E8%BF%9E%E2%80%9D&sa=fyb_news"
-  },
-  {
-   "title": "G20峰会特朗普请谁不请谁有讲究",
-   "link": "https://m.baidu.com/s?word=G20%E5%B3%B0%E4%BC%9A%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B7%E8%B0%81%E4%B8%8D%E8%AF%B7%E8%B0%81%E6%9C%89%E8%AE%B2%E7%A9%B6&sa=fyb_news"
-  },
-  {
-   "title": "八个维度读懂明年经济工作“施工图”",
-   "link": "https://m.baidu.com/s?word=%E5%85%AB%E4%B8%AA%E7%BB%B4%E5%BA%A6%E8%AF%BB%E6%87%82%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E2%80%9C%E6%96%BD%E5%B7%A5%E5%9B%BE%E2%80%9D&sa=fyb_news"
-  },
-  {
-   "title": "盘点2026年爆火电视剧",
-   "link": "https://m.baidu.com/s?word=%E7%9B%98%E7%82%B92026%E5%B9%B4%E7%88%86%E7%81%AB%E7%94%B5%E8%A7%86%E5%89%A7&sa=fyb_news"
-  },
-  {
-   "title": "“铁路畅行积分12月31日清零”不实",
-   "link": "https://m.baidu.com/s?word=%E2%80%9C%E9%93%81%E8%B7%AF%E7%95%85%E8%A1%8C%E7%A7%AF%E5%88%8612%E6%9C%8831%E6%97%A5%E6%B8%85%E9%9B%B6%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
+   "title": "“DeepSeek想要变成人了”",
+   "link": "https://m.baidu.com/s?word=%E2%80%9CDeepSeek%E6%83%B3%E8%A6%81%E5%8F%98%E6%88%90%E4%BA%BA%E4%BA%86%E2%80%9D&sa=fyb_news"
   },
   {
    "title": "提高养老金 向待遇较低群体倾斜",
    "link": "https://m.baidu.com/s?word=%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91+%E5%90%91%E5%BE%85%E9%81%87%E8%BE%83%E4%BD%8E%E7%BE%A4%E4%BD%93%E5%80%BE%E6%96%9C&sa=fyb_news"
   },
   {
-   "title": "特朗普拟赠G20领导人高尔夫球杆套装",
-   "link": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%9F%E8%B5%A0G20%E9%A2%86%E5%AF%BC%E4%BA%BA%E9%AB%98%E5%B0%94%E5%A4%AB%E7%90%83%E6%9D%86%E5%A5%97%E8%A3%85&sa=fyb_news"
+   "title": "东北第一城 又迎“榜一大哥”",
+   "link": "https://m.baidu.com/s?word=%E4%B8%9C%E5%8C%97%E7%AC%AC%E4%B8%80%E5%9F%8E+%E5%8F%88%E8%BF%8E%E2%80%9C%E6%A6%9C%E4%B8%80%E5%A4%A7%E5%93%A5%E2%80%9D&sa=fyb_news"
   },
   {
-   "title": "最强时段到来！暴雪冻雨极端低温暴击",
-   "link": "https://m.baidu.com/s?word=%E6%9C%80%E5%BC%BA%E6%97%B6%E6%AE%B5%E5%88%B0%E6%9D%A5%EF%BC%81%E6%9A%B4%E9%9B%AA%E5%86%BB%E9%9B%A8%E6%9E%81%E7%AB%AF%E4%BD%8E%E6%B8%A9%E6%9A%B4%E5%87%BB&sa=fyb_news"
+   "title": "三方面原因加重甘肃地震人员伤亡",
+   "link": "https://m.baidu.com/s?word=%E4%B8%89%E6%96%B9%E9%9D%A2%E5%8E%9F%E5%9B%A0%E5%8A%A0%E9%87%8D%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E4%BA%BA%E5%91%98%E4%BC%A4%E4%BA%A1&sa=fyb_news"
+  },
+  {
+   "title": "八个维度读懂明年经济工作“施工图”",
+   "link": "https://m.baidu.com/s?word=%E5%85%AB%E4%B8%AA%E7%BB%B4%E5%BA%A6%E8%AF%BB%E6%87%82%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E2%80%9C%E6%96%BD%E5%B7%A5%E5%9B%BE%E2%80%9D&sa=fyb_news"
+  },
+  {
+   "title": "深圳人排队入“托”",
+   "link": "https://m.baidu.com/s?word=%E6%B7%B1%E5%9C%B3%E4%BA%BA%E6%8E%92%E9%98%9F%E5%85%A5%E2%80%9C%E6%89%98%E2%80%9D&sa=fyb_news"
+  },
+  {
+   "title": "“铁路畅行积分12月31日清零”不实",
+   "link": "https://m.baidu.com/s?word=%E2%80%9C%E9%93%81%E8%B7%AF%E7%95%85%E8%A1%8C%E7%A7%AF%E5%88%8612%E6%9C%8831%E6%97%A5%E6%B8%85%E9%9B%B6%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
+  },
+  {
+   "title": "高市突然向美国国旗鞠躬 美士兵懵了",
+   "link": "https://m.baidu.com/s?word=%E9%AB%98%E5%B8%82%E7%AA%81%E7%84%B6%E5%90%91%E7%BE%8E%E5%9B%BD%E5%9B%BD%E6%97%97%E9%9E%A0%E8%BA%AC+%E7%BE%8E%E5%A3%AB%E5%85%B5%E6%87%B5%E4%BA%86&sa=fyb_news"
+  },
+  {
+   "title": "“苹果糖 一步臭棋”",
+   "link": "https://m.baidu.com/s?word=%E2%80%9C%E8%8B%B9%E6%9E%9C%E7%B3%96+%E4%B8%80%E6%AD%A5%E8%87%AD%E6%A3%8B%E2%80%9D&sa=fyb_news"
+  },
+  {
+   "title": "航拍甘肃震区 救援车辆点亮前行的路",
+   "link": "https://m.baidu.com/s?word=%E8%88%AA%E6%8B%8D%E7%94%98%E8%82%83%E9%9C%87%E5%8C%BA+%E6%95%91%E6%8F%B4%E8%BD%A6%E8%BE%86%E7%82%B9%E4%BA%AE%E5%89%8D%E8%A1%8C%E7%9A%84%E8%B7%AF&sa=fyb_news"
   }
  ],
  "ai": [
