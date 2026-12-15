@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updatedAt": "2026-12-15 10:07",
+ "updatedAt": "2026-12-15 19:33",
  "stocks": [
   {
    "name": "上证指数",
@@ -169,193 +169,115 @@
  ],
  "gold": {
   "name": "黄金·伦敦金",
-  "value": "3707.50",
+  "value": "3714.46",
   "unit": "美元/盎司",
-  "change": "+41.83",
-  "pct": "+1.14%",
+  "change": "+48.79",
+  "pct": "+1.33%",
   "up": true
  },
- "forex": [
-  {
-   "name": "美元",
-   "value": "6.702",
-   "change": "-0.0003",
-   "pct": "-0.00%",
-   "up": false
-  },
-  {
-   "name": "欧元",
-   "value": "7.204",
-   "change": "+0.0003",
-   "pct": "+0.00%",
-   "up": true
-  },
-  {
-   "name": "港币",
-   "value": "0.856",
-   "change": "-0.0004",
-   "pct": "-0.04%",
-   "up": false
-  },
-  {
-   "name": "100日元",
-   "value": "4.142",
-   "change": "-0.0004",
-   "pct": "-0.01%",
-   "up": false
-  }
- ],
+ "forex": [],
  "btc": {
-  "usd": "45,010",
-  "cny": "301,297",
-  "pct": "-3.94%",
+  "usd": "45,588",
+  "cny": "305,500",
+  "pct": "-2.44%",
   "up": false,
   "trend": [
-   46896.23,
-   46868.54,
-   46849.6,
-   46802.65,
-   46745.28,
-   46980.08,
-   46959.12,
-   47106.9,
-   47111.0,
-   46686.84,
-   46819.2,
-   46618.57,
-   46674.68,
-   46711.73,
-   46579.29,
-   46351.13,
-   46385.9,
-   45260.45,
-   45641.27,
-   45646.05,
-   45603.43,
-   45575.68,
-   45457.41,
-   45404.88,
-   44735.86,
-   44676.77,
-   44400.19,
-   44132.52,
-   44102.62,
-   44182.9,
-   44313.38,
-   44606.86
+   46733.76,
+   46550.61,
+   46264.34,
+   46463.83,
+   45716.67,
+   45439.5,
+   45763.16,
+   45749.45,
+   45574.53,
+   45487.89,
+   45242.62,
+   45142.38,
+   44811.24,
+   44697.24,
+   44278.66,
+   43719.54,
+   44284.45,
+   43923.97,
+   44636.6,
+   44795.25,
+   45312.74,
+   45332.74,
+   45444.69,
+   45823.27,
+   45725.96,
+   45302.13,
+   44950.31,
+   45037.51,
+   44827.78,
+   44858.37,
+   45307.94,
+   45268.27
   ]
  },
  "weibo": [],
- "zhihu": [
-  {
-   "title": "G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次G20峰会的看点有哪些？",
-   "link": "https://www.zhihu.com/question/2115872306731946888"
-  },
-  {
-   "title": "浙江老伯一晚喝下两瓶无糖可乐，因糖尿病酮症酸中毒进 ICU ，血糖「爆表」真是无糖可乐的锅吗？",
-   "link": "https://www.zhihu.com/question/2115841861587943875"
-  },
-  {
-   "title": "巴菲特遗嘱公开，分给妻子 1 亿、孩子每人 2000 万、员工数百万，如何看待他的安排？",
-   "link": "https://www.zhihu.com/question/2116091586006214282"
-  },
-  {
-   "title": "如何看待 GPT-6.3 Astra 仅凭一段敲键盘的录音，就能推测出用户打了什么字？",
-   "link": "https://www.zhihu.com/question/2115855807636160853"
-  },
-  {
-   "title": "你陪大领导和小领导出门，突然下雨了，你只带了一把伞，该怎么办？高情商的处理方案是什么？",
-   "link": "https://www.zhihu.com/question/1981001210204022561"
-  },
-  {
-   "title": "为什么如今姥姥带娃的现象越来越普遍？",
-   "link": "https://www.zhihu.com/question/2083628807873884550"
-  },
-  {
-   "title": "如何看待高市早苗抵达迈阿密后现场冷清没有红毯，遭日本网友群嘲别丢人了？",
-   "link": "https://www.zhihu.com/question/2115844135286600861"
-  },
-  {
-   "title": "车主称比亚迪新车行驶中方向盘锁死，店方称是脚垫安装致线束破皮，到底是车有问题还是脚垫安装不当？",
-   "link": "https://www.zhihu.com/question/2115126539155136570"
-  },
-  {
-   "title": "男子捡到边牧后合拍视频成网红，两年后原主人来讨要，还起诉索要自媒体收益，原主人有权分享收益吗？",
-   "link": "https://www.zhihu.com/question/2115811038952276610"
-  },
-  {
-   "title": "为什么对于苏州园林没有感觉了？",
-   "link": "https://www.zhihu.com/question/417043949"
-  },
-  {
-   "title": "如何看待冯骥称当下最重要的社会问题是因AI握有越来越大权力的人，如何看待剩下的全体同胞?",
-   "link": "https://www.zhihu.com/question/2115460419850655172"
-  },
-  {
-   "title": "如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？",
-   "link": "https://www.zhihu.com/question/2116092199033164333"
-  }
- ],
+ "zhihu": [],
  "baidu": [
   {
-   "title": "习近平会见英国首相伯纳姆",
-   "link": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E8%A7%81%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E4%BC%AF%E7%BA%B3%E5%A7%86&sa=fyb_news"
+   "title": "从深圳到迈阿密",
+   "link": "https://m.baidu.com/s?word=%E4%BB%8E%E6%B7%B1%E5%9C%B3%E5%88%B0%E8%BF%88%E9%98%BF%E5%AF%86&sa=fyb_news"
   },
   {
-   "title": "习近平抵达海湖庄园 特朗普夫妇迎接",
-   "link": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD+%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E5%A6%87%E8%BF%8E%E6%8E%A5&sa=fyb_news"
+   "title": "习近平出席G20峰会第二阶段会议",
+   "link": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5%E4%BC%9A%E8%AE%AE&sa=fyb_news"
   },
   {
-   "title": "雪后武汉东湖美成一幅水墨画",
-   "link": "https://m.baidu.com/s?word=%E9%9B%AA%E5%90%8E%E6%AD%A6%E6%B1%89%E4%B8%9C%E6%B9%96%E7%BE%8E%E6%88%90%E4%B8%80%E5%B9%85%E6%B0%B4%E5%A2%A8%E7%94%BB&sa=fyb_news"
+   "title": "宇树科技：拟用35亿闲置资金理财",
+   "link": "https://m.baidu.com/s?word=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%EF%BC%9A%E6%8B%9F%E7%94%A835%E4%BA%BF%E9%97%B2%E7%BD%AE%E8%B5%84%E9%87%91%E7%90%86%E8%B4%A2&sa=fyb_news"
   },
   {
-   "title": "11月份经济运行总体平稳",
-   "link": "https://m.baidu.com/s?word=11%E6%9C%88%E4%BB%BD%E7%BB%8F%E6%B5%8E%E8%BF%90%E8%A1%8C%E6%80%BB%E4%BD%93%E5%B9%B3%E7%A8%B3&sa=fyb_news"
+   "title": "消费税新政落地带来哪些变化",
+   "link": "https://m.baidu.com/s?word=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96&sa=fyb_news"
   },
   {
-   "title": "银行每天都面临“千年虫”危机",
-   "link": "https://m.baidu.com/s?word=%E9%93%B6%E8%A1%8C%E6%AF%8F%E5%A4%A9%E9%83%BD%E9%9D%A2%E4%B8%B4%E2%80%9C%E5%8D%83%E5%B9%B4%E8%99%AB%E2%80%9D%E5%8D%B1%E6%9C%BA&sa=fyb_news"
+   "title": "新疆塔克拉玛干沙漠下雪了",
+   "link": "https://m.baidu.com/s?word=%E6%96%B0%E7%96%86%E5%A1%94%E5%85%8B%E6%8B%89%E7%8E%9B%E5%B9%B2%E6%B2%99%E6%BC%A0%E4%B8%8B%E9%9B%AA%E4%BA%86&sa=fyb_news"
   },
   {
-   "title": "中方回应特朗普称将延长贸易休战",
-   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B0%86%E5%BB%B6%E9%95%BF%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98&sa=fyb_news"
+   "title": "普京：俄罗斯已准备好实现和平",
+   "link": "https://m.baidu.com/s?word=%E6%99%AE%E4%BA%AC%EF%BC%9A%E4%BF%84%E7%BD%97%E6%96%AF%E5%B7%B2%E5%87%86%E5%A4%87%E5%A5%BD%E5%AE%9E%E7%8E%B0%E5%92%8C%E5%B9%B3&sa=fyb_news"
+  },
+  {
+   "title": "武汉市委组织部发布最新通知",
+   "link": "https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%89%E5%B8%82%E5%A7%94%E7%BB%84%E7%BB%87%E9%83%A8%E5%8F%91%E5%B8%83%E6%9C%80%E6%96%B0%E9%80%9A%E7%9F%A5&sa=fyb_news"
+  },
+  {
+   "title": "G20会场上的这个细节 寓意十分深远",
+   "link": "https://m.baidu.com/s?word=G20%E4%BC%9A%E5%9C%BA%E4%B8%8A%E7%9A%84%E8%BF%99%E4%B8%AA%E7%BB%86%E8%8A%82+%E5%AF%93%E6%84%8F%E5%8D%81%E5%88%86%E6%B7%B1%E8%BF%9C&sa=fyb_news"
   },
   {
    "title": "六大行集体发声",
    "link": "https://m.baidu.com/s?word=%E5%85%AD%E5%A4%A7%E8%A1%8C%E9%9B%86%E4%BD%93%E5%8F%91%E5%A3%B0&sa=fyb_news"
   },
   {
-   "title": "雪落城墙 西安变长安",
-   "link": "https://m.baidu.com/s?word=%E9%9B%AA%E8%90%BD%E5%9F%8E%E5%A2%99+%E8%A5%BF%E5%AE%89%E5%8F%98%E9%95%BF%E5%AE%89&sa=fyb_news"
+   "title": "各方物资持续运抵会宁地震灾区",
+   "link": "https://m.baidu.com/s?word=%E5%90%84%E6%96%B9%E7%89%A9%E8%B5%84%E6%8C%81%E7%BB%AD%E8%BF%90%E6%8A%B5%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA&sa=fyb_news"
   },
   {
-   "title": "美欧英日同月加息？全球或将见证历史",
-   "link": "https://m.baidu.com/s?word=%E7%BE%8E%E6%AC%A7%E8%8B%B1%E6%97%A5%E5%90%8C%E6%9C%88%E5%8A%A0%E6%81%AF%EF%BC%9F%E5%85%A8%E7%90%83%E6%88%96%E5%B0%86%E8%A7%81%E8%AF%81%E5%8E%86%E5%8F%B2&sa=fyb_news"
-  },
-  {
-   "title": "会宁地震震区全面恢复供电",
-   "link": "https://m.baidu.com/s?word=%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E9%9C%87%E5%8C%BA%E5%85%A8%E9%9D%A2%E6%81%A2%E5%A4%8D%E4%BE%9B%E7%94%B5&sa=fyb_news"
-  },
-  {
-   "title": "DeepSeek出现月内第五次故障",
-   "link": "https://m.baidu.com/s?word=DeepSeek%E5%87%BA%E7%8E%B0%E6%9C%88%E5%86%85%E7%AC%AC%E4%BA%94%E6%AC%A1%E6%95%85%E9%9A%9C&sa=fyb_news"
+   "title": "2026年贺岁档票房破8亿元",
+   "link": "https://m.baidu.com/s?word=2026%E5%B9%B4%E8%B4%BA%E5%B2%81%E6%A1%A3%E7%A5%A8%E6%88%BF%E7%A0%B48%E4%BA%BF%E5%85%83&sa=fyb_news"
   },
   {
    "title": "这些降雪天气相关信息都是假的",
    "link": "https://m.baidu.com/s?word=%E8%BF%99%E4%BA%9B%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84&sa=fyb_news"
   },
   {
-   "title": "武汉暴雪 百年江汉关氛围感拉满",
-   "link": "https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%89%E6%9A%B4%E9%9B%AA+%E7%99%BE%E5%B9%B4%E6%B1%9F%E6%B1%89%E5%85%B3%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%8B%89%E6%BB%A1&sa=fyb_news"
+   "title": "花80元打车只送2瓶水暗藏猫腻",
+   "link": "https://m.baidu.com/s?word=%E8%8A%B180%E5%85%83%E6%89%93%E8%BD%A6%E5%8F%AA%E9%80%812%E7%93%B6%E6%B0%B4%E6%9A%97%E8%97%8F%E7%8C%AB%E8%85%BB&sa=fyb_news"
   },
   {
-   "title": "王菲时隔23年空降新专辑",
-   "link": "https://m.baidu.com/s?word=%E7%8E%8B%E8%8F%B2%E6%97%B6%E9%9A%9423%E5%B9%B4%E7%A9%BA%E9%99%8D%E6%96%B0%E4%B8%93%E8%BE%91&sa=fyb_news"
+   "title": "武汉教育局：12月16日再停课一天",
+   "link": "https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%89%E6%95%99%E8%82%B2%E5%B1%80%EF%BC%9A12%E6%9C%8816%E6%97%A5%E5%86%8D%E5%81%9C%E8%AF%BE%E4%B8%80%E5%A4%A9&sa=fyb_news"
   },
   {
-   "title": "老人称饿肚子求女生给买80元膏蟹粥",
-   "link": "https://m.baidu.com/s?word=%E8%80%81%E4%BA%BA%E7%A7%B0%E9%A5%BF%E8%82%9A%E5%AD%90%E6%B1%82%E5%A5%B3%E7%94%9F%E7%BB%99%E4%B9%B080%E5%85%83%E8%86%8F%E8%9F%B9%E7%B2%A5&sa=fyb_news"
+   "title": "《复联5》口碑两极分化",
+   "link": "https://m.baidu.com/s?word=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E5%8F%A3%E7%A2%91%E4%B8%A4%E6%9E%81%E5%88%86%E5%8C%96&sa=fyb_news"
   }
  ],
  "ai": [
