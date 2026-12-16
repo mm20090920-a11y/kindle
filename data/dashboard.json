@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "updatedAt": "2026-12-15 19:33",
+ "date": "2026-12-16",
+ "updatedAt": "2026-12-16 00:25",
  "stocks": [
   {
    "name": "上证指数",
@@ -169,115 +169,230 @@
  ],
  "gold": {
   "name": "黄金·伦敦金",
-  "value": "3714.46",
+  "value": "3693.46",
   "unit": "美元/盎司",
-  "change": "+48.79",
-  "pct": "+1.33%",
-  "up": true
+  "change": "-9.86",
+  "pct": "-0.27%",
+  "up": false
  },
- "forex": [],
+ "forex": [
+  {
+   "name": "美元",
+   "value": "6.707"
+  },
+  {
+   "name": "欧元",
+   "value": "7.210"
+  },
+  {
+   "name": "港币",
+   "value": "0.856"
+  },
+  {
+   "name": "100日元",
+   "value": "4.143"
+  }
+ ],
  "btc": {
-  "usd": "45,588",
-  "cny": "305,500",
-  "pct": "-2.44%",
+  "usd": "44,330",
+  "cny": "297,058",
+  "pct": "-2.88%",
   "up": false,
   "trend": [
-   46733.76,
-   46550.61,
-   46264.34,
-   46463.83,
-   45716.67,
-   45439.5,
-   45763.16,
-   45749.45,
-   45574.53,
-   45487.89,
-   45242.62,
-   45142.38,
-   44811.24,
-   44697.24,
-   44278.66,
-   43719.54,
-   44284.45,
-   43923.97,
-   44636.6,
-   44795.25,
-   45312.74,
-   45332.74,
-   45444.69,
-   45823.27,
-   45725.96,
-   45302.13,
-   44950.31,
-   45037.51,
-   44827.78,
-   44858.37,
-   45307.94,
-   45268.27
+   45646.05,
+   45603.43,
+   45575.68,
+   45457.41,
+   45404.88,
+   44735.86,
+   44676.77,
+   44400.19,
+   44132.52,
+   44102.62,
+   44182.9,
+   44313.38,
+   44606.86,
+   44951.81,
+   45337.95,
+   45381.69,
+   45443.63,
+   45799.28,
+   45867.24,
+   44928.56,
+   45016.2,
+   44973.69,
+   45047.78,
+   44873.41,
+   45567.75,
+   45492.67,
+   45439.22,
+   45451.85,
+   45249.12,
+   45131.42,
+   45012.81,
+   44232.65
   ]
  },
- "weibo": [],
- "zhihu": [],
+ "weibo": [
+  {
+   "title": "新国标充电宝卖到400元",
+   "link": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%9B%BD%E6%A0%87%E5%85%85%E7%94%B5%E5%AE%9D%E5%8D%96%E5%88%B0400%E5%85%83"
+  },
+  {
+   "title": "红果免广告费变回原价谁还能用得起",
+   "link": "https://s.weibo.com/weibo?q=%E7%BA%A2%E6%9E%9C%E5%85%8D%E5%B9%BF%E5%91%8A%E8%B4%B9%E5%8F%98%E5%9B%9E%E5%8E%9F%E4%BB%B7%E8%B0%81%E8%BF%98%E8%83%BD%E7%94%A8%E5%BE%97%E8%B5%B7"
+  },
+  {
+   "title": "中国农产品进口的G20朋友圈",
+   "link": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%86%9C%E4%BA%A7%E5%93%81%E8%BF%9B%E5%8F%A3%E7%9A%84G20%E6%9C%8B%E5%8F%8B%E5%9C%88"
+  },
+  {
+   "title": "原研药市场将发生哪些变化",
+   "link": "https://s.weibo.com/weibo?q=%E5%8E%9F%E7%A0%94%E8%8D%AF%E5%B8%82%E5%9C%BA%E5%B0%86%E5%8F%91%E7%94%9F%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96"
+  },
+  {
+   "title": "豆包APP图标更新",
+   "link": "https://s.weibo.com/weibo?q=%E8%B1%86%E5%8C%85APP%E5%9B%BE%E6%A0%87%E6%9B%B4%E6%96%B0"
+  },
+  {
+   "title": "现在就出发5",
+   "link": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%915"
+  },
+  {
+   "title": "G20多国领导人晒与中国领导人合照",
+   "link": "https://s.weibo.com/weibo?q=G20%E5%A4%9A%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%99%92%E4%B8%8E%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%90%88%E7%85%A7"
+  },
+  {
+   "title": "普京呼吁G20效仿深圳发声",
+   "link": "https://s.weibo.com/weibo?q=%E6%99%AE%E4%BA%AC%E5%91%BC%E5%90%81G20%E6%95%88%E4%BB%BF%E6%B7%B1%E5%9C%B3%E5%8F%91%E5%A3%B0"
+  },
+  {
+   "title": "问界新M7老车主悔买早了",
+   "link": "https://s.weibo.com/weibo?q=%E9%97%AE%E7%95%8C%E6%96%B0M7%E8%80%81%E8%BD%A6%E4%B8%BB%E6%82%94%E4%B9%B0%E6%97%A9%E4%BA%86"
+  },
+  {
+   "title": "许飞杭州演出状态",
+   "link": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E6%9D%AD%E5%B7%9E%E6%BC%94%E5%87%BA%E7%8A%B6%E6%80%81"
+  },
+  {
+   "title": "水均益后悔把孩子送去加拿大读书",
+   "link": "https://s.weibo.com/weibo?q=%E6%B0%B4%E5%9D%87%E7%9B%8A%E5%90%8E%E6%82%94%E6%8A%8A%E5%AD%A9%E5%AD%90%E9%80%81%E5%8E%BB%E5%8A%A0%E6%8B%BF%E5%A4%A7%E8%AF%BB%E4%B9%A6"
+  },
+  {
+   "title": "王楚然刮彩票中20万第一想法",
+   "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%88%AE%E5%BD%A9%E7%A5%A8%E4%B8%AD20%E4%B8%87%E7%AC%AC%E4%B8%80%E6%83%B3%E6%B3%95"
+  }
+ ],
+ "zhihu": [
+  {
+   "title": "G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次G20峰会的看点有哪些？",
+   "link": "https://www.zhihu.com/question/2115872306731946888"
+  },
+  {
+   "title": "贤合庄关联公司被列为失信被执行人，门店从高峰期约800家缩至十几家，曾经的网红餐饮品牌为何走到这一步？",
+   "link": "https://www.zhihu.com/question/2112241975160262952"
+  },
+  {
+   "title": "家委会计划从班费支出 4716 元给老师买礼物，已被校方叫停，家委会有权动用这么大一笔钱给老师送礼吗？",
+   "link": "https://www.zhihu.com/question/2116136901677692748"
+  },
+  {
+   "title": "如何看待乐元素透露旗下二次元开放世界动作游戏《白银之城》全球PC端收入占比超过70%？",
+   "link": "https://www.zhihu.com/question/2116261818108732378"
+  },
+  {
+   "title": "大众在印度年利润仅 1 亿元却被追税 80 亿且申诉遭驳回，这一判罚的依据是什么？",
+   "link": "https://www.zhihu.com/question/2115900596557440091"
+  },
+  {
+   "title": "追光动画电影《林冲：风雪山神庙》定档 12 月 31 日上映，看完预告你有哪些期待？",
+   "link": "https://www.zhihu.com/question/2115750307623985986"
+  },
+  {
+   "title": "媒体四问「濒死病猪宰销」事件，为何能获得合格证，早就有人曝光为什么没有彻查，暴露出了背后哪些问题？",
+   "link": "https://www.zhihu.com/question/2116212930073191320"
+  },
+  {
+   "title": "如何看待反霸凌被羁押336天无罪释放的当事人，拒绝检察院「先表态接受」的迟到道歉？",
+   "link": "https://www.zhihu.com/question/2116082185757316699"
+  },
+  {
+   "title": "女儿高一物化学得很吃力，政史地靠听课分却挺高，我让女儿学文，老公坚决反对让学理，女儿没主意，怎么办？",
+   "link": "https://www.zhihu.com/question/2113292158740572090"
+  },
+  {
+   "title": "5090 显卡从 4 万多跌至 2 万 8，中端显卡普遍降价 2000 元，现在适合入手显卡吗？",
+   "link": "https://www.zhihu.com/question/2108245176665760611"
+  },
+  {
+   "title": "重庆铜梁龙投资人称欧洲十七八岁已踢顶级联赛，中超为何不敢重用年轻球员？",
+   "link": "https://www.zhihu.com/question/2109068086691227261"
+  },
+  {
+   "title": "如何看待 OpenAI 又发布了四项数学成果，包括百万美元悬赏的 Beal 猜想？",
+   "link": "https://www.zhihu.com/question/2116220119554716772"
+  }
+ ],
  "baidu": [
   {
    "title": "从深圳到迈阿密",
    "link": "https://m.baidu.com/s?word=%E4%BB%8E%E6%B7%B1%E5%9C%B3%E5%88%B0%E8%BF%88%E9%98%BF%E5%AF%86&sa=fyb_news"
   },
   {
-   "title": "习近平出席G20峰会第二阶段会议",
-   "link": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5%E4%BC%9A%E8%AE%AE&sa=fyb_news"
+   "title": "习近平同特朗普举行会晤",
+   "link": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E4%BC%9A%E6%99%A4&sa=fyb_news"
   },
   {
-   "title": "宇树科技：拟用35亿闲置资金理财",
-   "link": "https://m.baidu.com/s?word=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%EF%BC%9A%E6%8B%9F%E7%94%A835%E4%BA%BF%E9%97%B2%E7%BD%AE%E8%B5%84%E9%87%91%E7%90%86%E8%B4%A2&sa=fyb_news"
+   "title": "特朗普迎候习近平主席",
+   "link": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E8%BF%8E%E5%80%99%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD&sa=fyb_news"
   },
   {
    "title": "消费税新政落地带来哪些变化",
    "link": "https://m.baidu.com/s?word=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96&sa=fyb_news"
   },
   {
-   "title": "新疆塔克拉玛干沙漠下雪了",
-   "link": "https://m.baidu.com/s?word=%E6%96%B0%E7%96%86%E5%A1%94%E5%85%8B%E6%8B%89%E7%8E%9B%E5%B9%B2%E6%B2%99%E6%BC%A0%E4%B8%8B%E9%9B%AA%E4%BA%86&sa=fyb_news"
+   "title": "新国标充电宝卖到400元",
+   "link": "https://m.baidu.com/s?word=%E6%96%B0%E5%9B%BD%E6%A0%87%E5%85%85%E7%94%B5%E5%AE%9D%E5%8D%96%E5%88%B0400%E5%85%83&sa=fyb_news"
   },
   {
-   "title": "普京：俄罗斯已准备好实现和平",
-   "link": "https://m.baidu.com/s?word=%E6%99%AE%E4%BA%AC%EF%BC%9A%E4%BF%84%E7%BD%97%E6%96%AF%E5%B7%B2%E5%87%86%E5%A4%87%E5%A5%BD%E5%AE%9E%E7%8E%B0%E5%92%8C%E5%B9%B3&sa=fyb_news"
+   "title": "在南方小区用上24小时暖气是什么体验",
+   "link": "https://m.baidu.com/s?word=%E5%9C%A8%E5%8D%97%E6%96%B9%E5%B0%8F%E5%8C%BA%E7%94%A8%E4%B8%8A24%E5%B0%8F%E6%97%B6%E6%9A%96%E6%B0%94%E6%98%AF%E4%BB%80%E4%B9%88%E4%BD%93%E9%AA%8C&sa=fyb_news"
   },
   {
-   "title": "武汉市委组织部发布最新通知",
-   "link": "https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%89%E5%B8%82%E5%A7%94%E7%BB%84%E7%BB%87%E9%83%A8%E5%8F%91%E5%B8%83%E6%9C%80%E6%96%B0%E9%80%9A%E7%9F%A5&sa=fyb_news"
+   "title": "马斯克不到24小时两次为中国发声",
+   "link": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%E4%B8%8D%E5%88%B024%E5%B0%8F%E6%97%B6%E4%B8%A4%E6%AC%A1%E4%B8%BA%E4%B8%AD%E5%9B%BD%E5%8F%91%E5%A3%B0&sa=fyb_news"
   },
   {
-   "title": "G20会场上的这个细节 寓意十分深远",
-   "link": "https://m.baidu.com/s?word=G20%E4%BC%9A%E5%9C%BA%E4%B8%8A%E7%9A%84%E8%BF%99%E4%B8%AA%E7%BB%86%E8%8A%82+%E5%AF%93%E6%84%8F%E5%8D%81%E5%88%86%E6%B7%B1%E8%BF%9C&sa=fyb_news"
+   "title": "浙江“贵妇羊驼”坐房车赴河北看病",
+   "link": "https://m.baidu.com/s?word=%E6%B5%99%E6%B1%9F%E2%80%9C%E8%B4%B5%E5%A6%87%E7%BE%8A%E9%A9%BC%E2%80%9D%E5%9D%90%E6%88%BF%E8%BD%A6%E8%B5%B4%E6%B2%B3%E5%8C%97%E7%9C%8B%E7%97%85&sa=fyb_news"
   },
   {
-   "title": "六大行集体发声",
-   "link": "https://m.baidu.com/s?word=%E5%85%AD%E5%A4%A7%E8%A1%8C%E9%9B%86%E4%BD%93%E5%8F%91%E5%A3%B0&sa=fyb_news"
+   "title": "新规落地半月 为什么电视机还有广告",
+   "link": "https://m.baidu.com/s?word=%E6%96%B0%E8%A7%84%E8%90%BD%E5%9C%B0%E5%8D%8A%E6%9C%88+%E4%B8%BA%E4%BB%80%E4%B9%88%E7%94%B5%E8%A7%86%E6%9C%BA%E8%BF%98%E6%9C%89%E5%B9%BF%E5%91%8A&sa=fyb_news"
   },
   {
    "title": "各方物资持续运抵会宁地震灾区",
    "link": "https://m.baidu.com/s?word=%E5%90%84%E6%96%B9%E7%89%A9%E8%B5%84%E6%8C%81%E7%BB%AD%E8%BF%90%E6%8A%B5%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA&sa=fyb_news"
   },
   {
-   "title": "2026年贺岁档票房破8亿元",
-   "link": "https://m.baidu.com/s?word=2026%E5%B9%B4%E8%B4%BA%E5%B2%81%E6%A1%A3%E7%A5%A8%E6%88%BF%E7%A0%B48%E4%BA%BF%E5%85%83&sa=fyb_news"
+   "title": "-30℃露天市场 商户一站就是一天",
+   "link": "https://m.baidu.com/s?word=-30%E2%84%83%E9%9C%B2%E5%A4%A9%E5%B8%82%E5%9C%BA+%E5%95%86%E6%88%B7%E4%B8%80%E7%AB%99%E5%B0%B1%E6%98%AF%E4%B8%80%E5%A4%A9&sa=fyb_news"
   },
   {
    "title": "这些降雪天气相关信息都是假的",
    "link": "https://m.baidu.com/s?word=%E8%BF%99%E4%BA%9B%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84&sa=fyb_news"
   },
   {
-   "title": "花80元打车只送2瓶水暗藏猫腻",
-   "link": "https://m.baidu.com/s?word=%E8%8A%B180%E5%85%83%E6%89%93%E8%BD%A6%E5%8F%AA%E9%80%812%E7%93%B6%E6%B0%B4%E6%9A%97%E8%97%8F%E7%8C%AB%E8%85%BB&sa=fyb_news"
+   "title": "水均益后悔把孩子送去加拿大读书",
+   "link": "https://m.baidu.com/s?word=%E6%B0%B4%E5%9D%87%E7%9B%8A%E5%90%8E%E6%82%94%E6%8A%8A%E5%AD%A9%E5%AD%90%E9%80%81%E5%8E%BB%E5%8A%A0%E6%8B%BF%E5%A4%A7%E8%AF%BB%E4%B9%A6&sa=fyb_news"
   },
   {
-   "title": "武汉教育局：12月16日再停课一天",
-   "link": "https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%89%E6%95%99%E8%82%B2%E5%B1%80%EF%BC%9A12%E6%9C%8816%E6%97%A5%E5%86%8D%E5%81%9C%E8%AF%BE%E4%B8%80%E5%A4%A9&sa=fyb_news"
+   "title": "网红糖果竟是大麻新型毒品",
+   "link": "https://m.baidu.com/s?word=%E7%BD%91%E7%BA%A2%E7%B3%96%E6%9E%9C%E7%AB%9F%E6%98%AF%E5%A4%A7%E9%BA%BB%E6%96%B0%E5%9E%8B%E6%AF%92%E5%93%81&sa=fyb_news"
   },
   {
-   "title": "《复联5》口碑两极分化",
-   "link": "https://m.baidu.com/s?word=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E5%8F%A3%E7%A2%91%E4%B8%A4%E6%9E%81%E5%88%86%E5%8C%96&sa=fyb_news"
+   "title": "G20合影高市站最后一排 刺痛日本舆论",
+   "link": "https://m.baidu.com/s?word=G20%E5%90%88%E5%BD%B1%E9%AB%98%E5%B8%82%E7%AB%99%E6%9C%80%E5%90%8E%E4%B8%80%E6%8E%92+%E5%88%BA%E7%97%9B%E6%97%A5%E6%9C%AC%E8%88%86%E8%AE%BA&sa=fyb_news"
   }
  ],
  "ai": [
