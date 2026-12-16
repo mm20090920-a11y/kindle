@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updatedAt": "2026-12-16 11:45",
+ "updatedAt": "2026-12-16 15:25",
  "stocks": [
   {
    "name": "上证指数",
@@ -169,51 +169,51 @@
  ],
  "gold": {
   "name": "黄金·伦敦金",
-  "value": "3659.91",
+  "value": "3632.35",
   "unit": "美元/盎司",
-  "change": "-43.41",
-  "pct": "-1.17%",
+  "change": "-70.97",
+  "pct": "-1.92%",
   "up": false
  },
  "forex": [],
  "btc": {
-  "usd": "43,894",
-  "cny": "294,527",
-  "pct": "-3.25%",
+  "usd": "43,084",
+  "cny": "288,889",
+  "pct": "-4.29%",
   "up": false,
   "trend": [
-   45359.25,
-   45887.16,
-   45780.26,
-   45662.97,
-   45127.47,
-   44823.31,
-   45059.56,
-   44918.01,
-   45123.2,
-   45360.72,
-   45541.81,
-   45463.47,
-   45358.46,
-   45295.22,
-   45193.85,
-   44910.17,
-   44229.6,
-   44624.66,
-   44450.28,
-   44644.23,
-   44855.9,
-   44729.4,
-   45071.48,
-   45067.69,
-   44823.55,
-   44304.34,
-   44017.62,
-   44424.52,
-   44356.22,
-   43835.32,
-   43875.96,
-   43698.13
+   44861.43,
+   44922.15,
+   44978.6,
+   45067.87,
+   45437.1,
+   45446.9,
+   45413.57,
+   45449.7,
+   45237.75,
+   45154.71,
+   45030.14,
+   44368.61,
+   44447.27,
+   44437.92,
+   44570.34,
+   44780.05,
+   44641.11,
+   44962.91,
+   44988.42,
+   44904.87,
+   44441.16,
+   43984.28,
+   44520.57,
+   44391.8,
+   43727.03,
+   44015.2,
+   43673.5,
+   43884.01,
+   44158.49,
+   43899.44,
+   43749.93,
+   43430.24
   ]
  },
  "weibo": [],
@@ -224,60 +224,60 @@
    "link": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E4%B8%BA%E5%85%A8%E7%90%83%E5%A2%9E%E9%95%BF%E6%8F%90%E4%BE%9B%E9%87%8D%E8%A6%81%E6%8C%87%E5%BC%95&sa=fyb_news"
   },
   {
-   "title": "毛宁发布中美元首合照",
-   "link": "https://m.baidu.com/s?word=%E6%AF%9B%E5%AE%81%E5%8F%91%E5%B8%83%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E5%90%88%E7%85%A7&sa=fyb_news"
+   "title": "特朗普：与习主席关系比好还好",
+   "link": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%8E%E4%B9%A0%E4%B8%BB%E5%B8%AD%E5%85%B3%E7%B3%BB%E6%AF%94%E5%A5%BD%E8%BF%98%E5%A5%BD&sa=fyb_news"
   },
   {
-   "title": "高市被提醒想想蘑菇云下曾发生什么",
-   "link": "https://m.baidu.com/s?word=%E9%AB%98%E5%B8%82%E8%A2%AB%E6%8F%90%E9%86%92%E6%83%B3%E6%83%B3%E8%98%91%E8%8F%87%E4%BA%91%E4%B8%8B%E6%9B%BE%E5%8F%91%E7%94%9F%E4%BB%80%E4%B9%88&sa=fyb_news"
+   "title": "高市离开后墨西哥女总统表情亮了",
+   "link": "https://m.baidu.com/s?word=%E9%AB%98%E5%B8%82%E7%A6%BB%E5%BC%80%E5%90%8E%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%A5%B3%E6%80%BB%E7%BB%9F%E8%A1%A8%E6%83%85%E4%BA%AE%E4%BA%86&sa=fyb_news"
   },
   {
-   "title": "经济全球化仍是时代大势",
-   "link": "https://m.baidu.com/s?word=%E7%BB%8F%E6%B5%8E%E5%85%A8%E7%90%83%E5%8C%96%E4%BB%8D%E6%98%AF%E6%97%B6%E4%BB%A3%E5%A4%A7%E5%8A%BF&sa=fyb_news"
+   "title": "数读消费市场新动向",
+   "link": "https://m.baidu.com/s?word=%E6%95%B0%E8%AF%BB%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%96%B0%E5%8A%A8%E5%90%91&sa=fyb_news"
   },
   {
-   "title": "外交部回应巴西拒绝联署G20宣言",
-   "link": "https://m.baidu.com/s?word=%E5%A4%96%E4%BA%A4%E9%83%A8%E5%9B%9E%E5%BA%94%E5%B7%B4%E8%A5%BF%E6%8B%92%E7%BB%9D%E8%81%94%E7%BD%B2G20%E5%AE%A3%E8%A8%80&sa=fyb_news"
+   "title": "武汉这场雪为何这么大",
+   "link": "https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%89%E8%BF%99%E5%9C%BA%E9%9B%AA%E4%B8%BA%E4%BD%95%E8%BF%99%E4%B9%88%E5%A4%A7&sa=fyb_news"
   },
   {
-   "title": "世界那么大我想去看看辞职老师现状",
-   "link": "https://m.baidu.com/s?word=%E4%B8%96%E7%95%8C%E9%82%A3%E4%B9%88%E5%A4%A7%E6%88%91%E6%83%B3%E5%8E%BB%E7%9C%8B%E7%9C%8B%E8%BE%9E%E8%81%8C%E8%80%81%E5%B8%88%E7%8E%B0%E7%8A%B6&sa=fyb_news"
+   "title": "广东加入下雪群聊",
+   "link": "https://m.baidu.com/s?word=%E5%B9%BF%E4%B8%9C%E5%8A%A0%E5%85%A5%E4%B8%8B%E9%9B%AA%E7%BE%A4%E8%81%8A&sa=fyb_news"
   },
   {
-   "title": "特朗普点名赖清德 “台独”遭暴击",
-   "link": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%82%B9%E5%90%8D%E8%B5%96%E6%B8%85%E5%BE%B7+%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D%E9%81%AD%E6%9A%B4%E5%87%BB&sa=fyb_news"
+   "title": "“不要可怜孩子冷 可怜的是家长”",
+   "link": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%8D%E8%A6%81%E5%8F%AF%E6%80%9C%E5%AD%A9%E5%AD%90%E5%86%B7+%E5%8F%AF%E6%80%9C%E7%9A%84%E6%98%AF%E5%AE%B6%E9%95%BF%E2%80%9D&sa=fyb_news"
   },
   {
-   "title": "说好的冬季气温偏高 怎么最近那么冷",
-   "link": "https://m.baidu.com/s?word=%E8%AF%B4%E5%A5%BD%E7%9A%84%E5%86%AC%E5%AD%A3%E6%B0%94%E6%B8%A9%E5%81%8F%E9%AB%98+%E6%80%8E%E4%B9%88%E6%9C%80%E8%BF%91%E9%82%A3%E4%B9%88%E5%86%B7&sa=fyb_news"
+   "title": "圆明园内出现罕见“冰蝴蝶”景观",
+   "link": "https://m.baidu.com/s?word=%E5%9C%86%E6%98%8E%E5%9B%AD%E5%86%85%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E2%80%9C%E5%86%B0%E8%9D%B4%E8%9D%B6%E2%80%9D%E6%99%AF%E8%A7%82&sa=fyb_news"
   },
   {
-   "title": "小伙甲状腺术后狂飙英文 医生：正常",
-   "link": "https://m.baidu.com/s?word=%E5%B0%8F%E4%BC%99%E7%94%B2%E7%8A%B6%E8%85%BA%E6%9C%AF%E5%90%8E%E7%8B%82%E9%A3%99%E8%8B%B1%E6%96%87+%E5%8C%BB%E7%94%9F%EF%BC%9A%E6%AD%A3%E5%B8%B8&sa=fyb_news"
+   "title": "男子免费洗眼镜后反手给店家8条差评",
+   "link": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E5%85%8D%E8%B4%B9%E6%B4%97%E7%9C%BC%E9%95%9C%E5%90%8E%E5%8F%8D%E6%89%8B%E7%BB%99%E5%BA%97%E5%AE%B68%E6%9D%A1%E5%B7%AE%E8%AF%84&sa=fyb_news"
   },
   {
-   "title": "G20经贸合作在全球形成良好示范效应",
-   "link": "https://m.baidu.com/s?word=G20%E7%BB%8F%E8%B4%B8%E5%90%88%E4%BD%9C%E5%9C%A8%E5%85%A8%E7%90%83%E5%BD%A2%E6%88%90%E8%89%AF%E5%A5%BD%E7%A4%BA%E8%8C%83%E6%95%88%E5%BA%94&sa=fyb_news"
+   "title": "看不见的六张网 托起热气腾腾的日子",
+   "link": "https://m.baidu.com/s?word=%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E5%85%AD%E5%BC%A0%E7%BD%91+%E6%89%98%E8%B5%B7%E7%83%AD%E6%B0%94%E8%85%BE%E8%85%BE%E7%9A%84%E6%97%A5%E5%AD%90&sa=fyb_news"
   },
   {
-   "title": "男子零下25度穿短袖游长白山雪岭",
-   "link": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E9%9B%B6%E4%B8%8B25%E5%BA%A6%E7%A9%BF%E7%9F%AD%E8%A2%96%E6%B8%B8%E9%95%BF%E7%99%BD%E5%B1%B1%E9%9B%AA%E5%B2%AD&sa=fyb_news"
+   "title": "G20大合影一个细节背后",
+   "link": "https://m.baidu.com/s?word=G20%E5%A4%A7%E5%90%88%E5%BD%B1%E4%B8%80%E4%B8%AA%E7%BB%86%E8%8A%82%E8%83%8C%E5%90%8E&sa=fyb_news"
   },
   {
    "title": "网传“河南濮阳地震”不实",
    "link": "https://m.baidu.com/s?word=%E7%BD%91%E4%BC%A0%E2%80%9C%E6%B2%B3%E5%8D%97%E6%BF%AE%E9%98%B3%E5%9C%B0%E9%9C%87%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
   },
   {
-   "title": "中方回应中日领导人在G20简短交谈",
-   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B8%AD%E6%97%A5%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%9C%A8G20%E7%AE%80%E7%9F%AD%E4%BA%A4%E8%B0%88&sa=fyb_news"
+   "title": "刘德华朱丽蒨被偶遇",
+   "link": "https://m.baidu.com/s?word=%E5%88%98%E5%BE%B7%E5%8D%8E%E6%9C%B1%E4%B8%BD%E8%92%A8%E8%A2%AB%E5%81%B6%E9%81%87&sa=fyb_news"
   },
   {
-   "title": "中国夫妇极限撤离马尔代夫",
-   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E5%A4%AB%E5%A6%87%E6%9E%81%E9%99%90%E6%92%A4%E7%A6%BB%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB&sa=fyb_news"
+   "title": "《复联5》观众看后直呼不该拍",
+   "link": "https://m.baidu.com/s?word=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E8%A7%82%E4%BC%97%E7%9C%8B%E5%90%8E%E7%9B%B4%E5%91%BC%E4%B8%8D%E8%AF%A5%E6%8B%8D&sa=fyb_news"
   },
   {
-   "title": "误将1200元付成12000元被店主拉黑",
-   "link": "https://m.baidu.com/s?word=%E8%AF%AF%E5%B0%861200%E5%85%83%E4%BB%98%E6%88%9012000%E5%85%83%E8%A2%AB%E5%BA%97%E4%B8%BB%E6%8B%89%E9%BB%91&sa=fyb_news"
+   "title": "博主称向甘肃地震捐款100万实际捐1毛",
+   "link": "https://m.baidu.com/s?word=%E5%8D%9A%E4%B8%BB%E7%A7%B0%E5%90%91%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E6%8D%90%E6%AC%BE100%E4%B8%87%E5%AE%9E%E9%99%85%E6%8D%901%E6%AF%9B&sa=fyb_news"
   }
  ],
  "ai": [
