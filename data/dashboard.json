@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "updatedAt": "2026-12-21 11:52",
+ "updatedAt": "2026-12-21 17:57",
  "stocks": [
   {
    "name": "上证指数",
@@ -169,115 +169,115 @@
  ],
  "gold": {
   "name": "黄金·伦敦金",
-  "value": "3641.83",
+  "value": "3622.53",
   "unit": "美元/盎司",
-  "change": "-16.19",
-  "pct": "-0.44%",
+  "change": "-35.49",
+  "pct": "-0.97%",
   "up": false
  },
  "forex": [],
  "btc": {
-  "usd": "45,121",
-  "cny": "302,561",
-  "pct": "-2.92%",
+  "usd": "44,828",
+  "cny": "300,668",
+  "pct": "-3.94%",
   "up": false,
   "trend": [
-   46485.5,
-   46474.63,
-   47156.81,
-   46496.12,
-   46086.36,
-   46372.67,
-   46464.98,
-   46785.43,
-   46724.7,
-   46747.51,
-   46817.45,
-   46907.63,
-   46640.34,
-   46338.39,
-   46403.3,
-   46170.55,
-   46420.11,
-   46185.44,
-   45859.45,
-   46002.95,
-   45692.9,
-   45615.85,
-   45495.62,
-   45620.74,
-   45750.82,
-   45907.76,
-   45980.08,
-   45870.4,
-   45500.99,
-   45400.68,
-   45174.7,
-   45151.78
+   46692.14,
+   46732.13,
+   46851.19,
+   46869.97,
+   46580.37,
+   46301.39,
+   46259.33,
+   46254.02,
+   46416.44,
+   46116.6,
+   45929.1,
+   46116.08,
+   45620.46,
+   45569.57,
+   45578.99,
+   45618.02,
+   45742.97,
+   45867.86,
+   45981.53,
+   45724.54,
+   45303.62,
+   45380.5,
+   45169.78,
+   45105.37,
+   45136.53,
+   45099.29,
+   44973.22,
+   45031.62,
+   45049.29,
+   45089.95,
+   45135.34,
+   45033.89
   ]
  },
  "weibo": [],
  "zhihu": [],
  "baidu": [
   {
-   "title": "让愿担当、敢担当、善担当蔚然成风",
-   "link": "https://m.baidu.com/s?word=%E8%AE%A9%E6%84%BF%E6%8B%85%E5%BD%93%E3%80%81%E6%95%A2%E6%8B%85%E5%BD%93%E3%80%81%E5%96%84%E6%8B%85%E5%BD%93%E8%94%9A%E7%84%B6%E6%88%90%E9%A3%8E&sa=fyb_news"
+   "title": "习近平听取李家超述职报告",
+   "link": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%AC%E5%8F%96%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%BF%B0%E8%81%8C%E6%8A%A5%E5%91%8A&sa=fyb_news"
   },
   {
-   "title": "易炼红严重违纪违法被“双开”",
-   "link": "https://m.baidu.com/s?word=%E6%98%93%E7%82%BC%E7%BA%A2%E4%B8%A5%E9%87%8D%E8%BF%9D%E7%BA%AA%E8%BF%9D%E6%B3%95%E8%A2%AB%E2%80%9C%E5%8F%8C%E5%BC%80%E2%80%9D&sa=fyb_news"
+   "title": "冬至之后会更冷吗",
+   "link": "https://m.baidu.com/s?word=%E5%86%AC%E8%87%B3%E4%B9%8B%E5%90%8E%E4%BC%9A%E6%9B%B4%E5%86%B7%E5%90%97&sa=fyb_news"
   },
   {
    "title": "日本东京房价大崩盘",
    "link": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E4%B8%9C%E4%BA%AC%E6%88%BF%E4%BB%B7%E5%A4%A7%E5%B4%A9%E7%9B%98&sa=fyb_news"
   },
   {
-   "title": "这些百姓关心的事项落地如何",
-   "link": "https://m.baidu.com/s?word=%E8%BF%99%E4%BA%9B%E7%99%BE%E5%A7%93%E5%85%B3%E5%BF%83%E7%9A%84%E4%BA%8B%E9%A1%B9%E8%90%BD%E5%9C%B0%E5%A6%82%E4%BD%95&sa=fyb_news"
+   "title": "小病不出村 乡村医疗有了新变化",
+   "link": "https://m.baidu.com/s?word=%E5%B0%8F%E7%97%85%E4%B8%8D%E5%87%BA%E6%9D%91+%E4%B9%A1%E6%9D%91%E5%8C%BB%E7%96%97%E6%9C%89%E4%BA%86%E6%96%B0%E5%8F%98%E5%8C%96&sa=fyb_news"
   },
   {
-   "title": "塞尔维亚前总理武切维奇被捕",
-   "link": "https://m.baidu.com/s?word=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%89%8D%E6%80%BB%E7%90%86%E6%AD%A6%E5%88%87%E7%BB%B4%E5%A5%87%E8%A2%AB%E6%8D%95&sa=fyb_news"
+   "title": "宝马5系国补裸车价22.98万？客服回应",
+   "link": "https://m.baidu.com/s?word=%E5%AE%9D%E9%A9%AC5%E7%B3%BB%E5%9B%BD%E8%A1%A5%E8%A3%B8%E8%BD%A6%E4%BB%B722.98%E4%B8%87%EF%BC%9F%E5%AE%A2%E6%9C%8D%E5%9B%9E%E5%BA%94&sa=fyb_news"
   },
   {
-   "title": "游客云南自驾撞车语无伦次 交警秒懂",
-   "link": "https://m.baidu.com/s?word=%E6%B8%B8%E5%AE%A2%E4%BA%91%E5%8D%97%E8%87%AA%E9%A9%BE%E6%92%9E%E8%BD%A6%E8%AF%AD%E6%97%A0%E4%BC%A6%E6%AC%A1+%E4%BA%A4%E8%AD%A6%E7%A7%92%E6%87%82&sa=fyb_news"
+   "title": "英国新规：2009年起出生者终身禁买烟",
+   "link": "https://m.baidu.com/s?word=%E8%8B%B1%E5%9B%BD%E6%96%B0%E8%A7%84%EF%BC%9A2009%E5%B9%B4%E8%B5%B7%E5%87%BA%E7%94%9F%E8%80%85%E7%BB%88%E8%BA%AB%E7%A6%81%E4%B9%B0%E7%83%9F&sa=fyb_news"
   },
   {
-   "title": "张雪峰今日正式下葬 墓地照片公布",
-   "link": "https://m.baidu.com/s?word=%E5%BC%A0%E9%9B%AA%E5%B3%B0%E4%BB%8A%E6%97%A5%E6%AD%A3%E5%BC%8F%E4%B8%8B%E8%91%AC+%E5%A2%93%E5%9C%B0%E7%85%A7%E7%89%87%E5%85%AC%E5%B8%83&sa=fyb_news"
+   "title": "DeepSeek将首次向普通用户收费",
+   "link": "https://m.baidu.com/s?word=DeepSeek%E5%B0%86%E9%A6%96%E6%AC%A1%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9&sa=fyb_news"
   },
   {
-   "title": "冬至吃饺子还是汤圆",
-   "link": "https://m.baidu.com/s?word=%E5%86%AC%E8%87%B3%E5%90%83%E9%A5%BA%E5%AD%90%E8%BF%98%E6%98%AF%E6%B1%A4%E5%9C%86&sa=fyb_news"
+   "title": "冬至大如年 人间小团圆",
+   "link": "https://m.baidu.com/s?word=%E5%86%AC%E8%87%B3%E5%A4%A7%E5%A6%82%E5%B9%B4+%E4%BA%BA%E9%97%B4%E5%B0%8F%E5%9B%A2%E5%9C%86&sa=fyb_news"
   },
   {
-   "title": "羽绒服有鸭绒鹅绒 为什么没有鸡绒服",
-   "link": "https://m.baidu.com/s?word=%E7%BE%BD%E7%BB%92%E6%9C%8D%E6%9C%89%E9%B8%AD%E7%BB%92%E9%B9%85%E7%BB%92+%E4%B8%BA%E4%BB%80%E4%B9%88%E6%B2%A1%E6%9C%89%E9%B8%A1%E7%BB%92%E6%9C%8D&sa=fyb_news"
+   "title": "敬一丹丈夫王梓木发长文怀念亡妻",
+   "link": "https://m.baidu.com/s?word=%E6%95%AC%E4%B8%80%E4%B8%B9%E4%B8%88%E5%A4%AB%E7%8E%8B%E6%A2%93%E6%9C%A8%E5%8F%91%E9%95%BF%E6%96%87%E6%80%80%E5%BF%B5%E4%BA%A1%E5%A6%BB&sa=fyb_news"
   },
   {
-   "title": "吴克群双膝跪地恭送老兵魂归故里",
-   "link": "https://m.baidu.com/s?word=%E5%90%B4%E5%85%8B%E7%BE%A4%E5%8F%8C%E8%86%9D%E8%B7%AA%E5%9C%B0%E6%81%AD%E9%80%81%E8%80%81%E5%85%B5%E9%AD%82%E5%BD%92%E6%95%85%E9%87%8C&sa=fyb_news"
+   "title": "王兴兴见到周杰伦笑容藏不住",
+   "link": "https://m.baidu.com/s?word=%E7%8E%8B%E5%85%B4%E5%85%B4%E8%A7%81%E5%88%B0%E5%91%A8%E6%9D%B0%E4%BC%A6%E7%AC%91%E5%AE%B9%E8%97%8F%E4%B8%8D%E4%BD%8F&sa=fyb_news"
   },
   {
-   "title": "当年买三缸宝马1系的钱如今能买5系",
-   "link": "https://m.baidu.com/s?word=%E5%BD%93%E5%B9%B4%E4%B9%B0%E4%B8%89%E7%BC%B8%E5%AE%9D%E9%A9%AC1%E7%B3%BB%E7%9A%84%E9%92%B1%E5%A6%82%E4%BB%8A%E8%83%BD%E4%B9%B05%E7%B3%BB&sa=fyb_news"
+   "title": "易炼红严重违纪违法被“双开”",
+   "link": "https://m.baidu.com/s?word=%E6%98%93%E7%82%BC%E7%BA%A2%E4%B8%A5%E9%87%8D%E8%BF%9D%E7%BA%AA%E8%BF%9D%E6%B3%95%E8%A2%AB%E2%80%9C%E5%8F%8C%E5%BC%80%E2%80%9D&sa=fyb_news"
   },
   {
-   "title": "“80后死亡超千万”数据不实",
-   "link": "https://m.baidu.com/s?word=%E2%80%9C80%E5%90%8E%E6%AD%BB%E4%BA%A1%E8%B6%85%E5%8D%83%E4%B8%87%E2%80%9D%E6%95%B0%E6%8D%AE%E4%B8%8D%E5%AE%9E&sa=fyb_news"
+   "title": "梁山好汉遭网暴 鲁达从容破流言",
+   "link": "https://m.baidu.com/s?word=%E6%A2%81%E5%B1%B1%E5%A5%BD%E6%B1%89%E9%81%AD%E7%BD%91%E6%9A%B4+%E9%B2%81%E8%BE%BE%E4%BB%8E%E5%AE%B9%E7%A0%B4%E6%B5%81%E8%A8%80&sa=fyb_news"
   },
   {
-   "title": "金价下跌 金店忙疯了",
-   "link": "https://m.baidu.com/s?word=%E9%87%91%E4%BB%B7%E4%B8%8B%E8%B7%8C+%E9%87%91%E5%BA%97%E5%BF%99%E7%96%AF%E4%BA%86&sa=fyb_news"
+   "title": "55岁胡兵自曝比年轻时身高长3-4厘米",
+   "link": "https://m.baidu.com/s?word=55%E5%B2%81%E8%83%A1%E5%85%B5%E8%87%AA%E6%9B%9D%E6%AF%94%E5%B9%B4%E8%BD%BB%E6%97%B6%E8%BA%AB%E9%AB%98%E9%95%BF3-4%E5%8E%98%E7%B1%B3&sa=fyb_news"
   },
   {
-   "title": "央视曝光 这一网红“神器”暗藏风险",
-   "link": "https://m.baidu.com/s?word=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89+%E8%BF%99%E4%B8%80%E7%BD%91%E7%BA%A2%E2%80%9C%E7%A5%9E%E5%99%A8%E2%80%9D%E6%9A%97%E8%97%8F%E9%A3%8E%E9%99%A9&sa=fyb_news"
+   "title": "女童误饮液体身亡厂家称硫酸后改口",
+   "link": "https://m.baidu.com/s?word=%E5%A5%B3%E7%AB%A5%E8%AF%AF%E9%A5%AE%E6%B6%B2%E4%BD%93%E8%BA%AB%E4%BA%A1%E5%8E%82%E5%AE%B6%E7%A7%B0%E7%A1%AB%E9%85%B8%E5%90%8E%E6%94%B9%E5%8F%A3&sa=fyb_news"
   },
   {
-   "title": "男子拿斧头砍死妻子逃亡40年后落网",
-   "link": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E6%8B%BF%E6%96%A7%E5%A4%B4%E7%A0%8D%E6%AD%BB%E5%A6%BB%E5%AD%90%E9%80%83%E4%BA%A140%E5%B9%B4%E5%90%8E%E8%90%BD%E7%BD%91&sa=fyb_news"
+   "title": "贾玲回归录制王牌对王牌",
+   "link": "https://m.baidu.com/s?word=%E8%B4%BE%E7%8E%B2%E5%9B%9E%E5%BD%92%E5%BD%95%E5%88%B6%E7%8E%8B%E7%89%8C%E5%AF%B9%E7%8E%8B%E7%89%8C&sa=fyb_news"
   }
  ],
  "ai": [
