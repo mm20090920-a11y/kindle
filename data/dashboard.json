@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "updatedAt": "2026-12-26 14:56",
+ "updatedAt": "2026-12-26 17:42",
  "stocks": [
   {
    "name": "上证指数",
@@ -177,43 +177,43 @@
  },
  "forex": [],
  "btc": {
-  "usd": "49,316",
-  "cny": "329,755",
-  "pct": "-0.44%",
-  "up": false,
+  "usd": "49,375",
+  "cny": "330,148",
+  "pct": "+0.06%",
+  "up": true,
   "trend": [
-   49470.1,
-   49221.33,
-   49415.35,
-   49478.51,
-   49364.39,
-   49447.19,
-   49384.16,
-   49341.63,
-   49373.47,
-   49776.55,
-   49864.97,
-   49999.8,
-   49860.88,
-   49889.51,
-   49990.59,
-   49927.72,
-   49506.55,
-   49453.13,
-   48843.23,
-   48933.34,
-   48979.9,
-   48938.27,
-   48987.57,
-   49213.17,
-   49107.01,
-   48952.19,
-   48906.92,
-   49344.66,
-   49246.56,
-   49218.5,
-   49306.63,
-   49394.98
+   49338.46,
+   49453.39,
+   49365.48,
+   49435.61,
+   49392.63,
+   49669.7,
+   50089.0,
+   49914.24,
+   49933.14,
+   49774.39,
+   49836.14,
+   49987.48,
+   49797.69,
+   49404.29,
+   48908.97,
+   49039.8,
+   48978.15,
+   48930.5,
+   48973.93,
+   49192.07,
+   49082.18,
+   49076.44,
+   48877.9,
+   49350.64,
+   49219.19,
+   49226.97,
+   49361.91,
+   49405.9,
+   49363.27,
+   49391.04,
+   49305.12,
+   49324.04
   ]
  },
  "weibo": [],
@@ -240,28 +240,28 @@
    "link": "https://m.baidu.com/s?word=18%E5%B1%82%E6%A5%BC14%E4%B8%AA%E6%A5%BC%E5%B1%82%E6%9C%89%E9%9E%8B%E6%9F%9C&sa=fyb_news"
   },
   {
-   "title": "雷军直播忘关礼物功能 脸上特效乱飞",
-   "link": "https://m.baidu.com/s?word=%E9%9B%B7%E5%86%9B%E7%9B%B4%E6%92%AD%E5%BF%98%E5%85%B3%E7%A4%BC%E7%89%A9%E5%8A%9F%E8%83%BD+%E8%84%B8%E4%B8%8A%E7%89%B9%E6%95%88%E4%B9%B1%E9%A3%9E&sa=fyb_news"
+   "title": "39.9元一斤的卤牛肉竟是纯猪肉",
+   "link": "https://m.baidu.com/s?word=39.9%E5%85%83%E4%B8%80%E6%96%A4%E7%9A%84%E5%8D%A4%E7%89%9B%E8%82%89%E7%AB%9F%E6%98%AF%E7%BA%AF%E7%8C%AA%E8%82%89&sa=fyb_news"
   },
   {
-   "title": "4架无人机抬棺 官方最新回应",
-   "link": "https://m.baidu.com/s?word=4%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%AC%E6%A3%BA+%E5%AE%98%E6%96%B9%E6%9C%80%E6%96%B0%E5%9B%9E%E5%BA%94&sa=fyb_news"
+   "title": "楼上楼下因噪音纠纷3年报警250多次",
+   "link": "https://m.baidu.com/s?word=%E6%A5%BC%E4%B8%8A%E6%A5%BC%E4%B8%8B%E5%9B%A0%E5%99%AA%E9%9F%B3%E7%BA%A0%E7%BA%B73%E5%B9%B4%E6%8A%A5%E8%AD%A6250%E5%A4%9A%E6%AC%A1&sa=fyb_news"
   },
   {
    "title": "大批美军机飞抵古巴附近的佛州",
    "link": "https://m.baidu.com/s?word=%E5%A4%A7%E6%89%B9%E7%BE%8E%E5%86%9B%E6%9C%BA%E9%A3%9E%E6%8A%B5%E5%8F%A4%E5%B7%B4%E9%99%84%E8%BF%91%E7%9A%84%E4%BD%9B%E5%B7%9E&sa=fyb_news"
   },
   {
+   "title": "万人没考中排队等中公教育退款",
+   "link": "https://m.baidu.com/s?word=%E4%B8%87%E4%BA%BA%E6%B2%A1%E8%80%83%E4%B8%AD%E6%8E%92%E9%98%9F%E7%AD%89%E4%B8%AD%E5%85%AC%E6%95%99%E8%82%B2%E9%80%80%E6%AC%BE&sa=fyb_news"
+  },
+  {
+   "title": "林更新虞书欣澄清恋情传闻",
+   "link": "https://m.baidu.com/s?word=%E6%9E%97%E6%9B%B4%E6%96%B0%E8%99%9E%E4%B9%A6%E6%AC%A3%E6%BE%84%E6%B8%85%E6%81%8B%E6%83%85%E4%BC%A0%E9%97%BB&sa=fyb_news"
+  },
+  {
    "title": "又一座大型金矿被发现",
    "link": "https://m.baidu.com/s?word=%E5%8F%88%E4%B8%80%E5%BA%A7%E5%A4%A7%E5%9E%8B%E9%87%91%E7%9F%BF%E8%A2%AB%E5%8F%91%E7%8E%B0&sa=fyb_news"
-  },
-  {
-   "title": "新一波升温要来了 之后还有大降温吗",
-   "link": "https://m.baidu.com/s?word=%E6%96%B0%E4%B8%80%E6%B3%A2%E5%8D%87%E6%B8%A9%E8%A6%81%E6%9D%A5%E4%BA%86+%E4%B9%8B%E5%90%8E%E8%BF%98%E6%9C%89%E5%A4%A7%E9%99%8D%E6%B8%A9%E5%90%97&sa=fyb_news"
-  },
-  {
-   "title": "39.9元一斤的卤牛肉竟是纯猪肉",
-   "link": "https://m.baidu.com/s?word=39.9%E5%85%83%E4%B8%80%E6%96%A4%E7%9A%84%E5%8D%A4%E7%89%9B%E8%82%89%E7%AB%9F%E6%98%AF%E7%BA%AF%E7%8C%AA%E8%82%89&sa=fyb_news"
   },
   {
    "title": "安徽铜陵6人吃毒狗死亡系谣言",
@@ -272,12 +272,12 @@
    "link": "https://m.baidu.com/s?word=%E7%AD%89%E7%AD%89%E5%85%9A%E8%A6%81%E5%A4%B1%E6%9C%9B%E4%BA%86%EF%BC%81%E6%89%8B%E6%9C%BA%E7%94%B5%E8%84%91%E8%BF%98%E8%A6%81%E6%B6%A8%E4%BB%B7&sa=fyb_news"
   },
   {
-   "title": "48岁徐洁儿回应“歌红人不红”",
-   "link": "https://m.baidu.com/s?word=48%E5%B2%81%E5%BE%90%E6%B4%81%E5%84%BF%E5%9B%9E%E5%BA%94%E2%80%9C%E6%AD%8C%E7%BA%A2%E4%BA%BA%E4%B8%8D%E7%BA%A2%E2%80%9D&sa=fyb_news"
+   "title": "雷军直播忘关礼物功能 脸上特效乱飞",
+   "link": "https://m.baidu.com/s?word=%E9%9B%B7%E5%86%9B%E7%9B%B4%E6%92%AD%E5%BF%98%E5%85%B3%E7%A4%BC%E7%89%A9%E5%8A%9F%E8%83%BD+%E8%84%B8%E4%B8%8A%E7%89%B9%E6%95%88%E4%B9%B1%E9%A3%9E&sa=fyb_news"
   },
   {
-   "title": "男子徒步被困获救后需付2.7万救援费",
-   "link": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E5%BE%92%E6%AD%A5%E8%A2%AB%E5%9B%B0%E8%8E%B7%E6%95%91%E5%90%8E%E9%9C%80%E4%BB%982.7%E4%B8%87%E6%95%91%E6%8F%B4%E8%B4%B9&sa=fyb_news"
+   "title": "许飞回应走红：像一场梦不愿醒来",
+   "link": "https://m.baidu.com/s?word=%E8%AE%B8%E9%A3%9E%E5%9B%9E%E5%BA%94%E8%B5%B0%E7%BA%A2%EF%BC%9A%E5%83%8F%E4%B8%80%E5%9C%BA%E6%A2%A6%E4%B8%8D%E6%84%BF%E9%86%92%E6%9D%A5&sa=fyb_news"
   }
  ],
  "ai": [
