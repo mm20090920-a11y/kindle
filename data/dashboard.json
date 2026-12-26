@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "updatedAt": "2026-12-25 18:45",
+ "date": "2026-12-26",
+ "updatedAt": "2026-12-26 05:55",
  "stocks": [
   {
    "name": "上证指数",
@@ -177,107 +177,107 @@
  },
  "forex": [],
  "btc": {
-  "usd": "49,427",
-  "cny": "330,496",
-  "pct": "+1.70%",
-  "up": true,
+  "usd": "48,953",
+  "cny": "327,328",
+  "pct": "-1.40%",
+  "up": false,
   "trend": [
-   48657.7,
-   48440.35,
-   48379.64,
-   48516.83,
-   48501.41,
-   49254.69,
-   49095.02,
-   49163.7,
-   49363.85,
-   49339.72,
-   49448.51,
-   49264.88,
-   49396.8,
-   49319.32,
-   49646.54,
-   49778.71,
-   49683.61,
-   49581.97,
-   49643.11,
-   49980.93,
-   50344.02,
-   50512.59,
-   50232.58,
-   50292.18,
-   50219.42,
-   49617.24,
-   49793.52,
-   49482.21,
-   49281.58,
-   49400.41,
-   49431.62,
-   49360.37
+   49675.45,
+   49678.48,
+   49480.35,
+   49733.02,
+   50045.66,
+   50215.25,
+   50524.36,
+   50118.6,
+   50321.6,
+   50308.31,
+   49538.77,
+   49812.02,
+   49470.1,
+   49221.33,
+   49415.35,
+   49478.51,
+   49364.39,
+   49447.19,
+   49384.16,
+   49341.63,
+   49373.47,
+   49776.55,
+   49864.97,
+   49999.8,
+   49860.88,
+   49889.51,
+   49990.59,
+   49927.72,
+   49506.55,
+   49453.13,
+   48843.23,
+   48933.34
   ]
  },
  "weibo": [],
  "zhihu": [],
  "baidu": [
   {
-   "title": "中共中央政治局召开民主生活会",
-   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E5%8F%AC%E5%BC%80%E6%B0%91%E4%B8%BB%E7%94%9F%E6%B4%BB%E4%BC%9A&sa=fyb_news"
+   "title": "老百姓的事就是大事",
+   "link": "https://m.baidu.com/s?word=%E8%80%81%E7%99%BE%E5%A7%93%E7%9A%84%E4%BA%8B%E5%B0%B1%E6%98%AF%E5%A4%A7%E4%BA%8B&sa=fyb_news"
   },
   {
-   "title": "高铁半小时都市圈 要变了",
-   "link": "https://m.baidu.com/s?word=%E9%AB%98%E9%93%81%E5%8D%8A%E5%B0%8F%E6%97%B6%E9%83%BD%E5%B8%82%E5%9C%88+%E8%A6%81%E5%8F%98%E4%BA%86&sa=fyb_news"
+   "title": "中纪委直接指导县级打掉一批小官大贪",
+   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E7%BA%AA%E5%A7%94%E7%9B%B4%E6%8E%A5%E6%8C%87%E5%AF%BC%E5%8E%BF%E7%BA%A7%E6%89%93%E6%8E%89%E4%B8%80%E6%89%B9%E5%B0%8F%E5%AE%98%E5%A4%A7%E8%B4%AA&sa=fyb_news"
   },
   {
-   "title": "事关股市 央行最新发声",
-   "link": "https://m.baidu.com/s?word=%E4%BA%8B%E5%85%B3%E8%82%A1%E5%B8%82+%E5%A4%AE%E8%A1%8C%E6%9C%80%E6%96%B0%E5%8F%91%E5%A3%B0&sa=fyb_news"
+   "title": "金主爱从雪坡滑下 金正恩笑容灿烂",
+   "link": "https://m.baidu.com/s?word=%E9%87%91%E4%B8%BB%E7%88%B1%E4%BB%8E%E9%9B%AA%E5%9D%A1%E6%BB%91%E4%B8%8B+%E9%87%91%E6%AD%A3%E6%81%A9%E7%AC%91%E5%AE%B9%E7%81%BF%E7%83%82&sa=fyb_news"
   },
   {
-   "title": "明年 国家的钱这样花",
-   "link": "https://m.baidu.com/s?word=%E6%98%8E%E5%B9%B4+%E5%9B%BD%E5%AE%B6%E7%9A%84%E9%92%B1%E8%BF%99%E6%A0%B7%E8%8A%B1&sa=fyb_news"
+   "title": "2026这些突破振奋人心",
+   "link": "https://m.baidu.com/s?word=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83&sa=fyb_news"
   },
   {
-   "title": "中国不得不防！韩国已发出警报",
-   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E4%B8%8D%E5%BE%97%E4%B8%8D%E9%98%B2%EF%BC%81%E9%9F%A9%E5%9B%BD%E5%B7%B2%E5%8F%91%E5%87%BA%E8%AD%A6%E6%8A%A5&sa=fyb_news"
+   "title": "演员周连生去世",
+   "link": "https://m.baidu.com/s?word=%E6%BC%94%E5%91%98%E5%91%A8%E8%BF%9E%E7%94%9F%E5%8E%BB%E4%B8%96&sa=fyb_news"
   },
   {
-   "title": "人民日报评上海打车新规",
-   "link": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84&sa=fyb_news"
+   "title": "舅舅出4万供上学 外甥毕业拒还钱",
+   "link": "https://m.baidu.com/s?word=%E8%88%85%E8%88%85%E5%87%BA4%E4%B8%87%E4%BE%9B%E4%B8%8A%E5%AD%A6+%E5%A4%96%E7%94%A5%E6%AF%95%E4%B8%9A%E6%8B%92%E8%BF%98%E9%92%B1&sa=fyb_news"
   },
   {
-   "title": "北京移动将关闭境外来电短信接收功能",
-   "link": "https://m.baidu.com/s?word=%E5%8C%97%E4%BA%AC%E7%A7%BB%E5%8A%A8%E5%B0%86%E5%85%B3%E9%97%AD%E5%A2%83%E5%A4%96%E6%9D%A5%E7%94%B5%E7%9F%AD%E4%BF%A1%E6%8E%A5%E6%94%B6%E5%8A%9F%E8%83%BD&sa=fyb_news"
+   "title": "女生担心被哥嫂吃绝户提前立遗嘱",
+   "link": "https://m.baidu.com/s?word=%E5%A5%B3%E7%94%9F%E6%8B%85%E5%BF%83%E8%A2%AB%E5%93%A5%E5%AB%82%E5%90%83%E7%BB%9D%E6%88%B7%E6%8F%90%E5%89%8D%E7%AB%8B%E9%81%97%E5%98%B1&sa=fyb_news"
   },
   {
-   "title": "马斯克：明年AI将几乎全方面超越人类",
-   "link": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%87%A0%E4%B9%8E%E5%85%A8%E6%96%B9%E9%9D%A2%E8%B6%85%E8%B6%8A%E4%BA%BA%E7%B1%BB&sa=fyb_news"
+   "title": "中国AI公司拒绝向Anthropic授权",
+   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83&sa=fyb_news"
   },
   {
-   "title": "麦当劳中国回应河南餐厅暂停营业",
-   "link": "https://m.baidu.com/s?word=%E9%BA%A6%E5%BD%93%E5%8A%B3%E4%B8%AD%E5%9B%BD%E5%9B%9E%E5%BA%94%E6%B2%B3%E5%8D%97%E9%A4%90%E5%8E%85%E6%9A%82%E5%81%9C%E8%90%A5%E4%B8%9A&sa=fyb_news"
+   "title": "总在凌晨2-4点醒可能是身体在求救",
+   "link": "https://m.baidu.com/s?word=%E6%80%BB%E5%9C%A8%E5%87%8C%E6%99%A82-4%E7%82%B9%E9%86%92%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E6%B1%82%E6%95%91&sa=fyb_news"
   },
   {
-   "title": "散户大举抄底英伟达",
-   "link": "https://m.baidu.com/s?word=%E6%95%A3%E6%88%B7%E5%A4%A7%E4%B8%BE%E6%8A%84%E5%BA%95%E8%8B%B1%E4%BC%9F%E8%BE%BE&sa=fyb_news"
+   "title": "章子怡芭莎封面被吐槽像网红",
+   "link": "https://m.baidu.com/s?word=%E7%AB%A0%E5%AD%90%E6%80%A1%E8%8A%AD%E8%8E%8E%E5%B0%81%E9%9D%A2%E8%A2%AB%E5%90%90%E6%A7%BD%E5%83%8F%E7%BD%91%E7%BA%A2&sa=fyb_news"
   },
   {
-   "title": "85岁的罗文姬仍是韩剧一线",
-   "link": "https://m.baidu.com/s?word=85%E5%B2%81%E7%9A%84%E7%BD%97%E6%96%87%E5%A7%AC%E4%BB%8D%E6%98%AF%E9%9F%A9%E5%89%A7%E4%B8%80%E7%BA%BF&sa=fyb_news"
+   "title": "NBA首次父子对决",
+   "link": "https://m.baidu.com/s?word=NBA%E9%A6%96%E6%AC%A1%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3&sa=fyb_news"
   },
   {
-   "title": "“下载APP可领高额养老金”不实",
-   "link": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%8B%E8%BD%BDAPP%E5%8F%AF%E9%A2%86%E9%AB%98%E9%A2%9D%E5%85%BB%E8%80%81%E9%87%91%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
+   "title": "2027是无春年不宜婚嫁？专家辟谣",
+   "link": "https://m.baidu.com/s?word=2027%E6%98%AF%E6%97%A0%E6%98%A5%E5%B9%B4%E4%B8%8D%E5%AE%9C%E5%A9%9A%E5%AB%81%EF%BC%9F%E4%B8%93%E5%AE%B6%E8%BE%9F%E8%B0%A3&sa=fyb_news"
   },
   {
-   "title": "零下36度广东游客漠河露营被劝退",
-   "link": "https://m.baidu.com/s?word=%E9%9B%B6%E4%B8%8B36%E5%BA%A6%E5%B9%BF%E4%B8%9C%E6%B8%B8%E5%AE%A2%E6%BC%A0%E6%B2%B3%E9%9C%B2%E8%90%A5%E8%A2%AB%E5%8A%9D%E9%80%80&sa=fyb_news"
+   "title": "郑合惠子任宥纶官宣恋情",
+   "link": "https://m.baidu.com/s?word=%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E4%BB%BB%E5%AE%A5%E7%BA%B6%E5%AE%98%E5%AE%A3%E6%81%8B%E6%83%85&sa=fyb_news"
   },
   {
-   "title": "湖南浏阳一男子驾车坠入山底生还",
-   "link": "https://m.baidu.com/s?word=%E6%B9%96%E5%8D%97%E6%B5%8F%E9%98%B3%E4%B8%80%E7%94%B7%E5%AD%90%E9%A9%BE%E8%BD%A6%E5%9D%A0%E5%85%A5%E5%B1%B1%E5%BA%95%E7%94%9F%E8%BF%98&sa=fyb_news"
+   "title": "四川博主在哈尔滨玩一趟后买房定居",
+   "link": "https://m.baidu.com/s?word=%E5%9B%9B%E5%B7%9D%E5%8D%9A%E4%B8%BB%E5%9C%A8%E5%93%88%E5%B0%94%E6%BB%A8%E7%8E%A9%E4%B8%80%E8%B6%9F%E5%90%8E%E4%B9%B0%E6%88%BF%E5%AE%9A%E5%B1%85&sa=fyb_news"
   },
   {
-   "title": "冯巩不再担任民革中央副主席",
-   "link": "https://m.baidu.com/s?word=%E5%86%AF%E5%B7%A9%E4%B8%8D%E5%86%8D%E6%8B%85%E4%BB%BB%E6%B0%91%E9%9D%A9%E4%B8%AD%E5%A4%AE%E5%89%AF%E4%B8%BB%E5%B8%AD&sa=fyb_news"
+   "title": "22岁乡镇女教师厕所烧炭中毒身亡",
+   "link": "https://m.baidu.com/s?word=22%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E4%B8%AD%E6%AF%92%E8%BA%AB%E4%BA%A1&sa=fyb_news"
   }
  ],
  "ai": [
