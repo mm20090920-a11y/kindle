@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "updatedAt": "2026-12-28 13:12",
+ "updatedAt": "2026-12-28 19:10",
  "stocks": [
   {
    "name": "上证指数",
@@ -169,27 +169,19 @@
  ],
  "gold": {
   "name": "黄金·伦敦金",
-  "value": "3592.52",
+  "value": "3590.65",
   "unit": "美元/盎司",
-  "change": "-44.24",
-  "pct": "-1.22%",
+  "change": "-46.11",
+  "pct": "-1.27%",
   "up": false
  },
  "forex": [],
  "btc": {
-  "usd": "48,318",
-  "cny": "323,159",
-  "pct": "-3.04%",
+  "usd": "48,433",
+  "cny": "323,823",
+  "pct": "-3.45%",
   "up": false,
   "trend": [
-   49817.37,
-   49563.57,
-   49888.97,
-   49925.91,
-   49980.8,
-   49877.34,
-   49944.96,
-   50163.38,
    50134.15,
    50177.48,
    49918.75,
@@ -213,19 +205,27 @@
    48283.73,
    48176.71,
    48256.17,
-   48141.15
+   48141.15,
+   48307.18,
+   48571.02,
+   48493.71,
+   48755.87,
+   48441.97,
+   48593.93,
+   48575.37,
+   48555.65
   ]
  },
  "weibo": [],
  "zhihu": [],
  "baidu": [
   {
-   "title": "总书记的2026 一瞬一帧的印记",
-   "link": "https://m.baidu.com/s?word=%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%9A%842026+%E4%B8%80%E7%9E%AC%E4%B8%80%E5%B8%A7%E7%9A%84%E5%8D%B0%E8%AE%B0&sa=fyb_news"
+   "title": "与中国同行 就是与未来同行",
+   "link": "https://m.baidu.com/s?word=%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%90%8C%E8%A1%8C+%E5%B0%B1%E6%98%AF%E4%B8%8E%E6%9C%AA%E6%9D%A5%E5%90%8C%E8%A1%8C&sa=fyb_news"
   },
   {
-   "title": "美国打击古巴",
-   "link": "https://m.baidu.com/s?word=%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4&sa=fyb_news"
+   "title": "古巴宣布与美国断交",
+   "link": "https://m.baidu.com/s?word=%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4&sa=fyb_news"
   },
   {
    "title": "中方强烈谴责美国对古巴发动打击",
@@ -236,48 +236,48 @@
    "link": "https://m.baidu.com/s?word=%E6%96%87%E6%97%85%E9%83%A8%E5%8F%91%E5%B8%83%E5%85%83%E6%97%A6%E6%98%A5%E8%8A%82%E5%81%87%E6%9C%9F%E5%87%BA%E6%B8%B8%E6%8F%90%E7%A4%BA&sa=fyb_news"
   },
   {
-   "title": "中方回应特朗普称台湾为中国一部分",
-   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%8F%B0%E6%B9%BE%E4%B8%BA%E4%B8%AD%E5%9B%BD%E4%B8%80%E9%83%A8%E5%88%86&sa=fyb_news"
+   "title": "唐国强请来“十三爷” 老剧超长售后",
+   "link": "https://m.baidu.com/s?word=%E5%94%90%E5%9B%BD%E5%BC%BA%E8%AF%B7%E6%9D%A5%E2%80%9C%E5%8D%81%E4%B8%89%E7%88%B7%E2%80%9D+%E8%80%81%E5%89%A7%E8%B6%85%E9%95%BF%E5%94%AE%E5%90%8E&sa=fyb_news"
   },
   {
-   "title": "古共中央机关报确认哈瓦那港遭美袭击",
-   "link": "https://m.baidu.com/s?word=%E5%8F%A4%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%9C%BA%E5%85%B3%E6%8A%A5%E7%A1%AE%E8%AE%A4%E5%93%88%E7%93%A6%E9%82%A3%E6%B8%AF%E9%81%AD%E7%BE%8E%E8%A2%AD%E5%87%BB&sa=fyb_news"
-  },
-  {
-   "title": "古巴首都居民：美军行动持续约15分钟",
-   "link": "https://m.baidu.com/s?word=%E5%8F%A4%E5%B7%B4%E9%A6%96%E9%83%BD%E5%B1%85%E6%B0%91%EF%BC%9A%E7%BE%8E%E5%86%9B%E8%A1%8C%E5%8A%A8%E6%8C%81%E7%BB%AD%E7%BA%A615%E5%88%86%E9%92%9F&sa=fyb_news"
-  },
-  {
-   "title": "章子怡回应增肥变胖",
-   "link": "https://m.baidu.com/s?word=%E7%AB%A0%E5%AD%90%E6%80%A1%E5%9B%9E%E5%BA%94%E5%A2%9E%E8%82%A5%E5%8F%98%E8%83%96&sa=fyb_news"
-  },
-  {
-   "title": "古巴国家主席：努力避免军事冲突升级",
-   "link": "https://m.baidu.com/s?word=%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%EF%BC%9A%E5%8A%AA%E5%8A%9B%E9%81%BF%E5%85%8D%E5%86%9B%E4%BA%8B%E5%86%B2%E7%AA%81%E5%8D%87%E7%BA%A7&sa=fyb_news"
-  },
-  {
-   "title": "大回暖后又要“冻紫”",
-   "link": "https://m.baidu.com/s?word=%E5%A4%A7%E5%9B%9E%E6%9A%96%E5%90%8E%E5%8F%88%E8%A6%81%E2%80%9C%E5%86%BB%E7%B4%AB%E2%80%9D&sa=fyb_news"
+   "title": "古巴革命领袖和国家主席均在古巴",
+   "link": "https://m.baidu.com/s?word=%E5%8F%A4%E5%B7%B4%E9%9D%A9%E5%91%BD%E9%A2%86%E8%A2%96%E5%92%8C%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E5%9D%87%E5%9C%A8%E5%8F%A4%E5%B7%B4&sa=fyb_news"
   },
   {
    "title": "演员终将回归普通职业",
    "link": "https://m.baidu.com/s?word=%E6%BC%94%E5%91%98%E7%BB%88%E5%B0%86%E5%9B%9E%E5%BD%92%E6%99%AE%E9%80%9A%E8%81%8C%E4%B8%9A&sa=fyb_news"
   },
   {
+   "title": "A股尾盘又爆天量",
+   "link": "https://m.baidu.com/s?word=A%E8%82%A1%E5%B0%BE%E7%9B%98%E5%8F%88%E7%88%86%E5%A4%A9%E9%87%8F&sa=fyb_news"
+  },
+  {
+   "title": "《割猪草》将登上央视跨年舞台",
+   "link": "https://m.baidu.com/s?word=%E3%80%8A%E5%89%B2%E7%8C%AA%E8%8D%89%E3%80%8B%E5%B0%86%E7%99%BB%E4%B8%8A%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0&sa=fyb_news"
+  },
+  {
+   "title": "2027年日历为何与2021年一模一样",
+   "link": "https://m.baidu.com/s?word=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E4%B8%BA%E4%BD%95%E4%B8%8E2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7&sa=fyb_news"
+  },
+  {
+   "title": "古巴：将军事回应任何侵略",
+   "link": "https://m.baidu.com/s?word=%E5%8F%A4%E5%B7%B4%EF%BC%9A%E5%B0%86%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94%E4%BB%BB%E4%BD%95%E4%BE%B5%E7%95%A5&sa=fyb_news"
+  },
+  {
    "title": "“四川泸县地震致2死”不实",
    "link": "https://m.baidu.com/s?word=%E2%80%9C%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%8E%BF%E5%9C%B0%E9%9C%87%E8%87%B42%E6%AD%BB%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news"
   },
   {
-   "title": "马克龙：美国违反国际法",
-   "link": "https://m.baidu.com/s?word=%E9%A9%AC%E5%85%8B%E9%BE%99%EF%BC%9A%E7%BE%8E%E5%9B%BD%E8%BF%9D%E5%8F%8D%E5%9B%BD%E9%99%85%E6%B3%95&sa=fyb_news"
+   "title": "特朗普称对古巴的打击“完全成功”",
+   "link": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%B7%B4%E7%9A%84%E6%89%93%E5%87%BB%E2%80%9C%E5%AE%8C%E5%85%A8%E6%88%90%E5%8A%9F%E2%80%9D&sa=fyb_news"
   },
   {
-   "title": "古巴首都居民称“整座城市就像墓地”",
-   "link": "https://m.baidu.com/s?word=%E5%8F%A4%E5%B7%B4%E9%A6%96%E9%83%BD%E5%B1%85%E6%B0%91%E7%A7%B0%E2%80%9C%E6%95%B4%E5%BA%A7%E5%9F%8E%E5%B8%82%E5%B0%B1%E5%83%8F%E5%A2%93%E5%9C%B0%E2%80%9D&sa=fyb_news"
+   "title": "黄斌疑用公司4亿买ETF亏1亿",
+   "link": "https://m.baidu.com/s?word=%E9%BB%84%E6%96%8C%E7%96%91%E7%94%A8%E5%85%AC%E5%8F%B84%E4%BA%BF%E4%B9%B0ETF%E4%BA%8F1%E4%BA%BF&sa=fyb_news"
   },
   {
-   "title": "三问美国对古巴发动军事打击",
-   "link": "https://m.baidu.com/s?word=%E4%B8%89%E9%97%AE%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB&sa=fyb_news"
+   "title": "“考公第一股”走到退市边缘",
+   "link": "https://m.baidu.com/s?word=%E2%80%9C%E8%80%83%E5%85%AC%E7%AC%AC%E4%B8%80%E8%82%A1%E2%80%9D%E8%B5%B0%E5%88%B0%E9%80%80%E5%B8%82%E8%BE%B9%E7%BC%98&sa=fyb_news"
   }
  ],
  "ai": [
