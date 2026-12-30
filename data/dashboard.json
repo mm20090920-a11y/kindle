@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updatedAt": "2026-12-30 11:55",
+ "updatedAt": "2026-12-30 16:14",
  "stocks": [
   {
    "name": "上证指数",
@@ -169,115 +169,115 @@
  ],
  "gold": {
   "name": "黄金·伦敦金",
-  "value": "3537.66",
+  "value": "3527.52",
   "unit": "美元/盎司",
-  "change": "-5.43",
-  "pct": "-0.15%",
+  "change": "-15.57",
+  "pct": "-0.44%",
   "up": false
  },
  "forex": [],
  "btc": {
-  "usd": "48,676",
-  "cny": "324,286",
-  "pct": "+0.87%",
+  "usd": "48,761",
+  "cny": "324,872",
+  "pct": "+1.59%",
   "up": true,
   "trend": [
-   48245.97,
-   48270.34,
-   48190.17,
-   48259.42,
-   48335.4,
-   48172.77,
-   48060.93,
-   48095.06,
-   48023.65,
-   47796.72,
-   47761.59,
-   47873.5,
-   47908.38,
-   47982.32,
-   48171.91,
-   48123.7,
-   48039.53,
-   48142.07,
-   48174.99,
-   48180.45,
-   48185.0,
-   48100.2,
-   47964.26,
-   48361.27,
-   48639.61,
-   48581.34,
-   48487.65,
-   48536.59,
-   48785.81,
-   48655.22,
-   48618.36,
-   48683.35
+   48061.48,
+   48137.34,
+   48012.45,
+   47816.58,
+   47866.92,
+   47841.48,
+   47922.45,
+   47982.68,
+   48188.26,
+   48148.61,
+   48061.1,
+   48044.92,
+   48036.81,
+   48172.05,
+   47983.45,
+   48074.67,
+   47944.84,
+   48063.44,
+   48587.63,
+   48632.02,
+   48536.03,
+   48567.74,
+   48709.88,
+   48661.66,
+   48611.25,
+   48745.17,
+   48709.56,
+   48612.35,
+   48569.41,
+   48767.58,
+   48864.05,
+   48785.81
   ]
  },
  "weibo": [],
  "zhihu": [],
  "baidu": [
   {
-   "title": "2026总书记治国理政的难忘瞬间",
-   "link": "https://m.baidu.com/s?word=2026%E6%80%BB%E4%B9%A6%E8%AE%B0%E6%B2%BB%E5%9B%BD%E7%90%86%E6%94%BF%E7%9A%84%E9%9A%BE%E5%BF%98%E7%9E%AC%E9%97%B4&sa=fyb_news"
+   "title": "每年新年贺词 人民都是主角",
+   "link": "https://m.baidu.com/s?word=%E6%AF%8F%E5%B9%B4%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D+%E4%BA%BA%E6%B0%91%E9%83%BD%E6%98%AF%E4%B8%BB%E8%A7%92&sa=fyb_news"
   },
   {
    "title": "央视跨年晚会阵容",
    "link": "https://m.baidu.com/s?word=%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E9%98%B5%E5%AE%B9&sa=fyb_news"
   },
   {
-   "title": "2027年员工工资发放时间规定",
-   "link": "https://m.baidu.com/s?word=2027%E5%B9%B4%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8F%91%E6%94%BE%E6%97%B6%E9%97%B4%E8%A7%84%E5%AE%9A&sa=fyb_news"
+   "title": "元旦高速不免费 将有3个出行高峰",
+   "link": "https://m.baidu.com/s?word=%E5%85%83%E6%97%A6%E9%AB%98%E9%80%9F%E4%B8%8D%E5%85%8D%E8%B4%B9+%E5%B0%86%E6%9C%893%E4%B8%AA%E5%87%BA%E8%A1%8C%E9%AB%98%E5%B3%B0&sa=fyb_news"
   },
   {
-   "title": "2026刷屏海外的“China+”",
-   "link": "https://m.baidu.com/s?word=2026%E5%88%B7%E5%B1%8F%E6%B5%B7%E5%A4%96%E7%9A%84%E2%80%9CChina%2B%E2%80%9D&sa=fyb_news"
+   "title": "2026 看中国创新滚烫时刻",
+   "link": "https://m.baidu.com/s?word=2026+%E7%9C%8B%E4%B8%AD%E5%9B%BD%E5%88%9B%E6%96%B0%E6%BB%9A%E7%83%AB%E6%97%B6%E5%88%BB&sa=fyb_news"
   },
   {
-   "title": "美团外卖、淘宝闪购、京东外卖被约谈",
-   "link": "https://m.baidu.com/s?word=%E7%BE%8E%E5%9B%A2%E5%A4%96%E5%8D%96%E3%80%81%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD%E3%80%81%E4%BA%AC%E4%B8%9C%E5%A4%96%E5%8D%96%E8%A2%AB%E7%BA%A6%E8%B0%88&sa=fyb_news"
+   "title": "女子婚前隐瞒双相 丈夫起诉撤销婚姻",
+   "link": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E5%A9%9A%E5%89%8D%E9%9A%90%E7%9E%92%E5%8F%8C%E7%9B%B8+%E4%B8%88%E5%A4%AB%E8%B5%B7%E8%AF%89%E6%92%A4%E9%94%80%E5%A9%9A%E5%A7%BB&sa=fyb_news"
   },
   {
-   "title": "“北冥有鱼”现实版",
-   "link": "https://m.baidu.com/s?word=%E2%80%9C%E5%8C%97%E5%86%A5%E6%9C%89%E9%B1%BC%E2%80%9D%E7%8E%B0%E5%AE%9E%E7%89%88&sa=fyb_news"
+   "title": "六大商业银行集体发声",
+   "link": "https://m.baidu.com/s?word=%E5%85%AD%E5%A4%A7%E5%95%86%E4%B8%9A%E9%93%B6%E8%A1%8C%E9%9B%86%E4%BD%93%E5%8F%91%E5%A3%B0&sa=fyb_news"
   },
   {
-   "title": "洪磊任外交部副部长",
-   "link": "https://m.baidu.com/s?word=%E6%B4%AA%E7%A3%8A%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF&sa=fyb_news"
+   "title": "20岁医学生五台山徒步遇难",
+   "link": "https://m.baidu.com/s?word=20%E5%B2%81%E5%8C%BB%E5%AD%A6%E7%94%9F%E4%BA%94%E5%8F%B0%E5%B1%B1%E5%BE%92%E6%AD%A5%E9%81%87%E9%9A%BE&sa=fyb_news"
   },
   {
-   "title": "年轻人正扎堆前往阿勒泰",
-   "link": "https://m.baidu.com/s?word=%E5%B9%B4%E8%BD%BB%E4%BA%BA%E6%AD%A3%E6%89%8E%E5%A0%86%E5%89%8D%E5%BE%80%E9%98%BF%E5%8B%92%E6%B3%B0&sa=fyb_news"
+   "title": "Gucci总裁：我们坑了消费者",
+   "link": "https://m.baidu.com/s?word=Gucci%E6%80%BB%E8%A3%81%EF%BC%9A%E6%88%91%E4%BB%AC%E5%9D%91%E4%BA%86%E6%B6%88%E8%B4%B9%E8%80%85&sa=fyb_news"
   },
   {
-   "title": "有银行紧急通知拔U盾",
-   "link": "https://m.baidu.com/s?word=%E6%9C%89%E9%93%B6%E8%A1%8C%E7%B4%A7%E6%80%A5%E9%80%9A%E7%9F%A5%E6%8B%94U%E7%9B%BE&sa=fyb_news"
+   "title": "中国第三个800公里地铁城市来了",
+   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E7%AC%AC%E4%B8%89%E4%B8%AA800%E5%85%AC%E9%87%8C%E5%9C%B0%E9%93%81%E5%9F%8E%E5%B8%82%E6%9D%A5%E4%BA%86&sa=fyb_news"
   },
   {
-   "title": "2027年汽车国补来了",
-   "link": "https://m.baidu.com/s?word=2027%E5%B9%B4%E6%B1%BD%E8%BD%A6%E5%9B%BD%E8%A1%A5%E6%9D%A5%E4%BA%86&sa=fyb_news"
+   "title": "黄立行被证实彻底退休且无复出计划",
+   "link": "https://m.baidu.com/s?word=%E9%BB%84%E7%AB%8B%E8%A1%8C%E8%A2%AB%E8%AF%81%E5%AE%9E%E5%BD%BB%E5%BA%95%E9%80%80%E4%BC%91%E4%B8%94%E6%97%A0%E5%A4%8D%E5%87%BA%E8%AE%A1%E5%88%92&sa=fyb_news"
   },
   {
-   "title": "福建省纪委原书记魏晓奎被查",
-   "link": "https://m.baidu.com/s?word=%E7%A6%8F%E5%BB%BA%E7%9C%81%E7%BA%AA%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E9%AD%8F%E6%99%93%E5%A5%8E%E8%A2%AB%E6%9F%A5&sa=fyb_news"
+   "title": "沉寂319年的富士山或随时喷发",
+   "link": "https://m.baidu.com/s?word=%E6%B2%89%E5%AF%82319%E5%B9%B4%E7%9A%84%E5%AF%8C%E5%A3%AB%E5%B1%B1%E6%88%96%E9%9A%8F%E6%97%B6%E5%96%B7%E5%8F%91&sa=fyb_news"
   },
   {
    "title": "湖南耒阳供水注入有害物质系谣言",
    "link": "https://m.baidu.com/s?word=%E6%B9%96%E5%8D%97%E8%80%92%E9%98%B3%E4%BE%9B%E6%B0%B4%E6%B3%A8%E5%85%A5%E6%9C%89%E5%AE%B3%E7%89%A9%E8%B4%A8%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news"
   },
   {
-   "title": "女子公筷吃散装区面食 超市整盆销毁",
-   "link": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E5%85%AC%E7%AD%B7%E5%90%83%E6%95%A3%E8%A3%85%E5%8C%BA%E9%9D%A2%E9%A3%9F+%E8%B6%85%E5%B8%82%E6%95%B4%E7%9B%86%E9%94%80%E6%AF%81&sa=fyb_news"
+   "title": "吴宜泽回应和孙怡恋情",
+   "link": "https://m.baidu.com/s?word=%E5%90%B4%E5%AE%9C%E6%B3%BD%E5%9B%9E%E5%BA%94%E5%92%8C%E5%AD%99%E6%80%A1%E6%81%8B%E6%83%85&sa=fyb_news"
   },
   {
-   "title": "孙怡承认对吴宜泽有过好感聊过天",
-   "link": "https://m.baidu.com/s?word=%E5%AD%99%E6%80%A1%E6%89%BF%E8%AE%A4%E5%AF%B9%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%9C%89%E8%BF%87%E5%A5%BD%E6%84%9F%E8%81%8A%E8%BF%87%E5%A4%A9&sa=fyb_news"
+   "title": "陈立农 三斤石斑鱼",
+   "link": "https://m.baidu.com/s?word=%E9%99%88%E7%AB%8B%E5%86%9C+%E4%B8%89%E6%96%A4%E7%9F%B3%E6%96%91%E9%B1%BC&sa=fyb_news"
   },
   {
-   "title": "新年仪式感拉满了",
-   "link": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E4%BB%AA%E5%BC%8F%E6%84%9F%E6%8B%89%E6%BB%A1%E4%BA%86&sa=fyb_news"
+   "title": "新年戏曲晚会在京举行",
+   "link": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E6%88%8F%E6%9B%B2%E6%99%9A%E4%BC%9A%E5%9C%A8%E4%BA%AC%E4%B8%BE%E8%A1%8C&sa=fyb_news"
   }
  ],
  "ai": [
