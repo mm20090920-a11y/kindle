@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "updatedAt": "2026-12-31 19:55",
+ "date": "2027-01-01",
+ "updatedAt": "2027-01-01 06:57",
  "stocks": [
   {
    "name": "上证指数",
@@ -169,115 +169,115 @@
  ],
  "gold": {
   "name": "黄金·伦敦金",
-  "value": "3576.99",
+  "value": "3577.03",
   "unit": "美元/盎司",
-  "change": "+50.59",
-  "pct": "+1.43%",
+  "change": "+50.63",
+  "pct": "+1.44%",
   "up": true
  },
  "forex": [],
  "btc": {
-  "usd": "49,287",
-  "cny": "328,584",
-  "pct": "+1.94%",
-  "up": true,
+  "usd": "49,324",
+  "cny": "328,830",
+  "pct": "-3.30%",
+  "up": false,
   "trend": [
-   48365.35,
-   48286.18,
-   48668.6,
-   49731.87,
-   49607.31,
-   49755.96,
-   50682.15,
-   51412.52,
-   50808.95,
-   50870.69,
-   50814.83,
-   51197.03,
-   51297.59,
-   51196.64,
-   51138.19,
-   50846.95,
-   51214.12,
-   51035.94,
-   50703.93,
-   50920.66,
-   50837.16,
-   51040.54,
-   50836.01,
-   50915.76,
-   50913.77,
-   50918.64,
-   50455.9,
-   49491.4,
-   49113.0,
-   49178.0,
-   49063.3,
-   49108.61
+   50944.84,
+   51244.63,
+   51102.71,
+   51040.25,
+   50840.48,
+   50935.0,
+   50982.06,
+   50958.44,
+   50951.25,
+   50828.76,
+   50723.44,
+   50402.62,
+   49632.57,
+   49149.66,
+   49203.52,
+   49094.81,
+   49087.62,
+   49286.06,
+   49265.07,
+   49216.27,
+   49373.27,
+   49605.06,
+   49185.79,
+   49387.34,
+   49199.27,
+   49089.77,
+   49184.91,
+   49285.43,
+   49176.71,
+   49105.42,
+   49101.65,
+   49144.77
   ]
  },
  "weibo": [],
  "zhihu": [],
  "baidu": [
   {
-   "title": "2027新年贺词",
-   "link": "https://m.baidu.com/s?word=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D&sa=fyb_news"
+   "title": "感受家国同心的最美画卷",
+   "link": "https://m.baidu.com/s?word=%E6%84%9F%E5%8F%97%E5%AE%B6%E5%9B%BD%E5%90%8C%E5%BF%83%E7%9A%84%E6%9C%80%E7%BE%8E%E7%94%BB%E5%8D%B7&sa=fyb_news"
+  },
+  {
+   "title": "新年贺词里提到哪些事",
+   "link": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E6%8F%90%E5%88%B0%E5%93%AA%E4%BA%9B%E4%BA%8B&sa=fyb_news"
+  },
+  {
+   "title": "129万抗癌针进医保 降价超100万",
+   "link": "https://m.baidu.com/s?word=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87&sa=fyb_news"
   },
   {
    "title": "新年贺词金句来了",
    "link": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%E6%9D%A5%E4%BA%86&sa=fyb_news"
   },
   {
-   "title": "2027新年快乐",
-   "link": "https://m.baidu.com/s?word=2027%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90&sa=fyb_news"
+   "title": "安徽卫视跨年主持人演员观众都是AI",
+   "link": "https://m.baidu.com/s?word=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI&sa=fyb_news"
   },
   {
-   "title": "幸福需要大家一起创造和守护",
-   "link": "https://m.baidu.com/s?word=%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4&sa=fyb_news"
+   "title": "3.5亿台iPhone有危险？研究人员警告",
+   "link": "https://m.baidu.com/s?word=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%9C%89%E5%8D%B1%E9%99%A9%EF%BC%9F%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98%E8%AD%A6%E5%91%8A&sa=fyb_news"
   },
   {
-   "title": "手机降价潮来了",
-   "link": "https://m.baidu.com/s?word=%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E6%BD%AE%E6%9D%A5%E4%BA%86&sa=fyb_news"
+   "title": "中方：坚决反对美汽车法案 将反制",
+   "link": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9%E7%BE%8E%E6%B1%BD%E8%BD%A6%E6%B3%95%E6%A1%88+%E5%B0%86%E5%8F%8D%E5%88%B6&sa=fyb_news"
   },
   {
-   "title": "准备迎接能量爆棚的2027年了吗",
-   "link": "https://m.baidu.com/s?word=%E5%87%86%E5%A4%87%E8%BF%8E%E6%8E%A5%E8%83%BD%E9%87%8F%E7%88%86%E6%A3%9A%E7%9A%842027%E5%B9%B4%E4%BA%86%E5%90%97&sa=fyb_news"
+   "title": "跨年夜游本昌账号突然更新 网友刷屏",
+   "link": "https://m.baidu.com/s?word=%E8%B7%A8%E5%B9%B4%E5%A4%9C%E6%B8%B8%E6%9C%AC%E6%98%8C%E8%B4%A6%E5%8F%B7%E7%AA%81%E7%84%B6%E6%9B%B4%E6%96%B0+%E7%BD%91%E5%8F%8B%E5%88%B7%E5%B1%8F&sa=fyb_news"
   },
   {
-   "title": "湖南跨晚封神舞台来了",
-   "link": "https://m.baidu.com/s?word=%E6%B9%96%E5%8D%97%E8%B7%A8%E6%99%9A%E5%B0%81%E7%A5%9E%E8%88%9E%E5%8F%B0%E6%9D%A5%E4%BA%86&sa=fyb_news"
+   "title": "江疏影 2027年的第一天是红色的",
+   "link": "https://m.baidu.com/s?word=%E6%B1%9F%E7%96%8F%E5%BD%B1+2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E5%A4%A9%E6%98%AF%E7%BA%A2%E8%89%B2%E7%9A%84&sa=fyb_news"
   },
   {
-   "title": "深圳公积金大调整",
-   "link": "https://m.baidu.com/s?word=%E6%B7%B1%E5%9C%B3%E5%85%AC%E7%A7%AF%E9%87%91%E5%A4%A7%E8%B0%83%E6%95%B4&sa=fyb_news"
+   "title": "“把身边人牵紧一点”",
+   "link": "https://m.baidu.com/s?word=%E2%80%9C%E6%8A%8A%E8%BA%AB%E8%BE%B9%E4%BA%BA%E7%89%B5%E7%B4%A7%E4%B8%80%E7%82%B9%E2%80%9D&sa=fyb_news"
   },
   {
-   "title": "周传雄唱《花香》 DNA动了",
-   "link": "https://m.baidu.com/s?word=%E5%91%A8%E4%BC%A0%E9%9B%84%E5%94%B1%E3%80%8A%E8%8A%B1%E9%A6%99%E3%80%8B+DNA%E5%8A%A8%E4%BA%86&sa=fyb_news"
-  },
-  {
-   "title": "特朗普六度打击“台独”",
-   "link": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E5%85%AD%E5%BA%A6%E6%89%93%E5%87%BB%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D&sa=fyb_news"
-  },
-  {
-   "title": "把每一天的小日子都过成好日子",
-   "link": "https://m.baidu.com/s?word=%E6%8A%8A%E6%AF%8F%E4%B8%80%E5%A4%A9%E7%9A%84%E5%B0%8F%E6%97%A5%E5%AD%90%E9%83%BD%E8%BF%87%E6%88%90%E5%A5%BD%E6%97%A5%E5%AD%90&sa=fyb_news"
+   "title": "被橘子海日出治愈了",
+   "link": "https://m.baidu.com/s?word=%E8%A2%AB%E6%A9%98%E5%AD%90%E6%B5%B7%E6%97%A5%E5%87%BA%E6%B2%BB%E6%84%88%E4%BA%86&sa=fyb_news"
   },
   {
    "title": "新年启新程 开篇先清朗",
    "link": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97&sa=fyb_news"
   },
   {
-   "title": "明星假唱演都不演了",
-   "link": "https://m.baidu.com/s?word=%E6%98%8E%E6%98%9F%E5%81%87%E5%94%B1%E6%BC%94%E9%83%BD%E4%B8%8D%E6%BC%94%E4%BA%86&sa=fyb_news"
+   "title": "县委书记的爱好别让全县买单",
+   "link": "https://m.baidu.com/s?word=%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E7%9A%84%E7%88%B1%E5%A5%BD%E5%88%AB%E8%AE%A9%E5%85%A8%E5%8E%BF%E4%B9%B0%E5%8D%95&sa=fyb_news"
   },
   {
-   "title": "陆毅女儿贝儿首秀 台风好稳",
-   "link": "https://m.baidu.com/s?word=%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E8%B4%9D%E5%84%BF%E9%A6%96%E7%A7%80+%E5%8F%B0%E9%A3%8E%E5%A5%BD%E7%A8%B3&sa=fyb_news"
+   "title": "特朗普：我们与中国的关系非常好",
+   "link": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%88%91%E4%BB%AC%E4%B8%8E%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%85%B3%E7%B3%BB%E9%9D%9E%E5%B8%B8%E5%A5%BD&sa=fyb_news"
   },
   {
-   "title": "张凌赫戴个苹果网套就出场了",
-   "link": "https://m.baidu.com/s?word=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%88%B4%E4%B8%AA%E8%8B%B9%E6%9E%9C%E7%BD%91%E5%A5%97%E5%B0%B1%E5%87%BA%E5%9C%BA%E4%BA%86&sa=fyb_news"
+   "title": "游客零下20多度穿艾莎裙拍照",
+   "link": "https://m.baidu.com/s?word=%E6%B8%B8%E5%AE%A2%E9%9B%B6%E4%B8%8B20%E5%A4%9A%E5%BA%A6%E7%A9%BF%E8%89%BE%E8%8E%8E%E8%A3%99%E6%8B%8D%E7%85%A7&sa=fyb_news"
   }
  ],
  "ai": [
